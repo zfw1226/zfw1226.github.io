@@ -1,20 +1,5 @@
 # 📝 Preprints
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv</div><img src='images/publication/ck_arena.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-**Probe by Gaming: A Game-based Benchmark for Assessing Conceptual Knowledge in LLMs**
-
-Shuhang Xu, Weijing Deng, Yixuan Zhou, **Fangwei Zhong&#x2709;**
-
-***ArXiv preprint, 2025***
-
-[Project](https://ck-arena.site/), [Paper](https://arxiv.org/pdf/2505.17512)
-- A scalable and game-based benchmark for assessing the built-in conceptual knowledge of LLMs.
-</div>
-</div>
-
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv</div><img src='images/publication/adv_grasp.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -32,6 +17,20 @@ Tianhao Wu\*, **Fangwei Zhong**\*, Yiran Geng, Hongchen Wang, Yongjian Zhu, Yizh
 # 📝 Publications 
 
 \* : co-first author, &#x2709; : corresponding author
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/publication/ck_arena.png' alt="CK-Arena conceptual knowledge benchmark" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Is Your LLM Really Mastering the Concept? A Multi-Agent Benchmark**
+
+Shuhang Xu, Weijian Deng, Yixuan Zhou, **Fangwei Zhong&#x2709;**
+
+***AAAI Conference on Artificial Intelligence (AAAI), 2027***
+
+[Project](https://ck-arena.site/), [Paper](https://arxiv.org/pdf/2505.17512)
+- A dynamic, game-based benchmark for evaluating conceptual knowledge in LLMs through multi-agent social deduction.
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/publication/rescuebench.webp' alt="RescueBench benchmark overview" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">

@@ -1,4 +1,5 @@
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 [CK-Arena](https://ck-arena.site/), a game-based benchmark for evaluating conceptual knowledge in LLMs, was accepted by **AAAI 2027**, congratulations to Shuhang.
 - *2026.09*: &nbsp;🎉🎉 One paper on embodied search-and-rescue was accepted by **NeurIPS 2026 (Evaluations and Datasets Track)**, congratulations to Kui.
 - *2026.06*: &nbsp;🎉🎉 Honored to be selected for the [2026 Beijing Science and Technology Rising Star Program](https://kw.beijing.gov.cn/zwgk/tzgg/202606/t20260612_4698402.html).
 - *2026.05*: &nbsp;🎉🎉 One paper about educational social dynamics simulation was accepted by **ICML 2026**, congratulations to Jingzhe, Hengbin and Yongdan.
