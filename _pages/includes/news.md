@@ -1,4 +1,5 @@
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 **FAIR-ALLOC**, on fairness auditing in LLM-based multi-agent allocation systems, was accepted by **AAAI 2027 (AI for Social Impact Track)**. Congratulations to the team!
 - *2026.12*: &nbsp;🎉🎉 [CK-Arena](https://ck-arena.site/), a game-based benchmark for evaluating conceptual knowledge in LLMs, was accepted by **AAAI 2027**, congratulations to Shuhang.
 - *2026.09*: &nbsp;🎉🎉 One paper on embodied search-and-rescue was accepted by **NeurIPS 2026 (Evaluations and Datasets Track)**, congratulations to Kui.
 - *2026.06*: &nbsp;🎉🎉 Honored to be selected for the [2026 Beijing Science and Technology Rising Star Program](https://kw.beijing.gov.cn/zwgk/tzgg/202606/t20260612_4698402.html).
