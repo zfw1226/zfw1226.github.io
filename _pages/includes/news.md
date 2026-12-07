@@ -6,6 +6,10 @@
 - *2026.05*: &nbsp;🎉🎉 One paper about educational social dynamics simulation was accepted by **ICML 2026**, congratulations to Jingzhe, Hengbin and Yongdan.
 - *2026.04*: &nbsp;🎉🎉 One [paper](https://arxiv.org/abs/2604.20305) about cross-embodiment active visual tracking was accepted by **IEEE RA-L**, congratulations to Kui.
 - *2026.04*: &nbsp;🎉🎉 Four papers were accepted by ACL 2026 (3 Main + 1 Findings), with **2 selected as Oral** presentations.
+
+<details class="news-archive" markdown="1">
+<summary style="cursor: pointer;"><strong>Earlier news (2025 and earlier)</strong></summary>
+
 - *2025.12*: &nbsp;🎉🎉 One paper about value-driven agents was accepted by AAMAS 2026 (Oral), congratulations to Jingzhe.
 - *2025.11*: &nbsp;🎉🎉 Two papers were accepted by NeurIPS 2025 Workshops, congratulations to Shuhang and Hengbin.
 - *2025.10*: Server as an Area Chair for ICML 2026 and Co-Session Chair for IROS 2025.
@@ -26,6 +30,8 @@
 - *2024.12*: Serve as an Area Chair for ICML 2025.
 - *2024.11*: Talk at [PKU Workshop on Cognitive Reasoning 2024](https://www.ai.pku.edu.cn/info/1086/3053.htm) in Beijing.
 - *2024.10*: Tutorial on "Multi-agent reinforcement learning", RLChina@HKUST(Guanzhou), [Video](https://www.bilibili.com/video/BV15yBeYWEPA/?spm_id_from=333.999.0.0).
+
+</details>
 
 [//]: # (- *2024.09* &nbsp;🎉🎉 Two papers were accepted to NeurIPS 24, with one selected as a highlighted paper.)
 
