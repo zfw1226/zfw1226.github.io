@@ -120,6 +120,16 @@ class PublicationContracts(unittest.TestCase):
         self.assertIn('aria-live="polite"', controls)
         self.assertIn('{% include publication-filters.html %}', self.source)
 
+    def test_topic_labels_are_short_and_single_row(self):
+        controls = (ROOT / '_includes/publication-filters.html').read_text()
+        labels = re.findall(r'<button[^>]+data-publication-topic="([^"]+)"[^>]*>([^<]+)</button>', controls)
+        self.assertEqual(labels, [('all', 'All'), ('embodied', 'Embodied AI'),
+                                  ('multi-agent', 'Multi-Agent'), ('autonomy', 'Autonomy'),
+                                  ('learning', 'Learning'), ('platforms', 'Platforms')])
+        css = (ROOT / 'assets/css/publication-filters.css').read_text()
+        self.assertRegex(css, r'\.publication-topic-buttons\s*\{[^}]*flex-wrap:\s*nowrap;')
+        self.assertRegex(css, r'\.publication-topic-buttons\s*\{[^}]*overflow-x:\s*auto;')
+
     def test_cached_runtime_assets_are_versioned_by_content(self):
         for file, include in [('assets/css/publication-filters.css', '_includes/head/custom.html'),
                               ('assets/js/publication-filters.js', '_includes/scripts.html')]:

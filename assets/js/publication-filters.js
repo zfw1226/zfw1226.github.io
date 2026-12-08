@@ -3,11 +3,11 @@
   'use strict';
   var topicNames = {
     all: 'All topics',
-    embodied: 'Embodied AI & Perception',
-    'multi-agent': 'Multi-Agent Reasoning & Interaction',
-    autonomy: 'Autonomy, Values & Social Simulation',
-    learning: 'Learning & Adaptation',
-    platforms: 'Platforms & Benchmarks'
+    embodied: 'Embodied AI',
+    'multi-agent': 'Multi-Agent',
+    autonomy: 'Autonomy',
+    learning: 'Learning',
+    platforms: 'Platforms'
   };
 
   function boundedYear(value, fallback, min, max) {

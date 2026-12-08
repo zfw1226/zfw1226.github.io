@@ -33,6 +33,20 @@
   align-items: center;
   gap: .5rem;
 }
+#publication-filters .publication-topic-buttons {
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding: .25rem;
+  scrollbar-width: thin;
+  overscroll-behavior-x: contain;
+}
+#publication-filters .publication-topic-buttons button {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
 #publication-filters button,
 #publication-filters select {
   box-sizing: border-box;
