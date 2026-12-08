@@ -1,0 +1,470 @@
+- source: images/publication/ck_arena.png
+  original_tag: <img src='images/publication/ck_arena.png' alt="CK-Arena conceptual
+    knowledge benchmark" width="100%">
+  alt: CK-Arena conceptual knowledge benchmark
+  width: 1894
+  height: 1292
+  sources:
+  - path: images/optimized/publications/ck_arena-320.webp
+    width: 320
+  - path: images/optimized/publications/ck_arena-640.webp
+    width: 640
+  - path: images/optimized/publications/ck_arena-960.webp
+    width: 960
+- source: images/publication/rescuebench.webp
+  original_tag: <img src='images/publication/rescuebench.webp' alt="RescueBench benchmark
+    overview" width="100%">
+  alt: RescueBench benchmark overview
+  width: 880
+  height: 410
+  sources: []
+  optimization_note: Original is already efficient at its available resolution; retained
+    with lazy loading and reserved geometry.
+- source: images/publication/edumirror.jpg
+  original_tag: <img src='images/publication/edumirror.jpg' alt="sym" width="100%">
+  alt: sym
+  width: 2606
+  height: 1221
+  sources:
+  - path: images/optimized/homepage/edumirror-480.webp
+    width: 480
+  - path: images/optimized/homepage/edumirror-640.webp
+    width: 640
+  - path: images/optimized/homepage/edumirror-960.webp
+    width: 960
+  - path: images/optimized/homepage/edumirror-1440.webp
+    width: 1440
+- source: images/publication/ada_tracker.jpg
+  original_tag: <img src='images/publication/ada_tracker.jpg' alt="sym" width="100%">
+  alt: sym
+  width: 996
+  height: 840
+  sources:
+  - path: images/optimized/publications/ada_tracker-320.webp
+    width: 320
+  - path: images/optimized/publications/ada_tracker-640.webp
+    width: 640
+- source: images/publication/hievt.png
+  original_tag: <img src='images/publication/hievt.png' alt="sym" width="100%">
+  alt: sym
+  width: 1724
+  height: 816
+  sources:
+  - path: images/optimized/publications/hievt-320.webp
+    width: 320
+  - path: images/optimized/publications/hievt-640.webp
+    width: 640
+  - path: images/optimized/publications/hievt-960.webp
+    width: 960
+- source: images/publication/acl2026_desire_alignment.jpg
+  original_tag: <img src='images/publication/acl2026_desire_alignment.jpg' alt="sym"
+    width="100%">
+  alt: sym
+  width: 994
+  height: 394
+  sources:
+  - path: images/optimized/publications/acl2026_desire_alignment-320.webp
+    width: 320
+  - path: images/optimized/publications/acl2026_desire_alignment-640.webp
+    width: 640
+  - path: images/optimized/publications/acl2026_desire_alignment-994.webp
+    width: 994
+- source: images/publication/acl2026_moral_evolution.jpg
+  original_tag: <img src='images/publication/acl2026_moral_evolution.jpg' alt="sym"
+    width="100%">
+  alt: sym
+  width: 554
+  height: 274
+  sources: []
+  optimization_note: Original retained to preserve native detail; resized lossless
+    candidates are not efficient at normal list display width.
+- source: images/publication/acl2026_role_models.jpg
+  original_tag: <img src='images/publication/acl2026_role_models.jpg' alt="sym" width="100%">
+  alt: sym
+  width: 1262
+  height: 890
+  sources:
+  - path: images/optimized/publications/acl2026_role_models-320.webp
+    width: 320
+  - path: images/optimized/publications/acl2026_role_models-640.webp
+    width: 640
+  - path: images/optimized/publications/acl2026_role_models-960.webp
+    width: 960
+- source: images/publication/acl2026_role_assignment.jpg
+  original_tag: <img src='images/publication/acl2026_role_assignment.jpg' alt="sym"
+    width="100%">
+  alt: sym
+  width: 514
+  height: 334
+  sources: []
+  optimization_note: Original retained to preserve native detail; resized lossless
+    candidates are not efficient at normal list display width.
+- source: images/publication/asvo.png
+  original_tag: <img src='images/publication/asvo.png' alt="sym" width="100%">
+  alt: sym
+  width: 1812
+  height: 1359
+  sources:
+  - path: images/optimized/publications/asvo-320.webp
+    width: 320
+  - path: images/optimized/publications/asvo-640.webp
+    width: 640
+  - path: images/optimized/publications/asvo-960.webp
+    width: 960
+- source: images/publication/recor.png
+  original_tag: <img src='images/publication/recor.png' alt="sym" width="100%">
+  alt: sym
+  width: 1131
+  height: 390
+  sources:
+  - path: images/optimized/publications/recor-320.webp
+    width: 320
+  - path: images/optimized/publications/recor-1131.webp
+    width: 1131
+- source: images/publication/unrealzoo.png
+  original_tag: <img src='images/publication/unrealzoo.png' alt="sym" width="100%">
+  alt: sym
+  width: 2578
+  height: 1557
+  sources:
+  - path: images/optimized/homepage/unrealzoo-480.webp
+    width: 480
+  - path: images/optimized/homepage/unrealzoo-640.webp
+    width: 640
+  - path: images/optimized/homepage/unrealzoo-960.webp
+    width: 960
+  - path: images/optimized/homepage/unrealzoo-1440.webp
+    width: 1440
+- source: images/publication/vlm_track.png
+  original_tag: <img src='images/publication/vlm_track.png' alt="sym" width="100%">
+  alt: sym
+  width: 2248
+  height: 1016
+  sources:
+  - path: images/optimized/publications/vlm_track-320.webp
+    width: 320
+  - path: images/optimized/publications/vlm_track-640.webp
+    width: 640
+  - path: images/optimized/publications/vlm_track-960.webp
+    width: 960
+- source: images/publication/ACL25_main.png
+  original_tag: <img src='images/publication/ACL25_main.png' alt="sym" width="100%">
+  alt: sym
+  width: 1198
+  height: 588
+  sources:
+  - path: images/optimized/homepage/comet-480.webp
+    width: 480
+  - path: images/optimized/homepage/comet-1198.webp
+    width: 1198
+- source: images/publication/ACL25_findings.png
+  original_tag: <img src='images/publication/ACL25_findings.png' alt="sym" width="100%">
+  alt: sym
+  width: 1112
+  height: 728
+  sources:
+  - path: images/optimized/publications/acl25_findings-320.webp
+    width: 320
+  - path: images/optimized/publications/acl25_findings-1112.webp
+    width: 1112
+- source: images/publication/icml25.png
+  original_tag: <img src='images/publication/icml25.png' alt="sym" width="100%">
+  alt: sym
+  width: 1280
+  height: 636
+  sources:
+  - path: images/optimized/publications/icml25-320.webp
+    width: 320
+  - path: images/optimized/publications/icml25-640.webp
+    width: 640
+  - path: images/optimized/publications/icml25-960.webp
+    width: 960
+  - path: images/optimized/publications/icml25-1280.webp
+    width: 1280
+- source: images/publication/d2a.jpg
+  original_tag: <img src='images/publication/d2a.jpg' alt="sym" width="100%">
+  alt: sym
+  width: 1674
+  height: 1126
+  sources:
+  - path: images/optimized/homepage/d2a-480.webp
+    width: 480
+  - path: images/optimized/homepage/d2a-640.webp
+    width: 640
+  - path: images/optimized/homepage/d2a-960.webp
+    width: 960
+- source: images/publication/Richelieu.jpg
+  original_tag: <img src='images/publication/Richelieu.jpg' alt="sym" width="100%">
+  alt: sym
+  width: 1108
+  height: 648
+  sources:
+  - path: images/optimized/publications/richelieu-320.webp
+    width: 320
+  - path: images/optimized/publications/richelieu-640.webp
+    width: 640
+- source: images/publication/usim.jpg
+  original_tag: <img src='images/publication/usim.jpg' alt="sym" width="100%">
+  alt: sym
+  width: 1428
+  height: 550
+  sources:
+  - path: images/optimized/publications/usim-320.webp
+    width: 320
+  - path: images/optimized/publications/usim-640.webp
+    width: 640
+- source: images/publication/eccv2024.png
+  original_tag: <img src='images/publication/eccv2024.png' alt="sym" width="100%">
+  alt: sym
+  width: 1272
+  height: 632
+  sources:
+  - path: images/optimized/publications/eccv2024-320.webp
+    width: 320
+  - path: images/optimized/publications/eccv2024-640.webp
+    width: 640
+  - path: images/optimized/publications/eccv2024-960.webp
+    width: 960
+  - path: images/optimized/publications/eccv2024-1272.webp
+    width: 1272
+- source: images/publication/icml24.png
+  original_tag: <img src='images/publication/icml24.png' alt="sym" width="100%">
+  alt: sym
+  width: 1272
+  height: 411
+  sources:
+  - path: images/optimized/publications/icml24-320.webp
+    width: 320
+  - path: images/optimized/publications/icml24-640.webp
+    width: 640
+  - path: images/optimized/publications/icml24-1272.webp
+    width: 1272
+- source: images/publication/bi-dexhands.jpg
+  original_tag: <img src='images/publication/bi-dexhands.jpg' alt="sym" width="100%">
+  alt: sym
+  width: 10949
+  height: 4588
+  sources:
+  - path: images/optimized/publications/bi-dexhands-320.webp
+    width: 320
+  - path: images/optimized/publications/bi-dexhands-640.webp
+    width: 640
+  - path: images/optimized/publications/bi-dexhands-960.webp
+    width: 960
+- source: images/publication/ral23.png
+  original_tag: <img src='images/publication/ral23.png' alt="sym" width="100%">
+  alt: sym
+  width: 1076
+  height: 553
+  sources:
+  - path: images/optimized/publications/ral23-320.webp
+    width: 320
+  - path: images/optimized/publications/ral23-640.webp
+    width: 640
+  - path: images/optimized/publications/ral23-960.webp
+    width: 960
+  - path: images/optimized/publications/ral23-1076.webp
+    width: 1076
+- source: images/publication/cvpr23.png
+  original_tag: <img src='images/publication/cvpr23.png' alt="sym" width="100%">
+  alt: sym
+  width: 1184
+  height: 691
+  sources:
+  - path: images/optimized/publications/cvpr23-320.webp
+    width: 320
+  - path: images/optimized/publications/cvpr23-640.webp
+    width: 640
+  - path: images/optimized/publications/cvpr23-960.webp
+    width: 960
+  - path: images/optimized/publications/cvpr23-1184.webp
+    width: 1184
+- source: images/publication/iclr23.png
+  original_tag: <img src='images/publication/iclr23.png' alt="sym" width="100%">
+  alt: sym
+  width: 862
+  height: 484
+  sources:
+  - path: images/optimized/publications/iclr23-320.webp
+    width: 320
+  - path: images/optimized/publications/iclr23-640.webp
+    width: 640
+  - path: images/optimized/publications/iclr23-862.webp
+    width: 862
+- source: images/publication/aaai23.png
+  original_tag: <img src='images/publication/aaai23.png' alt="sym" width="100%">
+  alt: sym
+  width: 1500
+  height: 1087
+  sources:
+  - path: images/optimized/publications/aaai23-320.webp
+    width: 320
+  - path: images/optimized/publications/aaai23-640.webp
+    width: 640
+  - path: images/optimized/publications/aaai23-960.webp
+    width: 960
+  - path: images/optimized/publications/aaai23-1500.webp
+    width: 1500
+- source: images/publication/targf_update.gif
+  original_tag: <img src='images/publication/targf_update.gif' alt="sym" width="100%">
+  alt: sym
+  width: 508
+  height: 480
+  sources:
+  - path: images/optimized/publications/targf_update-508.webp
+    width: 508
+  still: images/optimized/publications/targf_update-still.webp
+- source: images/publication/mate.gif
+  original_tag: <img src='images/publication/mate.gif' alt="sym" width="100%">
+  alt: sym
+  width: 600
+  height: 600
+  sources:
+  - path: images/optimized/publications/mate-320-q90.webp
+    width: 320
+  - path: images/optimized/publications/mate-600-q90.webp
+    width: 600
+  still: images/optimized/publications/mate-still.webp
+- source: images/publication/icml22.png
+  original_tag: <img src='images/publication/icml22.png' alt="sym" width="100%">
+  alt: sym
+  width: 1267
+  height: 654
+  sources:
+  - path: images/optimized/publications/icml22-320.webp
+    width: 320
+  - path: images/optimized/publications/icml22-640.webp
+    width: 640
+  - path: images/optimized/publications/icml22-960.webp
+    width: 960
+  - path: images/optimized/publications/icml22-1267.webp
+    width: 1267
+- source: images/publication/iclr22.png
+  original_tag: <img src='images/publication/iclr22.png' alt="sym" width="100%">
+  alt: sym
+  width: 3380
+  height: 1750
+  sources:
+  - path: images/optimized/publications/iclr22-320.webp
+    width: 320
+  - path: images/optimized/publications/iclr22-640.webp
+    width: 640
+  - path: images/optimized/publications/iclr22-960.webp
+    width: 960
+- source: images/publication/icml21-1.png
+  original_tag: <img src='images/publication/icml21-1.png' alt="sym" width="100%">
+  alt: sym
+  width: 794
+  height: 521
+  sources:
+  - path: images/optimized/publications/icml21-1-320.webp
+    width: 320
+  - path: images/optimized/publications/icml21-1-640.webp
+    width: 640
+  - path: images/optimized/publications/icml21-1-794.webp
+    width: 794
+- source: images/publication/advatplus.gif
+  original_tag: <img src='images/publication/advatplus.gif' alt="sym" width="100%">
+  alt: sym
+  width: 803
+  height: 602
+  sources:
+  - path: images/optimized/publications/advatplus-320.webp
+    width: 320
+  - path: images/optimized/publications/advatplus-640.webp
+    width: 640
+  still: images/optimized/publications/advatplus-still.webp
+- source: images/publication/hitmac.png
+  original_tag: <img src='images/publication/hitmac.png' alt="sym" width="100%">
+  alt: sym
+  width: 920
+  height: 545
+  sources:
+  - path: images/optimized/publications/hitmac-320.webp
+    width: 320
+  - path: images/optimized/publications/hitmac-920.webp
+    width: 920
+- source: images/publication/aaai20.png
+  original_tag: <img src='images/publication/aaai20.png' alt="sym" width="100%">
+  alt: sym
+  width: 1195
+  height: 691
+  sources:
+  - path: images/optimized/publications/aaai20-320.webp
+    width: 320
+  - path: images/optimized/publications/aaai20-640.webp
+    width: 640
+  - path: images/optimized/publications/aaai20-960.webp
+    width: 960
+  - path: images/optimized/publications/aaai20-1195.webp
+    width: 1195
+- source: images/publication/e2e-real.gif
+  original_tag: <img src='images/publication/e2e-real.gif' alt="sym" width="100%">
+  alt: sym
+  width: 818
+  height: 425
+  sources:
+  - path: images/optimized/publications/e2e-real-320.webp
+    width: 320
+  - path: images/optimized/publications/e2e-real-640.webp
+    width: 640
+  still: images/optimized/publications/e2e-real-still.webp
+- source: images/publication/advat.png
+  original_tag: <img src='images/publication/advat.png' alt="sym" width="100%">
+  alt: sym
+  width: 657
+  height: 388
+  sources:
+  - path: images/optimized/publications/advat-320.webp
+    width: 320
+  - path: images/optimized/publications/advat-657.webp
+    width: 657
+- source: images/publication/craves.gif
+  original_tag: <img src='images/publication/craves.gif' alt="sym" width="100%">
+  alt: sym
+  width: 723
+  height: 543
+  sources:
+  - path: images/optimized/publications/craves-320.webp
+    width: 320
+  - path: images/optimized/publications/craves-640.webp
+    width: 640
+  still: images/optimized/publications/craves-still.webp
+- source: images/publication/icml18.gif
+  original_tag: <img src='images/publication/icml18.gif' alt="sym" width="100%">
+  alt: sym
+  width: 522
+  height: 393
+  sources:
+  - path: images/optimized/publications/icml18-320.webp
+    width: 320
+  - path: images/optimized/publications/icml18-522.webp
+    width: 522
+  still: images/optimized/publications/icml18-still.webp
+- source: images/publication/detect-slam.png
+  original_tag: <img src='images/publication/detect-slam.png' alt="sym" width="100%">
+  alt: sym
+  width: 1395
+  height: 690
+  sources:
+  - path: images/optimized/publications/detect-slam-320.webp
+    width: 320
+  - path: images/optimized/publications/detect-slam-640.webp
+    width: 640
+  - path: images/optimized/publications/detect-slam-960.webp
+    width: 960
+  - path: images/optimized/publications/detect-slam-1395.webp
+    width: 1395
+- source: images/publication/unrealcv.gif
+  original_tag: <img src='images/publication/unrealcv.gif' alt="sym" width="100%">
+  alt: sym
+  width: 717
+  height: 403
+  sources:
+  - path: images/optimized/homepage/unrealcv-360.webp
+    width: 360
+  - path: images/optimized/homepage/unrealcv-540.webp
+    width: 540
+  - path: images/optimized/homepage/unrealcv-717.webp
+    width: 717
+  still: images/publication/unrealcv-still.webp

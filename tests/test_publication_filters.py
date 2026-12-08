@@ -145,7 +145,8 @@ class PublicationContracts(unittest.TestCase):
                               ('assets/js/main.min.js', '_includes/scripts.html'),
                               ('assets/js/main.min.js', '_includes/head/custom.html'),
                               ('assets/js/publication-filters.js', '_includes/head/custom.html'),
-                              ('assets/js/site-navigation.js', '_includes/head/custom.html')]:
+                              ('assets/js/site-navigation.js', '_includes/head/custom.html'),
+                              ('assets/css/publication-images.css', '_includes/head/custom.html')]:
             digest = hashlib.sha256((ROOT / file).read_bytes()).hexdigest()[:12]
             expected = "'/" + file + "' | relative_url }}?v=" + digest
             self.assertIn(expected, (ROOT / include).read_text())
