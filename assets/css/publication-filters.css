@@ -38,6 +38,7 @@
   min-width: 0;
   max-width: 100%;
   flex-wrap: nowrap;
+  gap: .35rem;
   overflow-x: auto;
   padding: .25rem;
   scrollbar-width: thin;
@@ -45,6 +46,8 @@
 }
 #publication-filters .publication-topic-buttons button {
   flex: 0 0 auto;
+  min-width: 2.5rem;
+  padding: .4rem .45rem;
   white-space: nowrap;
 }
 #publication-filters button,

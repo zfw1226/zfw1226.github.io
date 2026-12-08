@@ -6,7 +6,7 @@ import re
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-TOPICS = {'embodied', 'multi-agent', 'autonomy', 'learning', 'platforms'}
+TOPICS = {'embodied', 'vision', 'self-improving', 'social', 'tools'}
 
 
 def cards(source):
@@ -53,26 +53,25 @@ class PublicationContracts(unittest.TestCase):
             year = int(year_match.group(1))
             self.assertGreaterEqual(year, 2017)
             self.assertLessEqual(year, 2027)
-            topic_match = re.search(r'data-publication-topics="([^"]+)"', opening)
+            topic_match = re.search(r'data-publication-topics="([^"]*)"', opening)
             assert topic_match is not None, opening
             topics = topic_match.group(1).split()
-            self.assertTrue(topics)
             self.assertTrue(set(topics) <= TOPICS)
             self.assertEqual(len(set(topics)), len(topics))
 
     def test_edumirror_is_also_a_platform(self):
         card = next(c for c in self.cards if "images/publication/edumirror.jpg" in c)
         opening = card.split('>', 1)[0]
-        topic_match = re.search(r'data-publication-topics="([^"]+)"', opening)
+        topic_match = re.search(r'data-publication-topics="([^"]*)"', opening)
         assert topic_match is not None
-        self.assertTrue({'autonomy', 'multi-agent', 'platforms'} <= set(topic_match.group(1).split()))
+        self.assertTrue({'social', 'tools'} <= set(topic_match.group(1).split()))
 
-    def test_bidexhands_retains_all_four_matching_topics(self):
+    def test_bidexhands_retains_supported_domains(self):
         card = next(c for c in self.cards if "images/publication/bi-dexhands.jpg" in c)
         opening = card.split('>', 1)[0]
-        topic_match = re.search(r'data-publication-topics="([^"]+)"', opening)
+        topic_match = re.search(r'data-publication-topics="([^"]*)"', opening)
         assert topic_match is not None
-        self.assertTrue({'embodied', 'multi-agent', 'learning', 'platforms'} <= set(topic_match.group(1).split()))
+        self.assertTrue({'embodied', 'social', 'tools'} <= set(topic_match.group(1).split()))
 
     def test_every_reviewed_membership_is_retained(self):
         reviewed = json.loads((ROOT / 'tests/fixtures/publication_topics.json').read_text())
@@ -80,7 +79,7 @@ class PublicationContracts(unittest.TestCase):
         actual = {}
         for card in self.cards[1:]:
             image_match = re.search(r"<img src='([^']+)'", card)
-            topic_match = re.search(r'data-publication-topics="([^"]+)"', card.split('>', 1)[0])
+            topic_match = re.search(r'data-publication-topics="([^"]*)"', card.split('>', 1)[0])
             assert image_match is not None and topic_match is not None
             actual[image_match.group(1)] = set(topic_match.group(1).split())
         self.assertEqual(actual, expected)
@@ -89,7 +88,6 @@ class PublicationContracts(unittest.TestCase):
             self.assertEqual(set(row['category_checks']), TOPICS)
             supported = {topic for topic, check in row['category_checks'].items() if check['matches']}
             self.assertEqual(set(row['topics']), supported)
-        self.assertTrue(any(len(row['topics']) == len(TOPICS) for row in reviewed))
 
     def test_preprint_is_not_silently_included_or_moved(self):
         self.assertNotIn('data-publication-year', self.cards[0])
@@ -124,8 +122,8 @@ class PublicationContracts(unittest.TestCase):
         controls = (ROOT / '_includes/publication-filters.html').read_text()
         labels = re.findall(r'<button[^>]+data-publication-topic="([^"]+)"[^>]*>([^<]+)</button>', controls)
         self.assertEqual(labels, [('all', 'All'), ('embodied', 'Embodied AI'),
-                                  ('multi-agent', 'Multi-Agent'), ('autonomy', 'Autonomy'),
-                                  ('learning', 'Learning'), ('platforms', 'Platforms')])
+                                  ('vision', 'Computer Vision'), ('self-improving', 'Self-Improving Agents'),
+                                  ('social', 'Social Intelligence'), ('tools', 'Tools &amp; Benchmarks')])
         css = (ROOT / 'assets/css/publication-filters.css').read_text()
         self.assertRegex(css, r'\.publication-topic-buttons\s*\{[^}]*flex-wrap:\s*nowrap;')
         self.assertRegex(css, r'\.publication-topic-buttons\s*\{[^}]*overflow-x:\s*auto;')

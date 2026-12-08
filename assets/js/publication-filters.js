@@ -2,12 +2,12 @@
 (function () {
   'use strict';
   var topicNames = {
-    all: 'All topics',
+    all: 'All areas',
     embodied: 'Embodied AI',
-    'multi-agent': 'Multi-Agent',
-    autonomy: 'Autonomy',
-    learning: 'Learning',
-    platforms: 'Platforms'
+    vision: 'Computer Vision',
+    'self-improving': 'Self-Improving Agents',
+    social: 'Social Intelligence',
+    tools: 'Tools & Benchmarks'
   };
 
   function boundedYear(value, fallback, min, max) {
@@ -46,16 +46,18 @@
     var buttons = Array.prototype.slice.call(controls.querySelectorAll('[data-publication-topic]'));
     if (!cards.length || !groups.length || !buttons.length) return;
     var papers = cards.map(function (node) {
+      var rawTopics = node.getAttribute('data-publication-topics');
       return {
         node: node,
         year: Number(node.getAttribute('data-publication-year')),
-        topics: (node.getAttribute('data-publication-topics') || '').trim().split(/\s+/)
+        // An explicit empty list is valid: retain unclassified work in All/year views.
+        topics: rawTopics === null ? null : (rawTopics.trim() ? rawTopics.trim().split(/\s+/) : [])
       };
     });
     // Fail open to the complete static bibliography if metadata is incomplete.
     if (papers.some(function (paper) {
       return !isFinite(paper.year) || paper.year < 1900 || paper.year > 2100 ||
-        Math.floor(paper.year) !== paper.year || paper.topics.some(function (topic) {
+        Math.floor(paper.year) !== paper.year || !paper.topics || paper.topics.some(function (topic) {
           return topic === 'all' || !Object.prototype.hasOwnProperty.call(topicNames, topic);
         });
     })) return;

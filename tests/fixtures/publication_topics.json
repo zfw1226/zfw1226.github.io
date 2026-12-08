@@ -3,27 +3,27 @@
     "image": "images/publication/ck_arena.png",
     "title": "Is Your LLM Really Mastering the Concept? A Multi-Agent Benchmark",
     "topics": [
-      "multi-agent",
-      "platforms"
+      "social",
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": false,
         "reason": "Text-only conceptual language-game evaluation; no robotic perception or control."
       },
-      "multi-agent": {
+      "vision": {
+        "matches": false,
+        "reason": "No visual perception, visual representation, pose/scene geometry, visual tracking or SLAM contribution is established; text reasoning/social simulation or recommendation alone is not computer vision."
+      },
+      "self-improving": {
+        "matches": false,
+        "reason": "Benchmark evaluates conceptual competence in games; no contributed mechanism that learns/reuses feedback to improve subsequent agent capability."
+      },
+      "social": {
         "matches": true,
         "reason": "CK-Arena uses the Undercover social-deduction game with agents describing, distinguishing, and inferring concepts from other agents."
       },
-      "autonomy": {
-        "matches": false,
-        "reason": "Its object is conceptual knowledge, not intrinsic motivation, value alignment, norms, or a social-simulation model."
-      },
-      "learning": {
-        "matches": false,
-        "reason": "Evaluates pretrained models and constructs diagnostic QA data; no learning, adaptation, representation, or reasoning method is introduced."
-      },
-      "platforms": {
+      "tools": {
         "matches": true,
         "reason": "Introduces the dynamic CK-Arena benchmark and automatically generated diagnostic QA data, with public data/code."
       }
@@ -31,33 +31,33 @@
     "sources": [
       "https://arxiv.org/abs/2505.17512"
     ],
-    "notes": "All five categories independently checked against the retrieved official abstract/project. Preserve existing tags; no arbitrary cap or balancing target."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/rescuebench.webp",
     "title": "RescueBench: Can Embodied Agents Save Lives in the Wild?",
     "topics": [
       "embodied",
-      "platforms"
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Photo-realistic search-and-rescue requires exploration, target rescue, spatial-memory navigation, and handoff by embodied agents."
       },
-      "multi-agent": {
+      "vision": {
         "matches": false,
-        "reason": "The contribution evaluates a rescue agent and compares baselines/human players; the abstract does not establish collaborative multi-agent or human-agent reasoning as a contribution."
+        "reason": "Search-and-rescue evaluates embodied agent exploration/planning/navigation; visual observations alone do not establish a distinct visual perception/representation contribution."
       },
-      "autonomy": {
+      "self-improving": {
         "matches": false,
-        "reason": "Autonomous exploration is a capability under test, not an intrinsic-desire, values, norms, or social-simulation contribution."
+        "reason": "Diagnostic rescue benchmark and episode generation do not establish a self-improving baseline agent; spatial memory for task execution alone is insufficient."
       },
-      "learning": {
+      "social": {
         "matches": false,
-        "reason": "Introduces diagnostic tasks and evaluation/training episode generation rather than a new learning/adaptation/reasoning method; baseline evaluation alone is insufficient."
+        "reason": "No substantive multi-agent cooperation/competition/communication, human intent/value alignment, collective norms or social-simulation contribution is established. Multiple software components or passive tracked objects alone do not qualify."
       },
-      "platforms": {
+      "tools": {
         "matches": true,
         "reason": "RescueBench provides five difficulty levels, stage-level diagnostic evaluation, and automatic episode generation/annotation infrastructure."
       }
@@ -65,34 +65,33 @@
     "sources": [
       "https://arxiv.org/abs/2606.01848"
     ],
-    "notes": "All five categories independently checked against the retrieved official abstract/project. Preserve existing tags; no arbitrary cap or balancing target."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning. CV exclusion is contribution-based: camera use/spatial control or planning-state geometry alone is insufficient."
   },
   {
     "image": "images/publication/edumirror.jpg",
     "title": "EduMirror: Modeling Educational Social Dynamics with Value-driven Multi-agent Simulation",
     "topics": [
-      "multi-agent",
-      "autonomy",
-      "platforms"
+      "social",
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": false,
         "reason": "Natural-language educational social simulation, not visually grounded robot perception or control."
       },
-      "multi-agent": {
-        "matches": true,
-        "reason": "Configurable students, teachers, and parents interact in bullying, cooperation, peer, and family scenarios."
-      },
-      "autonomy": {
-        "matches": true,
-        "reason": "Psychological needs, social-value orientation, intrinsic motivation, and educational social dynamics are explicit foundations."
-      },
-      "learning": {
+      "vision": {
         "matches": false,
-        "reason": "The paper adapts existing value-driven agent architectures and adds simulation/measurement/intervention tooling; it does not establish a distinct learning or adaptive-reasoning method beyond those reused architectures."
+        "reason": "No visual perception, visual representation, pose/scene geometry, visual tracking or SLAM contribution is established; text reasoning/social simulation or recommendation alone is not computer vision."
       },
-      "platforms": {
+      "self-improving": {
+        "matches": false,
+        "reason": "Reusable educational simulator with value-driven agents; evidence establishes social dynamics/interventions, not a contributed persistent experience-to-capability improvement mechanism."
+      },
+      "social": {
+        "matches": true,
+        "reason": "Configurable students, teachers, and parents interact in bullying, cooperation, peer, and family scenarios. Psychological needs, social-value orientation, intrinsic motivation, and educational social dynamics are explicit foundations."
+      },
+      "tools": {
         "matches": true,
         "reason": "A reusable simulator with an extensible agent repository, scenario library, dual-track measurement toolkit, counterfactual branching, and live platform; owner explicitly requires this membership."
       }
@@ -102,69 +101,71 @@
       "https://arxiv.org/abs/2606.07948",
       "https://arxiv.org/html/2606.07948v1"
     ],
-    "notes": "Retain all three current memberships, including explicitly required platforms. No tag-count limit applied."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/ada_tracker.jpg",
     "title": "AdaTracker: Learning Adaptive In-Context Policy for Cross-Embodiment Active Visual Tracking",
     "topics": [
       "embodied",
-      "learning"
+      "vision",
+      "self-improving"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Active visual tracking and control across robot morphologies are the target tasks, with simulation and real-world experiments."
       },
-      "multi-agent": {
-        "matches": false,
-        "reason": "Tracks a target but does not contribute cooperation, competition, social reasoning, or a human-agent interaction method."
-      },
-      "autonomy": {
-        "matches": false,
-        "reason": "Embodiment autonomy is not evidence of intrinsic motives, value alignment, norms, or social simulation."
-      },
-      "learning": {
+      "vision": {
         "matches": true,
-        "reason": "Embodiment Context Encoder and context-aware policy infer dynamics from history, with auxiliary objectives for zero-shot cross-embodiment adaptation."
+        "reason": "Cross-embodiment active visual tracking and visual control are the research object."
       },
-      "platforms": {
+      "self-improving": {
+        "matches": true,
+        "reason": "Infers embodiment constraints from accumulated interaction history and reconditions subsequent control for unseen robot bodies without retraining; explicit experience-based in-context adaptation, not merely offline policy training."
+      },
+      "social": {
+        "matches": false,
+        "reason": "No substantive multi-agent cooperation/competition/communication, human intent/value alignment, collective norms or social-simulation contribution is established. Multiple software components or passive tracked objects alone do not qualify."
+      },
+      "tools": {
         "matches": false,
         "reason": "Introduces a policy-learning method; no new reusable simulator, released benchmark/dataset, or evaluation infrastructure is identified."
       }
     },
     "sources": [
-      "https://arxiv.org/abs/2604.20305"
+      "https://arxiv.org/abs/2604.20305",
+      "https://arxiv.org/html/2604.20305v1"
     ],
-    "notes": "All five categories independently checked against the retrieved official abstract/project. Preserve existing tags; no arbitrary cap or balancing target."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/hievt.png",
     "title": "Hierarchical Instruction-aware Embodied Visual Tracking",
     "topics": [
       "embodied",
-      "multi-agent",
-      "learning",
-      "platforms"
+      "vision",
+      "social",
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Instruction-conditioned embodied visual tracking bridges semantic instructions and low-level robot control; the project shows wheeled-robot deployment."
       },
-      "multi-agent": {
+      "vision": {
+        "matches": true,
+        "reason": "Instruction-aware embodied visual tracking directly studies visual target following and spatial control."
+      },
+      "self-improving": {
+        "matches": false,
+        "reason": "Goal-conditioned offline RL and instruction-to-spatial-goal alignment support generalization; changing commanded goals is not learning from feedback to improve later behavior."
+      },
+      "social": {
         "matches": true,
         "reason": "User-centric human-agent interaction is a substantive contribution: diverse human commands are translated to spatial goals and executed as changes to relative target position."
       },
-      "autonomy": {
-        "matches": false,
-        "reason": "Following explicit spatial commands is not modeling latent desires, intrinsic motives, safety norms, or social simulation."
-      },
-      "learning": {
-        "matches": true,
-        "reason": "The RL-based Adaptive Goal-Aligned Policy is a general offline policy; semantic-spatial goal alignment and goal-conditioned training improve instruction/environment generalization."
-      },
-      "platforms": {
+      "tools": {
         "matches": true,
         "reason": "Introduces the UC-EVT task benchmark, over ten million collected training trajectories, and a ten-environment evaluation protocol; this is a secondary benchmark contribution, not merely use of UnrealZoo."
       }
@@ -173,36 +174,35 @@
       "https://arxiv.org/abs/2505.20710",
       "https://sites.google.com/view/hievt"
     ],
-    "notes": "Platforms counts the newly specified UC-EVT benchmark/task, not ownership of UnrealZoo. Project retrieval establishes code/environment links and evaluation demos; a standalone public download of all ten million trajectories was not verified. Human-agent membership is instruction-centric, not cooperation between autonomous robots."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/acl2026_desire_alignment.jpg",
     "title": "Communication-Efficient Desire Alignment for Proactive Embodied Human–Agent Interaction",
     "topics": [
       "embodied",
-      "multi-agent",
-      "autonomy",
-      "learning",
-      "platforms"
+      "self-improving",
+      "social",
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "FAMER acts in a 3D home-assistance environment with perception, exploration, object interaction, and multi-step embodied tasks."
       },
-      "multi-agent": {
-        "matches": true,
-        "reason": "The ego assistant interacts and communicates with an unfamiliar value-driven proxy human to identify goals and cooperate efficiently."
+      "vision": {
+        "matches": false,
+        "reason": "Visual observations support assistance and desire alignment; the research object is human-agent communication/adaptation rather than a new visual perception method."
       },
-      "autonomy": {
+      "self-improving": {
         "matches": true,
-        "reason": "Inferring human latent desires, values, and preferences and aligning proactive behavior to them is central, rather than generic robot autonomy."
+        "reason": "FAMER retains goal-relevant user information and reflection results across episodes, reusing experience to reduce later inquiries/exploration and adapt assistance to user-specific desires."
       },
-      "learning": {
+      "social": {
         "matches": true,
-        "reason": "Introduces desire-centered mental reasoning, reflection-based communication, and persistent key-information memory for rapid user-specific adaptation across episodes."
+        "reason": "The ego assistant interacts and communicates with an unfamiliar value-driven proxy human to identify goals and cooperate efficiently. Inferring human latent desires, values, and preferences and aligning proactive behavior to them is central, rather than generic robot autonomy."
       },
-      "platforms": {
+      "tools": {
         "matches": true,
         "reason": "Introduces HA-Desire, a reusable 3D home-assistance simulation environment and evaluation tasks for agent-user adaptation, a substantive environment contribution."
       }
@@ -211,35 +211,34 @@
       "https://arxiv.org/abs/2505.22503",
       "https://arxiv.org/html/2505.22503v1"
     ],
-    "notes": "All five categories genuinely match. HA-Desire is an explicitly introduced environment; public code/package availability was not independently verified. The retrieved v1 full text uses an earlier title; current abstract and card retain the requested title."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning. CV exclusion is contribution-based: camera use/spatial control or planning-state geometry alone is insufficient."
   },
   {
     "image": "images/publication/acl2026_moral_evolution.jpg",
     "title": "An LLM-based Agent Simulation Approach to the Study of Moral Evolution",
     "topics": [
-      "multi-agent",
-      "autonomy",
-      "learning",
-      "platforms"
+      "self-improving",
+      "social",
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": false,
         "reason": "Prehistoric society is a cognitive social simulation, not a robotics/visual-perception or control contribution."
       },
-      "multi-agent": {
-        "matches": true,
-        "reason": "Agents cooperate, communicate, negotiate, compete, share resources, and survive in a hunter-gatherer society."
+      "vision": {
+        "matches": false,
+        "reason": "No visual perception, visual representation, pose/scene geometry, visual tracking or SLAM contribution is established; text reasoning/social simulation or recommendation alone is not computer vision."
       },
-      "autonomy": {
+      "self-improving": {
         "matches": true,
-        "reason": "Studies emergent moral evolution, altruism/self-interest, moral dispositions, and cognitive mediation of social outcomes."
+        "reason": "MoRE retains entity-specific judgments and inferred hidden partner dispositions from observed interactions, and uses updated memories/dispositional plans for later action selection. Qualifies narrowly as memory-based partner/strategy adaptation, not because population moral frequencies evolve or reflection repairs formatting."
       },
-      "learning": {
+      "social": {
         "matches": true,
-        "reason": "Introduces MoRE, a morality-driven entity-oriented cognitive processing architecture: entity-specific judgment/planning, memory-based inference of hidden moral dispositions, and a second reflection/revision call. This is a contributed adaptive-reasoning mechanism, supported by cognitive-module ablations, even though it is not gradient training."
+        "reason": "Agents cooperate, communicate, negotiate, compete, share resources, and survive in a hunter-gatherer society. Studies emergent moral evolution, altruism/self-interest, moral dispositions, and cognitive mediation of social outcomes."
       },
-      "platforms": {
+      "tools": {
         "matches": true,
         "reason": "Releases social-evol-sim as an extensible simulation engine with configurable moral types/world conditions, multi-LLM support, checkpoint/resume, dashboard, and analysis tools; more than paper implementation code."
       }
@@ -250,35 +249,34 @@
       "https://github.com/MoralAgentSim/social-evol-sim",
       "https://arxiv.org/html/2509.17703v2"
     ],
-    "notes": "Learning is justified by the introduced MoRE cognitive reasoning/reflection mechanism, not a fabricated cultural-learning claim: offspring inherit fixed moral types deterministically, and the full paper explicitly says no mutation or cultural transmission is implemented. Reusable Social-Evol tooling separately qualifies platforms."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning. Borderline: MoRE retains entity-specific judgments and inferred hidden partner dispositions from observed interactions, and uses updated memories/dispositional plans for later action selection. Qualifies narrowly as memory-based partner/strategy adaptation, not because population moral frequencies evolve or reflection repairs formatting. Moral types remain fixed and are inherited without mutation/cultural transmission; no claim of moral-type learning or demonstrated monotonic capability gain. Inclusion concerns within-lifetime memory-based social adaptation only."
   },
   {
     "image": "images/publication/acl2026_role_models.jpg",
     "title": "How do Role Models Shape Collective Morality? Exemplar-Driven Moral Learning in Multi-Agent Simulation",
     "topics": [
-      "multi-agent",
-      "autonomy",
-      "learning",
-      "platforms"
+      "self-improving",
+      "social",
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": false,
         "reason": "The Valley Tribe is a text-based cognitive/norm simulator, not embodied perception or robotic control."
       },
-      "multi-agent": {
-        "matches": true,
-        "reason": "Heterogeneous followers/exemplars interact competitively and cooperatively in four role-model games."
+      "vision": {
+        "matches": false,
+        "reason": "No visual perception, visual representation, pose/scene geometry, visual tracking or SLAM contribution is established; text reasoning/social simulation or recommendation alone is not computer vision."
       },
-      "autonomy": {
+      "self-improving": {
         "matches": true,
-        "reason": "Explicitly investigates collective morality, intrinsic drives, norm internalization, and value convergence."
+        "reason": "Daily observation and reflection produce explicit persistent expectancy_updates as well as value_updates; learned action-outcome expectations and exemplar experience condition later plans/actions. This is reusable behavioral learning, not solely a plotted change in moral values."
       },
-      "learning": {
+      "social": {
         "matches": true,
-        "reason": "Introduces Moral Mirroring, an explicit observation/reflection/belief-update mechanism for learning and adapting moral values from exemplars; simulated learning is still learning."
+        "reason": "Heterogeneous followers/exemplars interact competitively and cooperatively in four role-model games. Explicitly investigates collective morality, intrinsic drives, norm internalization, and value convergence."
       },
-      "platforms": {
+      "tools": {
         "matches": true,
         "reason": "Provides a reusable configurable Resource and Morality simulation and four experimental game environments; public main.py supports configurable runs, resume/checkpoints, and provider selection."
       }
@@ -289,34 +287,32 @@
       "https://github.com/MoralAgentSim/RoleModel-Moral-Sim",
       "https://raw.githubusercontent.com/MoralAgentSim/RoleModel-Moral-Sim/main/main.py"
     ],
-    "notes": "The README says code coming soon, but current repository includes a simulator entry point, configuration, mini_game, and simulation packages. Platform recommendation rests on the actual configurable simulator plus introduced environments, not the mere code link."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning. Borderline: Daily observation and reflection produce explicit persistent expectancy_updates as well as value_updates; learned action-outcome expectations and exemplar experience condition later plans/actions. This is reusable behavioral learning, not solely a plotted change in moral values. Norm convergence can be harmful; inclusion means an implemented persistent learning mechanism, not guaranteed moral or task improvement."
   },
   {
     "image": "images/publication/acl2026_role_assignment.jpg",
     "title": "Simple Role Assignment is Extraordinarily Effective for Safety Alignment",
     "topics": [
-      "multi-agent",
-      "autonomy",
-      "learning"
+      "social"
     ],
     "category_checks": {
       "embodied": {
         "matches": false,
         "reason": "Content-safety and agentic-safety evaluations do not introduce robotic perception/control."
       },
-      "multi-agent": {
-        "matches": true,
-        "reason": "The implemented pipeline coordinates a role-conditioned generator and multiple distinct role critics; critics reject/approve and send constructive feedback for revision. Membership is grounded in this interaction, not ToM terminology alone."
+      "vision": {
+        "matches": false,
+        "reason": "No visual perception, visual representation, pose/scene geometry, visual tracking or SLAM contribution is established; text reasoning/social simulation or recommendation alone is not computer vision."
       },
-      "autonomy": {
-        "matches": true,
-        "reason": "Safety alignment and contextual human/social values encoded by guardianship roles are the central subject."
+      "self-improving": {
+        "matches": false,
+        "reason": "Critic feedback iteratively refines the answer to the current query and then returns it; no cross-query retained strategy/experience update is established. Training-free refinement alone is not self-improving agents."
       },
-      "learning": {
+      "social": {
         "matches": true,
-        "reason": "Introduces a training-free test-time reasoning/refinement method: role-conditioned generation is iteratively improved using contextual critic feedback. No weight updates are required by this taxonomy."
+        "reason": "The implemented pipeline coordinates a role-conditioned generator and multiple distinct role critics; critics reject/approve and send constructive feedback for revision. Membership is grounded in this interaction, not ToM terminology alone. Safety alignment and contextual human/social values encoded by guardianship roles are the central subject."
       },
-      "platforms": {
+      "tools": {
         "matches": false,
         "reason": "Uses existing safety benchmarks and proposes a pipeline, without evidence of a new reusable benchmark/dataset or simulation/evaluation platform artifact."
       }
@@ -325,34 +321,32 @@
       "https://arxiv.org/abs/2602.00061",
       "https://arxiv.org/html/2602.00061v1"
     ],
-    "notes": "Multi-agent is supported by distinct generator/critic feedback roles, not by assuming every Theory-of-Mind paper is multi-agent. Learning is training-free iterative reasoning/refinement."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning. Borderline: Critic feedback iteratively refines the answer to the current query and then returns it; no cross-query retained strategy/experience update is established. Training-free refinement alone is not self-improving agents."
   },
   {
     "image": "images/publication/asvo.png",
     "title": "Beyond Self-Interest: Modeling Social-Oriented Motivation for Human-like Multi-Agent Interactions",
     "topics": [
-      "multi-agent",
-      "autonomy",
-      "learning"
+      "social"
     ],
     "category_checks": {
       "embodied": {
         "matches": false,
         "reason": "School/workplace/family interactions are text-based social simulation, not robotics/visual perception."
       },
-      "multi-agent": {
-        "matches": true,
-        "reason": "Agents infer others motivational states and interact across altruistic, prosocial, individualistic, and competitive orientations."
+      "vision": {
+        "matches": false,
+        "reason": "No visual perception, visual representation, pose/scene geometry, visual tracking or SLAM contribution is established; text reasoning/social simulation or recommendation alone is not computer vision."
       },
-      "autonomy": {
-        "matches": true,
-        "reason": "Explicit desire-driven autonomy, intrinsic social motivation, SVO, and realistic social simulation are core contributions."
+      "self-improving": {
+        "matches": false,
+        "reason": "Belief/desire/SVO updates track current needs, others motivational states and profile-consistent action choice; no persistent learned strategy or action-outcome capability improvement is established beyond motivational/state tracking."
       },
-      "learning": {
+      "social": {
         "matches": true,
-        "reason": "ASVO contributes a belief/value-update and adaptive SVO-computation mechanism, using reflective inference of self/others satisfaction to adapt motivation and action selection."
+        "reason": "Agents infer others motivational states and interact across altruistic, prosocial, individualistic, and competitive orientations. Explicit desire-driven autonomy, intrinsic social motivation, SVO, and realistic social simulation are core contributions."
       },
-      "platforms": {
+      "tools": {
         "matches": false,
         "reason": "ASVO is a new agent method built on Concordia; contextual experiments and method code do not independently establish a new reusable simulation platform or released benchmark."
       }
@@ -361,68 +355,68 @@
       "https://arxiv.org/abs/2603.13890",
       "https://arxiv.org/html/2603.13890v1"
     ],
-    "notes": "All five categories independently checked against the retrieved official abstract/project. Preserve existing tags; no arbitrary cap or balancing target."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning. Borderline: Belief/desire/SVO updates track current needs, others motivational states and profile-consistent action choice; no persistent learned strategy or action-outcome capability improvement is established beyond motivational/state tracking."
   },
   {
     "image": "images/publication/recor.png",
     "title": "Reinforced Context Order Recovery for Adaptive Reasoning and Planning",
-    "topics": [
-      "learning"
-    ],
+    "topics": [],
     "category_checks": {
       "embodied": {
         "matches": false,
         "reason": "Text-token reasoning/planning tasks rather than robot perception or control."
       },
-      "multi-agent": {
+      "vision": {
         "matches": false,
-        "reason": "No interacting agents, cooperation/competition, or human-agent method is introduced."
+        "reason": "No visual perception, visual representation, pose/scene geometry, visual tracking or SLAM contribution is established; text reasoning/social simulation or recommendation alone is not computer vision."
       },
-      "autonomy": {
+      "self-improving": {
         "matches": false,
-        "reason": "Adaptive token order is unrelated to intrinsic values, motives, norms, or social simulation."
+        "reason": "ReCOR trains adaptive token-generation order for reasoning/planning; no agent experience-memory-feedback loop improving subsequent agent behavior is established."
       },
-      "learning": {
-        "matches": true,
-        "reason": "ReCOR is an RL-based self-supervised training and inference framework that learns adaptive data-dependent token-generation order."
+      "social": {
+        "matches": false,
+        "reason": "No substantive multi-agent cooperation/competition/communication, human intent/value alignment, collective norms or social-simulation contribution is established. Multiple software components or passive tracked objects alone do not qualify."
       },
-      "platforms": {
+      "tools": {
         "matches": false,
         "reason": "Evaluates reasoning/planning datasets but does not identify a new reusable benchmark/dataset or simulator/evaluation platform."
       }
     },
     "sources": [
-      "https://neurips.cc/virtual/2025/loc/san-diego/poster/116445"
+      "https://neurips.cc/virtual/2025/loc/san-diego/poster/116445",
+      "https://openreview.net/forum?id=jbLLxhnoty",
+      "https://openreview.net/pdf?id=jbLLxhnoty"
     ],
-    "notes": "All five categories independently checked against the retrieved official abstract/project. Preserve existing tags; no arbitrary cap or balancing target."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning. ZERO APPROVED DOMAINS: retain in All and its year filter; do not force a domain."
   },
   {
     "image": "images/publication/unrealzoo.png",
     "title": "UnrealZoo: Enriching Photo-realistic Virtual Worlds for Embodied AI",
     "topics": [
       "embodied",
-      "multi-agent",
-      "learning",
-      "platforms"
+      "vision",
+      "social",
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Photo-realistic 3D virtual worlds and playable humans/animals/robots/vehicles support embodied navigation and tracking."
       },
-      "multi-agent": {
+      "vision": {
+        "matches": true,
+        "reason": "Photo-realistic visual worlds, sensing/data collection and visual navigation/tracking evaluation are substantive computer-vision infrastructure."
+      },
+      "self-improving": {
+        "matches": false,
+        "reason": "Environment diversity, augmentation and distributed initial RL training are infrastructure/generalization contributions, not an explicit self-improving deployed agent mechanism."
+      },
+      "social": {
         "matches": true,
         "reason": "Optimized UnrealCV APIs explicitly enable multi-agent interactions among independently playable entities; reusable support is a valid secondary contribution."
       },
-      "autonomy": {
-        "matches": false,
-        "reason": "Open-world autonomy testing is not intrinsic motivation, value alignment, norms, or social simulation."
-      },
-      "learning": {
-        "matches": true,
-        "reason": "Environment augmentation and distributed-training tools plus controlled environmental-diversity experiments establish a secondary contribution to training generalizable RL agents; this is not inferred merely from using RL."
-      },
-      "platforms": {
+      "tools": {
         "matches": true,
         "reason": "Over 100 Unreal Engine worlds, diverse playable entities, and reusable data-collection, augmentation, distributed-training, and benchmarking APIs."
       }
@@ -430,33 +424,34 @@
     "sources": [
       "https://arxiv.org/abs/2412.20977"
     ],
-    "notes": "Learning is a secondary augmentation/training-generalization contribution; no claim that the work introduces a new RL optimizer."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/vlm_track.png",
     "title": "VLM Can Be a Good Assistant: Enhancing Embodied Visual Tracking with Self-Improving Vision-Language Models",
     "topics": [
       "embodied",
-      "learning"
+      "vision",
+      "self-improving"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Recovers embodied visual tracking failures through visual policy control and 3D spatial VLM reasoning."
       },
-      "multi-agent": {
-        "matches": false,
-        "reason": "A fast policy and a VLM assistant are internal components of one tracking system, not independently interacting social agents or a cooperation/competition task."
-      },
-      "autonomy": {
-        "matches": false,
-        "reason": "Proactive failure recovery is not intrinsic-desire autonomy, values, norms, or social simulation."
-      },
-      "learning": {
+      "vision": {
         "matches": true,
-        "reason": "Memory-augmented self-reflection learns from past failures to progressively improve VLM spatial recovery reasoning."
+        "reason": "VLM spatial visual reasoning and tracking-failure recovery directly improve active visual tracking."
       },
-      "platforms": {
+      "self-improving": {
+        "matches": true,
+        "reason": "Memory-augmented self-reflection learns from past tracking-recovery experiences to progressively improve subsequent VLM spatial reasoning and failure recovery."
+      },
+      "social": {
+        "matches": false,
+        "reason": "No substantive multi-agent cooperation/competition/communication, human intent/value alignment, collective norms or social-simulation contribution is established. Multiple software components or passive tracked objects alone do not qualify."
+      },
+      "tools": {
         "matches": false,
         "reason": "A recovery method with evaluation and project demos; no new reusable simulator or released benchmark/dataset is identified."
       }
@@ -464,67 +459,67 @@
     "sources": [
       "https://arxiv.org/abs/2505.20718"
     ],
-    "notes": "All five categories independently checked against the retrieved official abstract/project. Preserve existing tags; no arbitrary cap or balancing target."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/ACL25_main.png",
     "title": "CoMet: Metaphor-Driven Covert Communication for Multi-Agent Language Games",
     "topics": [
-      "multi-agent",
-      "learning"
+      "self-improving",
+      "social"
     ],
     "category_checks": {
       "embodied": {
         "matches": false,
         "reason": "Text-based language games, not embodied perception/control."
       },
-      "multi-agent": {
+      "vision": {
+        "matches": false,
+        "reason": "No visual perception, visual representation, pose/scene geometry, visual tracking or SLAM contribution is established; text reasoning/social simulation or recommendation alone is not computer vision."
+      },
+      "self-improving": {
+        "matches": true,
+        "reason": "CoMet stores metaphor outcomes, interpretations and revisions in a reference experience pool and retrieves relevant experiences in future games; self-play experience improves later metaphor generation (MetaSF-style experience reuse), not only the current utterance."
+      },
+      "social": {
         "matches": true,
         "reason": "Covert communication and semantic evasion in Undercover and Adversarial Taboo require strategic reasoning about other agents."
       },
-      "autonomy": {
-        "matches": false,
-        "reason": "Strategic metaphor/deception in a game is not itself value alignment, intrinsic motivation, or a contribution modeling social-simulation dynamics."
-      },
-      "learning": {
-        "matches": true,
-        "reason": "Hypothesis-based metaphor reasoning plus self-reflection and knowledge integration improve generation and interpretation of metaphors."
-      },
-      "platforms": {
+      "tools": {
         "matches": false,
         "reason": "Evaluates on existing multi-agent games; public method code is not evidence of a new platform or benchmark artifact."
       }
     },
     "sources": [
-      "https://aclanthology.org/2025.acl-long.389/"
+      "https://aclanthology.org/2025.acl-long.389/",
+      "https://aclanthology.org/2025.acl-long.389.pdf"
     ],
-    "notes": "All five categories independently checked against the retrieved official abstract/project. Preserve existing tags; no arbitrary cap or balancing target."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/ACL25_findings.png",
     "title": "Are the Values of LLMs Structurally Aligned with Humans? A Causal Perspective",
     "topics": [
-      "autonomy",
-      "learning"
+      "social"
     ],
     "category_checks": {
       "embodied": {
         "matches": false,
         "reason": "Language-model value structure and steering, not robotic perception/control."
       },
-      "multi-agent": {
+      "vision": {
         "matches": false,
-        "reason": "Compares LLMs with human value structures, but does not introduce interactive human-agent cooperation or multi-agent reasoning."
+        "reason": "No visual perception, visual representation, pose/scene geometry, visual tracking or SLAM contribution is established; text reasoning/social simulation or recommendation alone is not computer vision."
       },
-      "autonomy": {
+      "self-improving": {
+        "matches": false,
+        "reason": "Causal value analysis, role prompting and representation steering are alignment interventions, not agent learning through retained feedback/experience."
+      },
+      "social": {
         "matches": true,
         "reason": "Human/LLM value alignment and causal dependencies between value dimensions are central."
       },
-      "learning": {
-        "matches": true,
-        "reason": "Causal value graphs guide novel role-prompting and sparse-autoencoder representation-steering methods; a representation/intervention method contribution, not only an alignment survey."
-      },
-      "platforms": {
+      "tools": {
         "matches": false,
         "reason": "The abstract identifies analysis and steering methods, not a reusable released benchmark/dataset or evaluation platform."
       }
@@ -532,33 +527,33 @@
     "sources": [
       "https://aclanthology.org/2025.findings-acl.1188/"
     ],
-    "notes": "All five categories independently checked against the retrieved official abstract/project. Preserve existing tags; no arbitrary cap or balancing target."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/icml25.png",
     "title": "Behavior-agnostic Task Inference for Robust Offline In-context Reinforcement Learning",
     "topics": [
       "embodied",
-      "learning"
+      "self-improving"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "MuJoCo experiments control Ant and HalfCheetah robots under direction/velocity tasks; simulated robot control qualifies."
       },
-      "multi-agent": {
+      "vision": {
         "matches": false,
-        "reason": "Context behavior means the data-collection policy, not inference of another social agent or multi-agent cooperation."
+        "reason": "MuJoCo direction/velocity control and dynamics-based task inference do not establish visual representation/perception research."
       },
-      "autonomy": {
-        "matches": false,
-        "reason": "Adaptive task control is not intrinsic motivation, value alignment, norms, or social simulation."
-      },
-      "learning": {
+      "self-improving": {
         "matches": true,
-        "reason": "BATI introduces dynamics-based maximum-likelihood task inference robust to behavior distribution shifts in offline in-context RL."
+        "reason": "BATI infers task representations from test-time interaction context and adapts subsequent control to unseen objectives/dynamics without gradient updates; robust in-context RL explicitly meets experience-based adaptation."
       },
-      "platforms": {
+      "social": {
+        "matches": false,
+        "reason": "No substantive multi-agent cooperation/competition/communication, human intent/value alignment, collective norms or social-simulation contribution is established. Multiple software components or passive tracked objects alone do not qualify."
+      },
+      "tools": {
         "matches": false,
         "reason": "Uses existing MuJoCo environments for evaluation; no new reusable platform or benchmark/dataset contribution is identified."
       }
@@ -566,35 +561,33 @@
     "sources": [
       "https://sites.google.com/view/bati-icrl"
     ],
-    "notes": "Embodied explicitly retained: MuJoCo Ant and HalfCheetah control are sufficient; physical deployment is not required."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning. CV exclusion is contribution-based: camera use/spatial control or planning-state geometry alone is insufficient."
   },
   {
     "image": "images/publication/d2a.jpg",
     "title": "Simulating Human-like Daily Activities with Desire-driven Autonomy",
     "topics": [
-      "multi-agent",
-      "autonomy",
-      "learning",
-      "platforms"
+      "social",
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": false,
         "reason": "Textual houses and outdoor party simulation do not provide robot perception or visually grounded physical control."
       },
-      "multi-agent": {
-        "matches": true,
-        "reason": "The full paper explicitly evaluates single-agent and multi-agent settings, including social desires with two background agents in Central Park."
+      "vision": {
+        "matches": false,
+        "reason": "No visual perception, visual representation, pose/scene geometry, visual tracking or SLAM contribution is established; text reasoning/social simulation or recommendation alone is not computer vision."
       },
-      "autonomy": {
-        "matches": true,
-        "reason": "Dynamic Theory-of-Needs value systems drive intrinsic desire satisfaction, autonomous task generation, and human-like daily activity simulation."
+      "self-improving": {
+        "matches": false,
+        "reason": "Desire satisfaction state evolves and historical memory contextualizes activity selection; the method contributes motivation-driven planning, not a persistent learned strategy/skill update. No automatic qualification from needs changing or generic memory use."
       },
-      "learning": {
+      "social": {
         "matches": true,
-        "reason": "Introduces structured desire-conditioned activity reasoning: evaluate state, propose candidates, predict/evaluate desire satisfaction, and select activities. This is a new reasoning/decision mechanism rather than just a pretrained LLM being queried."
+        "reason": "The full paper explicitly evaluates single-agent and multi-agent settings, including social desires with two background agents in Central Park. Dynamic Theory-of-Needs value systems drive intrinsic desire satisfaction, autonomous task generation, and human-like daily activity simulation."
       },
-      "platforms": {
+      "tools": {
         "matches": true,
         "reason": "An explicit first contribution is a flexible Concordia-based daily-activity simulator supporting different agent types and dynamic textual environments, released with indoor/outdoor simulation scripts."
       }
@@ -604,33 +597,33 @@
       "https://arxiv.org/html/2412.06435v2",
       "https://github.com/zfw1226/D2A"
     ],
-    "notes": "Secondary interaction and simulator contributions are explicitly stated in full text; this is not limited to the single-agent example in the card. Learning membership uses the supplied broad reasoning-method definition, not gradient-based training."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning. Borderline: Desire satisfaction state evolves and historical memory contextualizes activity selection; the method contributes motivation-driven planning, not a persistent learned strategy/skill update. No automatic qualification from needs changing or generic memory use."
   },
   {
     "image": "images/publication/Richelieu.jpg",
     "title": "Richelieu: Self-Evolving LLM-Based Agents for AI Diplomacy",
     "topics": [
-      "multi-agent",
-      "learning"
+      "self-improving",
+      "social"
     ],
     "category_checks": {
       "embodied": {
         "matches": false,
         "reason": "Diplomacy is a strategic board game rather than robotic perception/control; the project page contains an unrelated tracking abstract, which is not evidence about this paper."
       },
-      "multi-agent": {
+      "vision": {
+        "matches": false,
+        "reason": "No visual perception, visual representation, pose/scene geometry, visual tracking or SLAM contribution is established; text reasoning/social simulation or recommendation alone is not computer vision."
+      },
+      "self-improving": {
+        "matches": true,
+        "reason": "Augments persistent memory through self-play and uses memory/reflection for subsequent strategic planning and negotiation; explicit agent self-evolution without human data."
+      },
+      "social": {
         "matches": true,
         "reason": "AI Diplomacy combines multi-party strategic planning, social reasoning, and goal-oriented negotiation."
       },
-      "autonomy": {
-        "matches": false,
-        "reason": "A social strategy game agent is not automatically a model of intrinsic desires, moral/value systems, or social-simulation dynamics; no such contribution is established."
-      },
-      "learning": {
-        "matches": true,
-        "reason": "Memory/reflection and self-play-based memory augmentation enable agent self-evolution without human data."
-      },
-      "platforms": {
+      "tools": {
         "matches": false,
         "reason": "Uses the existing Diplomacy game and releases example method code; no new benchmark/dataset or reusable simulator is established."
       }
@@ -639,32 +632,30 @@
       "https://sites.google.com/view/richelieu-diplomacy",
       "https://arxiv.org/abs/2407.06813"
     ],
-    "notes": "Official project page has an apparently copied, unrelated active-visual-tracking abstract. Classification instead relies on the matching arXiv abstract and existing card. No metadata/link edits requested or made."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning. Project page has copied unrelated tracking text; use matching arXiv paper, not that erroneous abstract."
   },
   {
     "image": "images/publication/usim.jpg",
     "title": "Fine-Tuning Out-of-Vocabulary Item Recommendation with User Sequence Imagination",
-    "topics": [
-      "learning"
-    ],
+    "topics": [],
     "category_checks": {
       "embodied": {
         "matches": false,
         "reason": "OOV recommendation and item embeddings are non-embodied."
       },
-      "multi-agent": {
+      "vision": {
         "matches": false,
-        "reason": "Imagined user sequences are optimization data for recommendation, not interacting agents or human-agent social reasoning."
+        "reason": "No visual perception, visual representation, pose/scene geometry, visual tracking or SLAM contribution is established; text reasoning/social simulation or recommendation alone is not computer vision."
       },
-      "autonomy": {
+      "self-improving": {
         "matches": false,
-        "reason": "User preference embeddings are not an intrinsic-motivation/value-norm/social-simulation contribution."
+        "reason": "Recommendation sequence imagination and embedding fine-tuning are predictor/model training; no self-improving autonomous agent loop is established."
       },
-      "learning": {
-        "matches": true,
-        "reason": "USIM introduces RL-based sequence imagination, recommendation-focused rewards, and embedding-transition refinement for OOV-item transfer."
+      "social": {
+        "matches": false,
+        "reason": "No substantive multi-agent cooperation/competition/communication, human intent/value alignment, collective norms or social-simulation contribution is established. Multiple software components or passive tracked objects alone do not qualify."
       },
-      "platforms": {
+      "tools": {
         "matches": false,
         "reason": "Uses existing datasets and deploys on an e-commerce service; an industrial deployment is not a released research simulation/evaluation platform."
       }
@@ -672,33 +663,33 @@
     "sources": [
       "https://openreview.net/forum?id=JyWAFGCJPl"
     ],
-    "notes": "All five categories independently checked against the retrieved official abstract/project. Preserve existing tags; no arbitrary cap or balancing target."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning. ZERO APPROVED DOMAINS: retain in All and its year filter; do not force a domain."
   },
   {
     "image": "images/publication/eccv2024.png",
     "title": "Empowering Embodied Visual Tracking with Visual Foundation Models and Offline RL",
     "topics": [
       "embodied",
-      "learning"
+      "vision"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Egocentric visual following in dynamic 3D environments, with transfer to a real robot, is embodied tracking/control."
       },
-      "multi-agent": {
-        "matches": false,
-        "reason": "Distracting targets/occluders are evaluation conditions, not a contributed multi-agent interaction or collaboration mechanism."
-      },
-      "autonomy": {
-        "matches": false,
-        "reason": "Robust tracking is not intrinsically motivated autonomy, values, norms, or social simulation."
-      },
-      "learning": {
+      "vision": {
         "matches": true,
-        "reason": "Combines offline RL recurrent-policy learning with mask re-targeting and multi-level demonstration collection to improve training efficiency, transfer, and generalization."
+        "reason": "Studies visual target tracking, masks/foundation-model visual features and visual control generalization."
       },
-      "platforms": {
+      "self-improving": {
+        "matches": false,
+        "reason": "Offline RL with demonstrations and visual foundation-model features is policy training/transfer, not explicit experience-based subsequent adaptation at deployment."
+      },
+      "social": {
+        "matches": false,
+        "reason": "No substantive multi-agent cooperation/competition/communication, human intent/value alignment, collective norms or social-simulation contribution is established. Multiple software components or passive tracked objects alone do not qualify."
+      },
+      "tools": {
         "matches": false,
         "reason": "Demonstration collection and experiments use existing environments; no independently established new reusable benchmark/dataset or simulator platform is identified."
       }
@@ -706,33 +697,33 @@
     "sources": [
       "https://arxiv.org/abs/2404.09857"
     ],
-    "notes": "All five categories independently checked against the retrieved official abstract/project. Preserve existing tags; no arbitrary cap or balancing target."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/icml24.png",
     "title": "Fast Peer Adaptation with Context-aware Exploration",
     "topics": [
-      "multi-agent",
-      "learning"
+      "self-improving",
+      "social"
     ],
     "category_checks": {
       "embodied": {
         "matches": false,
         "reason": "Poker, PO-Overcooked and Predator-Prey-W are strategic peer-adaptation testbeds; no robotic perception/control contribution is established."
       },
-      "multi-agent": {
+      "vision": {
+        "matches": false,
+        "reason": "No visual perception, visual representation, pose/scene geometry, visual tracking or SLAM contribution is established; text reasoning/social simulation or recommendation alone is not computer vision."
+      },
+      "self-improving": {
+        "matches": true,
+        "reason": "Actively collects informative feedback from unknown peers, accumulates historical context across episodes, then exploits the inferred partner/opponent strategy for a better subsequent response."
+      },
+      "social": {
         "matches": true,
         "reason": "Explicitly adapts to unknown cooperating partners and competing opponents."
       },
-      "autonomy": {
-        "matches": false,
-        "reason": "No intrinsic motives, values, safety norms, or social-simulation contribution; task reward/robot autonomy alone does not qualify."
-      },
-      "learning": {
-        "matches": true,
-        "reason": "Introduces peer-identification reward and context-aware exploration policy for fast adaptation."
-      },
-      "platforms": {
+      "tools": {
         "matches": false,
         "reason": "Evaluates on game testbeds; no separately contributed reusable benchmark, dataset or environment is identified."
       }
@@ -740,35 +731,34 @@
     "sources": [
       "https://proceedings.mlr.press/v235/ma24n.html"
     ],
-    "notes": ""
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/bi-dexhands.jpg",
     "title": "Bi-dexhands: Towards Human-level Bimanual Dexterous Manipulation",
     "topics": [
       "embodied",
-      "multi-agent",
-      "learning",
-      "platforms"
+      "social",
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Bimanual dexterous robot manipulation with physically simulated hands and objects."
       },
-      "multi-agent": {
+      "vision": {
+        "matches": false,
+        "reason": "No visual perception, visual representation, pose/scene geometry, visual tracking or SLAM contribution is established; text reasoning/social simulation or recommendation alone is not computer vision."
+      },
+      "self-improving": {
+        "matches": false,
+        "reason": "Benchmarks single/multi-agent, offline, multitask and meta-RL regimes; including meta-RL baselines does not itself establish a contributed self-improving agent mechanism."
+      },
+      "social": {
         "matches": true,
         "reason": "Heterogeneous fingers/joints/hands cooperate; MARL results address skilled bimanual coordination."
       },
-      "autonomy": {
-        "matches": false,
-        "reason": "No intrinsic motives, values, safety norms, or social-simulation contribution; task reward/robot autonomy alone does not qualify."
-      },
-      "learning": {
-        "matches": true,
-        "reason": "Studies learning design for dexterous skills through heterogeneous-agent decomposition and single/multi-agent, offline, multitask and meta-RL regimes, including task-generalization failures."
-      },
-      "platforms": {
+      "tools": {
         "matches": true,
         "reason": "Releases Isaac Gym bimanual manipulation simulator, task suite, objects, offline datasets and comprehensive RL/MARL benchmark."
       }
@@ -777,33 +767,33 @@
       "https://github.com/PKU-MARL/DexterousHands",
       "https://arxiv.org/abs/2206.08686"
     ],
-    "notes": "Four categories match. Learning is supported by the systematic skill-learning/decomposition study, not a claim that every baseline algorithm is newly invented; no year/author metadata changes."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning. CV exclusion is contribution-based: camera use/spatial control or planning-state geometry alone is insufficient."
   },
   {
     "image": "images/publication/ral23.png",
     "title": "Learning Semantic-Agnostic and Spatial-Aware Representation for Generalizable Visual-Audio Navigation",
     "topics": [
       "embodied",
-      "learning"
+      "vision"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Audio-visual navigation is spatially situated robotic perception and navigation."
       },
-      "multi-agent": {
-        "matches": false,
-        "reason": "The contribution is navigation representation, not coordination or interaction between multiple decision-making agents."
-      },
-      "autonomy": {
-        "matches": false,
-        "reason": "No intrinsic motives, values, safety norms, or social-simulation contribution; task reward/robot autonomy alone does not qualify."
-      },
-      "learning": {
+      "vision": {
         "matches": true,
-        "reason": "Novel brain-inspired semantic-agnostic, spatial-aware representation targets generalization."
+        "reason": "Learns visual-audio spatial representations for navigation; visual representation is a direct contribution."
       },
-      "platforms": {
+      "self-improving": {
+        "matches": false,
+        "reason": "Learns a generalizable visual-audio representation in training; no feedback-memory-based subsequent agent adaptation mechanism is established."
+      },
+      "social": {
+        "matches": false,
+        "reason": "No substantive multi-agent cooperation/competition/communication, human intent/value alignment, collective norms or social-simulation contribution is established. Multiple software components or passive tracked objects alone do not qualify."
+      },
+      "tools": {
         "matches": false,
         "reason": "Card identifies a method and demo, not a released benchmark/dataset or reusable environment."
       }
@@ -816,33 +806,32 @@
         "evidence": "<div class='paper-box' data-publication-year=\"2023\" data-publication-topics=\"embodied learning\"><div class='paper-box-image'><div><div class=\"badge\">IEEE RA-L</div><img src='images/publication/ral23.png' alt=\"sym\" width=\"100%\"></div></div>\n<div class='paper-box-text' markdown=\"1\">\n\n**Learning Semantic-Agnostic and Spatial-Aware Representation for Generalizable Visual-Audio Navigation**\n\nHongcheng Wang\\*, Yuxuan Wang\\*, **Fangwei Zhong**, Mingdong Wu, Yizhou Wang, Jianwei Zhang, Hao Dong\n\n***IEEE Robotics and Automation Letters (RA-L), 2023***\n\n[Paper](https://ieeexplore.ieee.org/document/10114576), [Demo](https://www.youtube.com/watch?v=cbNHeKjo3k4)\n- A brain-inspired plug-and-play method to learn a semantic-agnostic and spatial-aware representation for generalizable visual-audio navigation.\n</div>\n</div>"
       }
     ],
-    "notes": ""
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/cvpr23.png",
     "title": "GFPose: Learning 3D Human Pose Prior with Gradient Fields",
     "topics": [
-      "embodied",
-      "learning"
+      "vision"
     ],
     "category_checks": {
       "embodied": {
-        "matches": true,
-        "reason": "3D human-pose modeling and estimation fall explicitly within embodied perception in the supplied taxonomy."
-      },
-      "multi-agent": {
         "matches": false,
-        "reason": "Human poses are modeled; this is not multi-agent interaction."
+        "reason": "Pure 3D human-pose prior/modeling and estimation; no implemented physical sensorimotor loop, navigation/manipulation or robotic state-estimation contribution. Potential future robotics use does not qualify."
       },
-      "autonomy": {
-        "matches": false,
-        "reason": "No intrinsic motives, values, safety norms, or social-simulation contribution; task reward/robot autonomy alone does not qualify."
-      },
-      "learning": {
+      "vision": {
         "matches": true,
-        "reason": "Learns a versatile pose prior using gradient fields, a generative representation contribution."
+        "reason": "Learns a generative 3D human-pose prior and supports pose-estimation tasks, squarely a visual perception/modeling contribution."
       },
-      "platforms": {
+      "self-improving": {
+        "matches": false,
+        "reason": "Offline gradient-field human-pose prior learning is not an agent self-improvement loop."
+      },
+      "social": {
+        "matches": false,
+        "reason": "No substantive multi-agent cooperation/competition/communication, human intent/value alignment, collective norms or social-simulation contribution is established. Multiple software components or passive tracked objects alone do not qualify."
+      },
+      "tools": {
         "matches": false,
         "reason": "Method implementation/code and evaluation on pose tasks do not establish a new dataset or benchmark/platform."
       }
@@ -855,35 +844,35 @@
         "evidence": "<div class='paper-box' data-publication-year=\"2023\" data-publication-topics=\"embodied learning\"><div class='paper-box-image'><div><div class=\"badge\">CVPR 2023</div><img src='images/publication/cvpr23.png' alt=\"sym\" width=\"100%\"></div></div>\n<div class='paper-box-text' markdown=\"1\">\n\n**GFPose: Learning 3D Human Pose Prior with Gradient Fields**\n\nHai Ci, Mingdong Wu, Wentao Zhu, Xiaoxuan Ma, Hao Dong, **Fangwei Zhong&#x2709;**, Yizhou Wang\n\n***Proc. of the IEEE/CVF Conf. on Computer Vision and Pattern Recognition (CVPR), 2023***\n\n[Project](https://sites.google.com/view/gfpose/) <strong><span class='show_paper_citations' data='ejDz1bYAAAAJ:8k81kl-MbHgC'></span></strong>, \n[Paper](https://openaccess.thecvf.com/content/CVPR2023/html/Ci_GFPose_Learning_3D_Human_Pose_Prior_With_Gradient_Fields_CVPR_2023_paper.html), [Arxiv](https://arxiv.org/abs/2212.08641),\n[Code ![code](https://img.shields.io/github/stars/Embracing/GFPose?style=social&label=Code+Stars)](https://github.com/Embracing/GFPose) \n[![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/gfpose-learning-3d-human-pose-prior-with/multi-hypotheses-3d-human-pose-estimation-on)](https://paperswithcode.com/sota/multi-hypotheses-3d-human-pose-estimation-on?p=gfpose-learning-3d-human-pose-prior-with)\n- A versatile framework to model plausible 3D human poses in gradient fields for various applications.\n</div>\n</div>"
       }
     ],
-    "notes": ""
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/iclr23.png",
     "title": "Proactive Multi-Camera Collaboration for 3D Human Pose Estimation",
     "topics": [
       "embodied",
-      "multi-agent",
-      "learning",
-      "platforms"
+      "vision",
+      "social",
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Actively positioned cameras collaborate to perceive 3D human poses in physical scenes."
       },
-      "multi-agent": {
+      "vision": {
+        "matches": true,
+        "reason": "Active multi-view 3D human pose estimation, triangulation and camera viewpoint control are central."
+      },
+      "self-improving": {
+        "matches": false,
+        "reason": "World-dynamics auxiliaries and contribution rewards improve initial camera-policy training; no retained experience-driven subsequent adaptation beyond standard RL is established."
+      },
+      "social": {
         "matches": true,
         "reason": "Explicit MARL cooperation among camera agents."
       },
-      "autonomy": {
-        "matches": false,
-        "reason": "No intrinsic motives, values, safety norms, or social-simulation contribution; task reward/robot autonomy alone does not qualify."
-      },
-      "learning": {
-        "matches": true,
-        "reason": "World Dynamics Learning auxiliary objectives and Shapley-inspired collaborative triangulation contribution reward improve policy learning."
-      },
-      "platforms": {
+      "tools": {
         "matches": true,
         "reason": "Introduces and releases UnrealPose simulation environment, UE4 binaries, and dedicated evaluation/visualization infrastructure."
       }
@@ -892,34 +881,34 @@
       "https://sites.google.com/view/active3dpose",
       "https://github.com/Embracing/Active3DPose"
     ],
-    "notes": "All four non-autonomy categories independently match; no tag-count cap."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/aaai23.png",
     "title": "RSPT: Reconstruct Surroundings and Predict Trajectories for Generalizable Active Object Tracking",
     "topics": [
       "embodied",
-      "multi-agent",
-      "learning"
+      "vision",
+      "social"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Active tracker controls its motion, reconstructs scene geometry, and transfers to real robot scenarios."
       },
-      "multi-agent": {
+      "vision": {
+        "matches": true,
+        "reason": "Scene reconstruction and trajectory prediction explicitly support generalizable active visual object tracking."
+      },
+      "self-improving": {
+        "matches": false,
+        "reason": "Scene reconstruction/trajectory prediction are trained representations for control; standard adversarial RL training is not by itself a self-improving-agent contribution."
+      },
+      "social": {
         "matches": true,
         "reason": "Tracker policy is trained using an asymmetric dueling mechanism, i.e. adversarial tracker-target interaction, consistently with AD-VAT."
       },
-      "autonomy": {
-        "matches": false,
-        "reason": "No intrinsic motives, values, safety norms, or social-simulation contribution; task reward/robot autonomy alone does not qualify."
-      },
-      "learning": {
-        "matches": true,
-        "reason": "Structure-aware motion representation combines surroundings reconstruction and trajectory prediction; adversarial policy training improves generalization."
-      },
-      "platforms": {
+      "tools": {
         "matches": false,
         "reason": "Retrieved project establishes simulated experiments and sim-to-real deployment but does not identify a newly released reusable simulator/dataset/evaluation platform."
       }
@@ -928,33 +917,32 @@
       "https://sites.google.com/view/aot-rspt",
       "https://arxiv.org/abs/2304.03623"
     ],
-    "notes": ""
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/targf_update.gif",
     "title": "TarGF: Learning Target Gradient Field to Rearrange Objects without Explicit Goal Specification",
     "topics": [
-      "embodied",
-      "learning"
+      "embodied"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Object rearrangement is a physical manipulation/control problem."
       },
-      "multi-agent": {
+      "vision": {
         "matches": false,
-        "reason": "Multiple objects being rearranged are not by themselves multiple reasoning or interacting agents."
+        "reason": "Learns goal-layout gradient fields for rearrangement planning/control; scene configurations here are planning states, not evidence of visual perception or reconstruction research."
       },
-      "autonomy": {
+      "self-improving": {
         "matches": false,
-        "reason": "No intrinsic motives, values, safety norms, or social-simulation contribution; task reward/robot autonomy alone does not qualify."
+        "reason": "Score-matching trains a target-configuration prior for rearrangement; it does not establish ongoing feedback/experience-based agent strategy or capability improvement."
       },
-      "learning": {
-        "matches": true,
-        "reason": "Score-matching learns a target gradient field from goal configurations, enabling rearrangement without explicit goal specification."
+      "social": {
+        "matches": false,
+        "reason": "No substantive multi-agent cooperation/competition/communication, human intent/value alignment, collective norms or social-simulation contribution is established. Multiple software components or passive tracked objects alone do not qualify."
       },
-      "platforms": {
+      "tools": {
         "matches": false,
         "reason": "Released algorithm code alone is not a benchmark/platform; card does not establish a reusable environment/dataset release."
       }
@@ -965,37 +953,37 @@
         "path": "/home/zfw/.hermes/cache/scratch/publication-topic-audit-input.json",
         "index": 27,
         "evidence": "<div class='paper-box' data-publication-year=\"2022\" data-publication-topics=\"embodied learning\"><div class='paper-box-image'><div><div class=\"badge\">NeurIPS 2022</div><img src='images/publication/targf_update.gif' alt=\"sym\" width=\"100%\"></div></div>\n<div class='paper-box-text' markdown=\"1\">\n\n**TarGF: Learning Target Gradient Field to Rearrange Objects without Explicit Goal Specification**\n\nMingdong Wu\\*, **Fangwei Zhong**\\*, Yulong Xia, Hao Dong\n\n***Advances in Neural Information Processing Systems (NeurIPS), 2022***\n\n[Project](https://sites.google.com/view/targf) <strong><span class='show_paper_citations' data='ejDz1bYAAAAJ:3fE2CSJIrl8C'></span></strong>,\n[Paper](https://proceedings.neurips.cc/paper_files/paper/2022/hash/cf5a019ae9c11b4be88213ce3f85d85c-Abstract-Conference.html), [Arxiv](https://arxiv.org/pdf/2209.00853.pdf),\n[Code](https://github.com/AaronAnima/TarGF) \n- A framework based on a target gradient field trained by score-matching to tackle object rearrangement without explicit goal specification.\n</div>\n</div>"
-      }
+      },
+      "https://arxiv.org/abs/2209.00853"
     ],
-    "notes": ""
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning. CV exclusion is contribution-based: camera use/spatial control or planning-state geometry alone is insufficient."
   },
   {
     "image": "images/publication/mate.gif",
     "title": "MATE: Benchmarking Multi-Agent Reinforcement Learning in Distributed Target Coverage Control",
     "topics": [
       "embodied",
-      "multi-agent",
-      "learning",
-      "platforms"
+      "social",
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Directional cameras actively control sensing area while mobile targets transport cargo in a spatial obstacle environment."
       },
-      "multi-agent": {
+      "vision": {
+        "matches": false,
+        "reason": "Directional-camera coverage is geometric sensing/control and MARL; the evidence does not establish image-based perception or visual representation as a research contribution."
+      },
+      "self-improving": {
+        "matches": false,
+        "reason": "Population/self-play co-training is an evaluation/training setup; no specific retained-experience adaptation mechanism beyond routine RL training is established."
+      },
+      "social": {
         "matches": true,
         "reason": "Asymmetric cooperative-competitive camera and target teams, communication and self-play are central."
       },
-      "autonomy": {
-        "matches": false,
-        "reason": "No intrinsic motives, values, safety norms, or social-simulation contribution; task reward/robot autonomy alone does not qualify."
-      },
-      "learning": {
-        "matches": true,
-        "reason": "Contributes an asymmetric adversarial population/self-play learning setup and investigates co-evolution for less-exploitable sensor policies and emergent roles."
-      },
-      "platforms": {
+      "tools": {
         "matches": true,
         "reason": "Released Gym-compatible MATE simulator and all-in-one MARL benchmark cover cooperation, communication, robustness and scalability."
       }
@@ -1004,32 +992,32 @@
       "https://openreview.net/forum?id=SyoUVEyzJbE",
       "https://github.com/UnrealTracking/mate"
     ],
-    "notes": "Learning match refers to the co-evolution/training framework and investigation, not invention of MAPPO, QMIX, PSRO or other baselines. Embodied does not require photorealistic pixels."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning. CV exclusion is contribution-based: camera use/spatial control or planning-state geometry alone is insufficient."
   },
   {
     "image": "images/publication/icml22.png",
     "title": "Disentangling Disease-related Representation from Obscure for Disease Prediction",
     "topics": [
-      "learning"
+      "vision"
     ],
     "category_checks": {
       "embodied": {
         "matches": false,
         "reason": "Medical disease prediction is not robotic/embodied perception or control under this taxonomy."
       },
-      "multi-agent": {
-        "matches": false,
-        "reason": "No multi-agent cooperation, competition, human-agent interaction or multi-agent dataset contribution."
-      },
-      "autonomy": {
-        "matches": false,
-        "reason": "No intrinsic motives, values, safety norms, or social-simulation contribution; task reward/robot autonomy alone does not qualify."
-      },
-      "learning": {
+      "vision": {
         "matches": true,
-        "reason": "DAB-Net introduces disentanglement under alpha-blending generation in an encoder-decoder framework."
+        "reason": "The official PMLR abstract explicitly studies image-based disease prediction: disentangling obscured mammogram masses from gland tissue and reconstructing visual features. This is medical computer vision, not a label inferred from medicine alone."
       },
-      "platforms": {
+      "self-improving": {
+        "matches": false,
+        "reason": "Medical-image encoder-decoder disentanglement is predictor representation training, not agent self-improvement."
+      },
+      "social": {
+        "matches": false,
+        "reason": "No substantive multi-agent cooperation/competition/communication, human intent/value alignment, collective norms or social-simulation contribution is established. Multiple software components or passive tracked objects alone do not qualify."
+      },
+      "tools": {
         "matches": false,
         "reason": "Method and prediction experiments do not establish a new released benchmark/dataset or reusable platform."
       }
@@ -1040,36 +1028,36 @@
         "path": "/home/zfw/.hermes/cache/scratch/publication-topic-audit-input.json",
         "index": 29,
         "evidence": "<div class='paper-box' data-publication-year=\"2022\" data-publication-topics=\"learning\"><div class='paper-box-image'><div><div class=\"badge\">ICML 2022</div><img src='images/publication/icml22.png' alt=\"sym\" width=\"100%\"></div></div>\n<div class='paper-box-text' markdown=\"1\">\n\n**Disentangling Disease-related Representation from Obscure for Disease Prediction**\n\nChu-Ran Wang, Fei Gao, Fandong Zhang, **Fangwei Zhong&#x2709;**, Yizhou Yu, Yizhou Wang\n\n***International Conference on Machine Learning (ICML), 2022***\n\n[Paper](https://proceedings.mlr.press/v162/wang22f/wang22f.pdf)\n- A disentanglement learning strategy under the guidance of alpha blending generation in an encoder-decoder framework (DAB-Net).\n</div>\n</div>"
-      }
+      },
+      "https://proceedings.mlr.press/v162/wang22f.html"
     ],
-    "notes": ""
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/iclr22.png",
     "title": "ToM2C: Target-oriented Multi-agent Communication and Cooperation with Theory of Mind",
     "topics": [
       "embodied",
-      "multi-agent",
-      "learning"
+      "social"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Demonstrated on cooperative spatial navigation and orientation control of distributed target-covering sensors."
       },
-      "multi-agent": {
+      "vision": {
+        "matches": false,
+        "reason": "Spatial navigation and sensor-orientation experiments support communication/control; no direct visual perception/representation contribution is established."
+      },
+      "self-improving": {
+        "matches": false,
+        "reason": "Learned Theory-of-Mind prediction informs communication in the current task; no subsequent experience-based improvement mechanism beyond initial RL/predictor training is established."
+      },
+      "social": {
         "matches": true,
         "reason": "Theory-of-Mind inference guides who/when to communicate and team subgoal consensus."
       },
-      "autonomy": {
-        "matches": false,
-        "reason": "No intrinsic motives, values, safety norms, or social-simulation contribution; task reward/robot autonomy alone does not qualify."
-      },
-      "learning": {
-        "matches": true,
-        "reason": "Learns mental-state/intent models and policies plus communication reduction; substantive reasoning and learning mechanisms."
-      },
-      "platforms": {
+      "tools": {
         "matches": false,
         "reason": "Official code bundles existing MSMTC and MPE environments for reproduction; no distinct new reusable environment/benchmark contribution is established."
       }
@@ -1079,35 +1067,35 @@
       "https://arxiv.org/html/2111.09189v2",
       "https://github.com/UnrealTracking/ToM2C"
     ],
-    "notes": "Theory of Mind does not automatically imply autonomy/values. Embodied is supported by actual sensor/navigation experiments, not anthropomorphic terminology."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning. CV exclusion is contribution-based: camera use/spatial control or planning-state geometry alone is insufficient."
   },
   {
     "image": "images/publication/icml21-1.png",
     "title": "Towards Distraction-Robust Active Visual Tracking",
     "topics": [
       "embodied",
-      "multi-agent",
-      "learning",
-      "platforms"
+      "vision",
+      "social",
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Active visual tracker controls viewpoint/motion in 3D scenes with occluders and distractors."
       },
-      "multi-agent": {
+      "vision": {
+        "matches": true,
+        "reason": "Studies distraction-robust active visual tracking using visual policy learning, attention and transfer."
+      },
+      "self-improving": {
+        "matches": false,
+        "reason": "Adversarial reward design, teacher-student learning and recurrent attention train robustness; recurrence/standard RL alone do not establish self-improvement."
+      },
+      "social": {
         "matches": true,
         "reason": "Target and distractors cooperate to compete against the tracker."
       },
-      "autonomy": {
-        "matches": false,
-        "reason": "No intrinsic motives, values, safety norms, or social-simulation contribution; task reward/robot autonomy alone does not qualify."
-      },
-      "learning": {
-        "matches": true,
-        "reason": "Novel distractor reward, cross-modal teacher-student learning and recurrent attention train a distraction-robust tracker."
-      },
-      "platforms": {
+      "tools": {
         "matches": true,
         "reason": "Released configurable multi-agent 3D tracking environments and adversarial testing game support reusable robustness evaluation beyond algorithm code."
       }
@@ -1118,35 +1106,35 @@
       "https://github.com/zfw1226/active_tracking_rl/tree/distractor",
       "https://github.com/zfw1226/gym-unrealcv"
     ],
-    "notes": ""
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/advatplus.gif",
     "title": "AD-VAT+: An Asymmetric Dueling Mechanism for Learning and Understanding Visual Active Tracking",
     "topics": [
       "embodied",
-      "multi-agent",
-      "learning",
-      "platforms"
+      "vision",
+      "social",
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Learns visual active tracking by controlling tracker movement in spatial environments."
       },
-      "multi-agent": {
+      "vision": {
+        "matches": true,
+        "reason": "Visual active tracking and robust visually driven control are the main research object."
+      },
+      "self-improving": {
+        "matches": false,
+        "reason": "Auxiliary reward prediction, augmentation and two-stage adversarial RL train a tracker; no persistent adaptive learning mechanism beyond initial training is established."
+      },
+      "social": {
         "matches": true,
         "reason": "Tracker and target are opposed learnable agents in asymmetric dueling."
       },
-      "autonomy": {
-        "matches": false,
-        "reason": "No intrinsic motives, values, safety norms, or social-simulation contribution; task reward/robot autonomy alone does not qualify."
-      },
-      "learning": {
-        "matches": true,
-        "reason": "Adversarial RL, auxiliary reward prediction, two-stage training and environment augmentation are substantive learning contributions."
-      },
-      "platforms": {
+      "tools": {
         "matches": true,
         "reason": "Associated official repository explicitly supplies reusable gym-track2d environments, configurable 3D tracking environments, and evaluation entry points; it cites both AD-VAT and AD-VAT+."
       }
@@ -1156,35 +1144,34 @@
       "https://github.com/zfw1226/active_tracking_rl",
       "https://github.com/zfw1226/gym-unrealcv"
     ],
-    "notes": "Platforms is a secondary shared environment/evaluation artifact, not a claim that all environments first appeared in this journal extension."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/hitmac.png",
     "title": "Learning Multi-Agent Coordination for Enhancing Target Coverage in Directional Sensor Networks",
     "topics": [
       "embodied",
-      "multi-agent",
-      "learning",
-      "platforms"
+      "social",
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Controls orientation of directional sensors to track moving physical targets with bounded viewing range."
       },
-      "multi-agent": {
+      "vision": {
+        "matches": false,
+        "reason": "Directional-sensor target coverage is geometric cooperative control, not demonstrated image-processing or scene-perception research."
+      },
+      "self-improving": {
+        "matches": false,
+        "reason": "Hierarchical RL and target-assignment coordination are initial policy learning; no retained feedback-driven later capability adaptation is established."
+      },
+      "social": {
         "matches": true,
         "reason": "Coordinator assigns targets and distributed sensor executors coordinate coverage."
       },
-      "autonomy": {
-        "matches": false,
-        "reason": "No intrinsic motives, values, safety norms, or social-simulation contribution; task reward/robot autonomy alone does not qualify."
-      },
-      "learning": {
-        "matches": true,
-        "reason": "Hierarchical RL adds marginal-contribution approximation, self-attention and goal-conditioned observation filtering."
-      },
-      "platforms": {
+      "tools": {
         "matches": true,
         "reason": "Official README separately releases pure non-hierarchical DSN environment specifically for users to test their own algorithms."
       }
@@ -1194,35 +1181,35 @@
       "https://github.com/XuJing1022/HiT-MAC",
       "https://github.com/XuJing1022/DSN"
     ],
-    "notes": "Official project explicitly confirms NeurIPS 2020. Leave year unchanged. DSN README has a placeholder/malformed paper link; do not copy or repair it; attribution is verified from HiT-MAC README."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning. CV exclusion is contribution-based: camera use/spatial control or planning-state geometry alone is insufficient."
   },
   {
     "image": "images/publication/aaai20.png",
     "title": "Pose-Assisted Multi-Camera Collaboration for Active Object Tracking",
     "topics": [
       "embodied",
-      "multi-agent",
-      "learning",
-      "platforms"
+      "vision",
+      "social",
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Camera controllers actively track targets under visual occlusions in 3D environments."
       },
-      "multi-agent": {
+      "vision": {
+        "matches": true,
+        "reason": "Pose-assisted camera collaboration addresses visual object tracking and occlusion."
+      },
+      "self-improving": {
+        "matches": false,
+        "reason": "Pose/vision policies and switching collaboration are trained control components; switching the active controller is not self-improvement from experience."
+      },
+      "social": {
         "matches": true,
         "reason": "Cameras share pose information to collaborate on tracking."
       },
-      "autonomy": {
-        "matches": false,
-        "reason": "No intrinsic motives, values, safety norms, or social-simulation contribution; task reward/robot autonomy alone does not qualify."
-      },
-      "learning": {
-        "matches": true,
-        "reason": "Learns transferable vision-based and pose-based control with a switching collaboration mechanism; not simply a pretrained detector application."
-      },
-      "platforms": {
+      "tools": {
         "matches": true,
         "reason": "Official release documents reusable multi-camera 3D environments (MCRoom, Garden, UrbanTree) hosted in Gym-UnrealCV and executable training/evaluation interfaces."
       }
@@ -1233,34 +1220,34 @@
       "https://github.com/LilJing/pose-assisted-collaboration",
       "https://github.com/zfw1226/gym-unrealcv"
     ],
-    "notes": "Platforms match is based on associated reusable multi-camera environment suite, not just PyTorch algorithm code; environments may be shared across papers."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/e2e-real.gif",
     "title": "End-to-end Active Object Tracking and Its Real-world Deployment via Reinforcement Learning",
     "topics": [
       "embodied",
-      "learning",
-      "platforms"
+      "vision",
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Frame-to-action tracker transfers from simulation to a deployed real robot."
       },
-      "multi-agent": {
-        "matches": false,
-        "reason": "Single tracker learns against externally moving targets; no adversarial/cooperative agent-policy interaction is established here."
-      },
-      "autonomy": {
-        "matches": false,
-        "reason": "No intrinsic motives, values, safety norms, or social-simulation contribution; task reward/robot autonomy alone does not qualify."
-      },
-      "learning": {
+      "vision": {
         "matches": true,
-        "reason": "Novel end-to-end ConvNet-LSTM policy, customized rewards, environment augmentation and sim-to-real transfer methodology."
+        "reason": "End-to-end visual frame-to-action tracking and visual sim-to-real transfer are central."
       },
-      "platforms": {
+      "self-improving": {
+        "matches": false,
+        "reason": "End-to-end RL, augmentation and sim-to-real transfer train/deploy a tracker; no ongoing retained-experience improvement mechanism is established."
+      },
+      "social": {
+        "matches": false,
+        "reason": "No substantive multi-agent cooperation/competition/communication, human intent/value alignment, collective norms or social-simulation contribution is established. Multiple software components or passive tracked objects alone do not qualify."
+      },
+      "tools": {
         "matches": true,
         "reason": "Associated active-tracking project supplies Gym interfaces/virtual training environments (gym-tvizdoom and gym-unrealcv), reusable beyond the particular tracker."
       }
@@ -1270,35 +1257,35 @@
       "https://sites.google.com/site/whluoimperial/active_tracking_icml2018",
       "https://github.com/zfw1226/gym-unrealcv"
     ],
-    "notes": "Platforms is shared with the conference predecessor through the project/interface artifacts, not a claim of a newly invented simulator in the journal paper."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/advat.png",
     "title": "AD-VAT: An Asymmetric Dueling mechanism for learning Visual Active Tracking",
     "topics": [
       "embodied",
-      "multi-agent",
-      "learning",
-      "platforms"
+      "vision",
+      "social",
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Visual observations drive physical motion control of a tracker in 2D and 3D environments."
       },
-      "multi-agent": {
+      "vision": {
+        "matches": true,
+        "reason": "Studies visual active tracking using image observations and learned camera/motion control."
+      },
+      "self-improving": {
+        "matches": false,
+        "reason": "Asymmetric tracker-target adversarial RL is initial policy training; self-play alone does not establish experience-reusing subsequent adaptation under this taxonomy."
+      },
+      "social": {
         "matches": true,
         "reason": "Learnable tracker and target compete through an asymmetric dueling game."
       },
-      "autonomy": {
-        "matches": false,
-        "reason": "No intrinsic motives, values, safety norms, or social-simulation contribution; task reward/robot autonomy alone does not qualify."
-      },
-      "learning": {
-        "matches": true,
-        "reason": "Introduces adversarial RL, tracker-aware target auxiliary prediction and partial zero-sum reward for stable robust learning."
-      },
-      "platforms": {
+      "tools": {
         "matches": true,
         "reason": "Official repository releases reusable Gym Track2D environments, named 3D task environments and cross-tracker adversarial evaluation interfaces, not only model-training code."
       }
@@ -1308,34 +1295,34 @@
       "https://github.com/zfw1226/active_tracking_rl",
       "https://github.com/zfw1226/gym-unrealcv"
     ],
-    "notes": ""
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/craves.gif",
     "title": "CRAVES: Controlling Robotic Arm with a Vision-based, Economic System",
     "topics": [
       "embodied",
-      "learning",
-      "platforms"
+      "vision",
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Vision-only 3D pose estimation and control of a real low-cost robotic arm."
       },
-      "multi-agent": {
-        "matches": false,
-        "reason": "One arm and its vision/controller modules are not multiple interacting agents."
-      },
-      "autonomy": {
-        "matches": false,
-        "reason": "No intrinsic motives, values, safety norms, or social-simulation contribution; task reward/robot autonomy alone does not qualify."
-      },
-      "learning": {
+      "vision": {
         "matches": true,
-        "reason": "Semi-supervised geometric-constraint domain adaptation transfers synthetic-trained vision models; RL control also transfers from simulation."
+        "reason": "Vision-only robotic-arm 3D pose estimation and semi-supervised visual domain adaptation are direct contributions."
       },
-      "platforms": {
+      "self-improving": {
+        "matches": false,
+        "reason": "Semi-supervised synthetic-to-real visual domain adaptation is perceptual model transfer, not an agent feedback/memory learning loop improving subsequent behavior."
+      },
+      "social": {
+        "matches": false,
+        "reason": "No substantive multi-agent cooperation/competition/communication, human intent/value alignment, collective norms or social-simulation contribution is established. Multiple software components or passive tracked objects alone do not qualify."
+      },
+      "tools": {
         "matches": true,
         "reason": "Official repository releases synthetic, lab and YouTube datasets with download/usage instructions; card also identifies virtual data-collection/control environment."
       }
@@ -1345,34 +1332,34 @@
       "https://github.com/zuoym15/craves.ai",
       "https://github.com/zfw1226/gym-unrealcv"
     ],
-    "notes": "Original craves.ai domain now redirects to a domain-sale page; used official CVF abstract and author repository instead. No site links were edited."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/icml18.gif",
     "title": "End-to-end Active Object Tracking via Reinforcement Learning",
     "topics": [
       "embodied",
-      "learning",
-      "platforms"
+      "vision",
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Direct visual frame-to-action prediction controls camera movement for object following."
       },
-      "multi-agent": {
-        "matches": false,
-        "reason": "Single tracking-policy learning with target trajectories; multiple-agent policy interaction is not a contribution."
-      },
-      "autonomy": {
-        "matches": false,
-        "reason": "No intrinsic motives, values, safety norms, or social-simulation contribution; task reward/robot autonomy alone does not qualify."
-      },
-      "learning": {
+      "vision": {
         "matches": true,
-        "reason": "Proposes end-to-end recurrent visual policy learning, customized reward and environment augmentation, with generalization/transfer experiments."
+        "reason": "End-to-end visual tracking maps images to camera movement and evaluates visual generalization."
       },
-      "platforms": {
+      "self-improving": {
+        "matches": false,
+        "reason": "Recurrent frame-to-action policy learning and environment augmentation are initial RL training; recurrent state alone is not self-improvement."
+      },
+      "social": {
+        "matches": false,
+        "reason": "No substantive multi-agent cooperation/competition/communication, human intent/value alignment, collective norms or social-simulation contribution is established. Multiple software components or passive tracked objects alone do not qualify."
+      },
+      "tools": {
         "matches": true,
         "reason": "Official project explicitly states it develops gym-tvizdoom and supplies gym-unrealcv interfaces for reusable simulator interaction; these are environments/interfaces, not merely the training script."
       }
@@ -1382,32 +1369,33 @@
       "https://sites.google.com/site/whluoimperial/active_tracking_icml2018",
       "https://github.com/zfw1226/gym-unrealcv"
     ],
-    "notes": ""
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/detect-slam.png",
     "title": "Detect-SLAM: Making Object Detection and SLAM Mutually Beneficial",
     "topics": [
-      "embodied"
+      "embodied",
+      "vision"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
         "reason": "Robotic vision system combines visual SLAM, object detection and online semantic mapping in dynamic environments."
       },
-      "multi-agent": {
-        "matches": false,
-        "reason": "Detector and SLAM are cooperating software components, not multi-agent reasoning/interaction."
+      "vision": {
+        "matches": true,
+        "reason": "Joint object detection, SLAM and online semantic mapping are direct visual perception/scene-geometry research."
       },
-      "autonomy": {
+      "self-improving": {
         "matches": false,
-        "reason": "No intrinsic motives, values, safety norms, or social-simulation contribution; task reward/robot autonomy alone does not qualify."
+        "reason": "Online semantic-map updates improve current estimation/detection, not a learned agent policy/strategy or reusable experience-driven capability update."
       },
-      "learning": {
+      "social": {
         "matches": false,
-        "reason": "Retrieved abstract establishes map/detection integration and improved detection under difficult views, but no learned representation, training/adaptation procedure or reasoning-learning method beyond use of a deep detector."
+        "reason": "No substantive multi-agent cooperation/competition/communication, human intent/value alignment, collective norms or social-simulation contribution is established. Multiple software components or passive tracked objects alone do not qualify."
       },
-      "platforms": {
+      "tools": {
         "matches": false,
         "reason": "No new released benchmark/dataset/simulator or reusable evaluation infrastructure is established by the card or official abstract."
       }
@@ -1415,33 +1403,34 @@
     "sources": [
       "https://ieeexplore.ieee.org/document/8354219/"
     ],
-    "notes": "Do not infer a learning contribution merely because the system contains a neural detector. Revisit only if full text establishes an actual adaptation/learning mechanism; abstract says object-map assistance, not parameter learning."
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   },
   {
     "image": "images/publication/unrealcv.gif",
     "title": "Unrealcv: Virtual worlds for computer vision",
     "topics": [
       "embodied",
-      "platforms"
+      "vision",
+      "tools"
     ],
     "category_checks": {
       "embodied": {
         "matches": true,
-        "reason": "Virtual worlds and interactive visual sensing support embodied/robotic vision research."
+        "reason": "Reusable virtual-world interactive camera sensing/control interface supports closed-loop embodied experiments, not merely static image rendering; retained as embodied research infrastructure as well as CV/tools."
       },
-      "multi-agent": {
+      "vision": {
+        "matches": true,
+        "reason": "Reusable virtual-world image generation and interactive visual sensing infrastructure explicitly serve computer vision."
+      },
+      "self-improving": {
         "matches": false,
-        "reason": "General simulator capability is not evidence this paper contributes multi-agent reasoning or coordination."
+        "reason": "Virtual-world interfaces enable data collection/training but are not themselves a self-improving agent."
       },
-      "autonomy": {
+      "social": {
         "matches": false,
-        "reason": "No intrinsic motives, values, safety norms, or social-simulation contribution; task reward/robot autonomy alone does not qualify."
+        "reason": "No substantive multi-agent cooperation/competition/communication, human intent/value alignment, collective norms or social-simulation contribution is established. Multiple software components or passive tracked objects alone do not qualify."
       },
-      "learning": {
-        "matches": false,
-        "reason": "Research infrastructure enables model learning but card does not identify a new learning/representation/adaptation method."
-      },
-      "platforms": {
+      "tools": {
         "matches": true,
         "reason": "Open-source Unreal Engine virtual-world interface and simulator toolkit is directly a reusable platform."
       }
@@ -1454,6 +1443,6 @@
         "evidence": "<div class='paper-box' data-publication-year=\"2017\" data-publication-topics=\"embodied platforms\"><div class='paper-box-image'><div><div class=\"badge\">ACM MM 2017</div><img src='images/publication/unrealcv.gif' alt=\"sym\" width=\"100%\"></div></div>\n<div class='paper-box-text' markdown=\"1\">\n\n**Unrealcv: Virtual worlds for computer vision**\n\nWeichao Qiu, **Fangwei Zhong**, Yi Zhang, Siyuan Qiao, Zihao Xiao, Tae Soo Kim, Yizhou Wang, Alan Yuille\n\n***ACM Multimedia Open Source Software Competition, 2017***\n\n[Project](https://unrealcv.org/),\n[Paper](https://dl.acm.org/doi/pdf/10.1145/3123266.3129396),\n[Code ![code](https://img.shields.io/github/stars/unrealcv/unrealcv?style=social&label=Code+Stars)](https://github.com/unrealcv/unrealcv)\n- An open-sourced project to help computer vision researchers build virtual worlds using Unreal Engine 4 (UE4).\n</div>\n</div>"
       }
     ],
-    "notes": ""
+    "notes": "Final approved taxonomy/order; all five domains checked independently without a label cap or count quota. Reuses completed primary-source audit; self-improving is a semantic reassessment, not a rename of Learning."
   }
 ]
