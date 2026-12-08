@@ -1,0 +1,26 @@
+<div id="publication-filters" class="publication-filters" hidden>
+  <fieldset class="publication-topics">
+    <legend>Research topics</legend>
+    <div class="publication-topic-buttons">
+      <button type="button" data-publication-topic="all" aria-pressed="true">All topics</button>
+      <button type="button" data-publication-topic="embodied" aria-pressed="false">Embodied AI &amp; Perception</button>
+      <button type="button" data-publication-topic="multi-agent" aria-pressed="false">Multi-Agent Reasoning &amp; Interaction</button>
+      <button type="button" data-publication-topic="autonomy" aria-pressed="false">Autonomy, Values &amp; Social Simulation</button>
+      <button type="button" data-publication-topic="learning" aria-pressed="false">Learning &amp; Adaptation</button>
+      <button type="button" data-publication-topic="platforms" aria-pressed="false">Platforms &amp; Benchmarks</button>
+    </div>
+  </fieldset>
+  <fieldset class="publication-year-range">
+    <legend>Publication year range</legend>
+    <div class="publication-range-controls">
+      <label for="publication-year-from">From</label>
+      <select id="publication-year-from" name="publication-year-from"></select>
+      <span aria-hidden="true">–</span>
+      <label for="publication-year-to">To</label>
+      <select id="publication-year-to" name="publication-year-to"></select>
+      <button type="button" id="publication-reset">Reset filters</button>
+    </div>
+  </fieldset>
+  <p id="publication-filter-status" role="status" aria-live="polite" aria-atomic="true"></p>
+</div>
+<p id="publication-empty" hidden>No publications match this topic and year range.</p>

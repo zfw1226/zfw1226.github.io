@@ -1,0 +1,26 @@
+'use strict';
+var assert = require('assert');
+var api = require('../assets/js/publication-filters.js');
+var count = 0;
+function equal(actual, expected) { assert.deepStrictEqual(actual, expected); count += 1; }
+var normalize = api.normalizeRange;
+equal(normalize(2017, 2027, 2017, 2027, 'from'), {from: 2017, to: 2027});
+equal(normalize(2024, 2026, 2017, 2027, 'from'), {from: 2024, to: 2026});
+equal(normalize(2026, 2026, 2017, 2027, 'to'), {from: 2026, to: 2026});
+equal(normalize(2026, 2024, 2017, 2027, 'from'), {from: 2026, to: 2026});
+equal(normalize(2026, 2024, 2017, 2027, 'to'), {from: 2024, to: 2024});
+equal(normalize(2000, 2050, 2017, 2027, 'from'), {from: 2017, to: 2027});
+equal(normalize('', '', 2017, 2027, 'from'), {from: 2017, to: 2027});
+equal(normalize('invalid', NaN, 2017, 2027, 'to'), {from: 2017, to: 2027});
+equal(normalize('2023', '2025', 2017, 2027, 'from'), {from: 2023, to: 2025});
+var paper = {year: 2025, topics: ['embodied', 'learning']};
+equal(api.matchesPublication(paper, 2025, 2025, 'all'), true);
+equal(api.matchesPublication(paper, 2024, 2025, 'embodied'), true);
+equal(api.matchesPublication(paper, 2025, 2026, 'learning'), true);
+equal(api.matchesPublication(paper, 2026, 2027, 'all'), false);
+equal(api.matchesPublication(paper, 2017, 2024, 'learning'), false);
+equal(api.matchesPublication(paper, 2024, 2026, 'multi-agent'), false);
+equal(api.matchesPublication({year: NaN, topics: ['embodied']}, 2017, 2027, 'all'), false);
+equal(api.matchesPublication({year: 2027, topics: ['platforms']}, 2017, 2027, 'platforms'), true);
+equal(api.matchesPublication({year: 2017, topics: ['platforms']}, 2017, 2027, 'platforms'), true);
+console.log(count + ' publication range/topic assertions passed');

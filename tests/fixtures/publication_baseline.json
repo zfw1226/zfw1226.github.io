@@ -1,0 +1,166 @@
+[
+  {
+    "image": "images/publication/adv_grasp.jpg",
+    "sha256": "8dc1e6f622a8de0d7c0bb6c01dfc71d8c1e170b1ed1ee39bbf35c500e5ec598f"
+  },
+  {
+    "image": "images/publication/ck_arena.png",
+    "sha256": "b8f447d8c3ee64a3e7390bfc638be21356ea144308d17770069504d3f1c0f3e6"
+  },
+  {
+    "image": "images/publication/rescuebench.webp",
+    "sha256": "d694662f6f0cdc8ca1b2596b220f0ea6d14905b6590e459874e90007968728d5"
+  },
+  {
+    "image": "images/publication/edumirror.jpg",
+    "sha256": "ad5a07bb59a6e0329b523d7321d7aa9791a54c61efe91b47df18c113d543ab44"
+  },
+  {
+    "image": "images/publication/ada_tracker.jpg",
+    "sha256": "4b3e2229eb9636dff70b7e419d28da381b11dc42ad9990b5e570db01327bb1cf"
+  },
+  {
+    "image": "images/publication/hievt.png",
+    "sha256": "1b9edc3d7c5eb77526b65032098a9b347c0051be10b2b7f0e9f223558ed323cb"
+  },
+  {
+    "image": "images/publication/acl2026_desire_alignment.jpg",
+    "sha256": "feae4bb09179ff09b3459f6113e212b2c0d22f6cb7066c9cedadc8cd7c0611d4"
+  },
+  {
+    "image": "images/publication/acl2026_moral_evolution.jpg",
+    "sha256": "664470f1ca7eff6ebcabc00676307584c83902d4ebc1b8d4a741de137dcdcc00"
+  },
+  {
+    "image": "images/publication/acl2026_role_models.jpg",
+    "sha256": "30be41f43d63c5f11e7bf41dca636b3018c1fe07efb22a9238b50237937c9192"
+  },
+  {
+    "image": "images/publication/acl2026_role_assignment.jpg",
+    "sha256": "89ca007dd8aa440a54f2865b323d44bcc4a8beff1efdc456c178d5860b6f32de"
+  },
+  {
+    "image": "images/publication/asvo.png",
+    "sha256": "7dd18ee69b7c4694ece18803ac943ab502bee78aacbc91922488913a0f564d15"
+  },
+  {
+    "image": "images/publication/recor.png",
+    "sha256": "5defa28a1010f02ab67e8f5254e46ad57a95afde90528c9e70bf652cd48d16ec"
+  },
+  {
+    "image": "images/publication/unrealzoo.png",
+    "sha256": "e973fcfb1ecd21717d8911c52ca108d6701c29813203953bdee8b7e2dc5c99e2"
+  },
+  {
+    "image": "images/publication/vlm_track.png",
+    "sha256": "e1c0ac12d0794de4cb4dab8991bd8a5967cdfc7221392126b9867e06965504b3"
+  },
+  {
+    "image": "images/publication/ACL25_main.png",
+    "sha256": "c37c33639891d2dd660c3957d468d04d31d319c480a4e50ae292d9d873dd6608"
+  },
+  {
+    "image": "images/publication/ACL25_findings.png",
+    "sha256": "c9b199c1a99cff0d15d528a6b006a31f4731799de07edcdc335005343208a928"
+  },
+  {
+    "image": "images/publication/icml25.png",
+    "sha256": "99b79d7a0c5960c60b5c0b0ace516951bcc9431981b7159dde13ee22d6952eae"
+  },
+  {
+    "image": "images/publication/d2a.jpg",
+    "sha256": "2155b44175b592b8e4561ddcf480a5e9ef2084b1c434e03df9a9b102dd851f4e"
+  },
+  {
+    "image": "images/publication/Richelieu.jpg",
+    "sha256": "49bd749f8305af7f9189b06ceeffc381b87e6ce4815f6a9e5db3a16f4fa5380d"
+  },
+  {
+    "image": "images/publication/usim.jpg",
+    "sha256": "339ca0303a126a96fae144584e278780eeec8d5a42764a18708ea9aaee46d3bd"
+  },
+  {
+    "image": "images/publication/eccv2024.png",
+    "sha256": "585d8cda47a6c8d8f622a956aa1fbf9d74a01c609b7c7124ee2492309a1f59c1"
+  },
+  {
+    "image": "images/publication/icml24.png",
+    "sha256": "a0c249d67d09d8ab49bcd00c4dd4f94615419076a76fc39be8f8df6f79118ff3"
+  },
+  {
+    "image": "images/publication/bi-dexhands.jpg",
+    "sha256": "ea588e672e6b94e0f2efad03cd95440ef742cd8694610af73ce2269f1cc17fd5"
+  },
+  {
+    "image": "images/publication/ral23.png",
+    "sha256": "60056afbaf05353547826f41367d40ca9795d5aaf34a963f0fb6555f03d04535"
+  },
+  {
+    "image": "images/publication/cvpr23.png",
+    "sha256": "3b0deef5a759cc8a39e77bb8c6c0502031fae92d4ea54ca6d1f06ee5a69978c2"
+  },
+  {
+    "image": "images/publication/iclr23.png",
+    "sha256": "ab9c165edb011e6b61495263cc1bf5186b5d628687bbaca9c9f9c730742a86c5"
+  },
+  {
+    "image": "images/publication/aaai23.png",
+    "sha256": "9bd4a4f66d96c6d573e4579fc42344982501355ba85f636a5f2c995f846e293f"
+  },
+  {
+    "image": "images/publication/targf_update.gif",
+    "sha256": "4896caa47eae3778c2e5487143c331b5810aea17648f8194e7ff3c747f36f343"
+  },
+  {
+    "image": "images/publication/mate.gif",
+    "sha256": "95299228b88d55d1d5e5c15499dfcae29a4a3c0aa1bef314c554741532b43e04"
+  },
+  {
+    "image": "images/publication/icml22.png",
+    "sha256": "615c2e6294df8d522a00d4031fffe618c52006f6f1e1b3969662648e9551d9d1"
+  },
+  {
+    "image": "images/publication/iclr22.png",
+    "sha256": "f933c556a7b3b1cf1b786b1b9054eaeec7f57e4c110383c5406ad96b7c06f3a4"
+  },
+  {
+    "image": "images/publication/icml21-1.png",
+    "sha256": "62a183e145318e46bbe1d1ea600febdeced3475b69ed77b70fa19673f5a56e94"
+  },
+  {
+    "image": "images/publication/hitmac.png",
+    "sha256": "bea97f31d1aa4baeb46aae5f15e02bed5b2992392881f660db023c9a3af2e9f1"
+  },
+  {
+    "image": "images/publication/aaai20.png",
+    "sha256": "78635d73e16663be10fe5033256751c4f62c154b801d867b45f44c6ac7e14036"
+  },
+  {
+    "image": "images/publication/advatplus.gif",
+    "sha256": "4a3eac377f5fa742aeda9faa7f305026f550b1e9e9fa8136666c4a7711486ff2"
+  },
+  {
+    "image": "images/publication/advat.png",
+    "sha256": "25315de15910d9de2b06fb11bbce1c52a42b28a6fde54a5b5e5f0335c171f3fb"
+  },
+  {
+    "image": "images/publication/craves.gif",
+    "sha256": "675480bc8a5c2b316bede53761b5a5455547bb5fbd784c375b04c3b150214242"
+  },
+  {
+    "image": "images/publication/e2e-real.gif",
+    "sha256": "5641e300e2e3f73fb0b44dc171944f52b1efc922c43b129617c332947d65f831"
+  },
+  {
+    "image": "images/publication/icml18.gif",
+    "sha256": "49cb0d24f8f4ae5ddd74ec04bf4c72dc286d6d1669d478e74042ca1efa2eb591"
+  },
+  {
+    "image": "images/publication/detect-slam.png",
+    "sha256": "c10f2a2c36c06fc68cd2d188c0c784fa64e29e31f240bce616b3e7cc212f8df8"
+  },
+  {
+    "image": "images/publication/unrealcv.gif",
+    "sha256": "cb6e3f70c149a02836d109e6f17c5d218e44c33654c1b455794f8b99ac97813b"
+  }
+]

@@ -1,0 +1,105 @@
+"""Static contracts for the progressive publication browser (stdlib only)."""
+import hashlib
+import json
+from pathlib import Path
+import re
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+TOPICS = {'embodied', 'multi-agent', 'autonomy', 'learning', 'platforms'}
+
+
+def cards(source):
+    result = []
+    for start in re.finditer(r"<div class='paper-box'(?:\s[^>]*)?>", source):
+        depth = 0
+        for tag in re.finditer(r'</?div\b[^>]*>', source[start.start():]):
+            depth += -1 if tag.group().startswith('</') else 1
+            if depth == 0:
+                result.append(source[start.start():start.start() + tag.end()])
+                break
+    return result
+
+
+def normalized_card(card):
+    return re.sub(r"^<div class='paper-box'[^>]*>", "<div class='paper-box'>", card)
+
+
+class PublicationContracts(unittest.TestCase):
+    def setUp(self):
+        self.source = (ROOT / '_pages/includes/pub.md').read_text()
+        self.cards = cards(self.source)
+        self.baseline = json.loads((ROOT / 'tests/fixtures/publication_baseline.json').read_text())
+
+    def test_all_cards_preserved_without_duplicate_content(self):
+        self.assertEqual(len(self.cards), len(self.baseline))
+        observed = {}
+        for card in self.cards:
+            image_match = re.search(r"<img src='([^']+)'", card)
+            self.assertIsNotNone(image_match)
+            assert image_match is not None
+            image = image_match.group(1)
+            self.assertNotIn(image, observed)
+            observed[image] = hashlib.sha256(normalized_card(card).encode()).hexdigest()
+        self.assertEqual(observed, {r['image']: r['sha256'] for r in self.baseline})
+
+    def test_published_cards_have_explicit_valid_year_and_topics(self):
+        published = [c for c in self.cards if 'data-publication-year=' in c.split('>', 1)[0]]
+        self.assertEqual(len(published), len(self.cards) - 1)
+        for card in published:
+            opening = card.split('>', 1)[0]
+            year_match = re.search(r'data-publication-year="(\d+)"', opening)
+            assert year_match is not None, opening
+            year = int(year_match.group(1))
+            self.assertGreaterEqual(year, 2017)
+            self.assertLessEqual(year, 2027)
+            topic_match = re.search(r'data-publication-topics="([^"]+)"', opening)
+            assert topic_match is not None, opening
+            topics = topic_match.group(1).split()
+            self.assertTrue(topics)
+            self.assertTrue(set(topics) <= TOPICS)
+            self.assertEqual(len(set(topics)), len(topics))
+
+    def test_preprint_is_not_silently_included_or_moved(self):
+        self.assertNotIn('data-publication-year', self.cards[0])
+        self.assertLess(self.source.index('# 📝 Preprints'), self.source.index('# 📝 Publications'))
+        self.assertLess(self.source.index('adv_grasp.jpg'), self.source.index('id="publication-browser"'))
+
+    def test_year_groups_are_descending_and_match_their_cards(self):
+        groups = re.findall(r'<section class="publication-year-group" data-year="(\d+)"[^>]*>(.*?)</section>', self.source, re.S)
+        self.assertTrue(groups)
+        years = [int(y) for y, _ in groups]
+        self.assertEqual(years, sorted(set(years), reverse=True))
+        total = 0
+        for year, body in groups:
+            group_cards = cards(body)
+            self.assertTrue(group_cards)
+            total += len(group_cards)
+            for card in group_cards:
+                self.assertIn('data-publication-year="' + year + '"', card.split('>', 1)[0])
+        self.assertEqual(total, len(self.cards) - 1)
+
+    def test_native_controls_are_labelled_and_progressive(self):
+        controls = (ROOT / '_includes/publication-filters.html').read_text()
+        self.assertRegex(controls, r'id="publication-filters"[^>]*\bhidden')
+        for end in ['from', 'to']:
+            self.assertIn('for="publication-year-' + end + '"', controls)
+            self.assertIn('id="publication-year-' + end + '"', controls)
+        self.assertIn('type="button"', controls)
+        self.assertIn('aria-live="polite"', controls)
+        self.assertIn('{% include publication-filters.html %}', self.source)
+
+    def test_cached_runtime_assets_are_versioned_by_content(self):
+        for file, include in [('assets/css/publication-filters.css', '_includes/head/custom.html'),
+                              ('assets/js/publication-filters.js', '_includes/scripts.html')]:
+            digest = hashlib.sha256((ROOT / file).read_bytes()).hexdigest()[:12]
+            expected = "'/" + file + "' | relative_url }}?v=" + digest
+            self.assertIn(expected, (ROOT / include).read_text())
+
+    def test_tail_does_not_leak_duplicate_text_or_closing_divs(self):
+        self.assertNotIn('</div>UE4).', self.source)
+        self.assertEqual(len(re.findall(r'<div\b', self.source)), self.source.count('</div>'))
+
+
+if __name__ == '__main__':
+    unittest.main()
