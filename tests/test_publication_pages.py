@@ -1,6 +1,7 @@
 """Contracts for promotional homepage cards and standalone publications."""
 from pathlib import Path
 import re
+import json
 import unittest
 ROOT = Path(__file__).resolve().parents[1]
 SELECTED = ['rescuebench', 'edumirror', 'unrealzoo', 'comet', 'd2a', 'unrealcv']
@@ -67,6 +68,20 @@ class PublicationPageContracts(unittest.TestCase):
         self.assertIn('url: "/#selected-works"', navigation)
         self.assertIn('title: "Highlights"', navigation)
         self.assertNotIn('url: "/#-publications"', navigation)
+
+    def test_impact_channels_are_buttons_in_the_existing_link_group(self):
+        data = (ROOT / '_data/selected_works.yml').read_text()
+        media = json.loads((ROOT / 'tests/fixtures/highlights_impact_links.json').read_text())
+        self.assertEqual(len({(row['work'], row['url']) for row in media}), len(media))
+        for row in media:
+            block = re.search(r'^- id: ' + re.escape(row['work']) + r'\n(.*?)(?=^- id:|\Z)', data, re.M | re.S)
+            self.assertIsNotNone(block)
+            assert block is not None
+            self.assertIn('    - label: ' + row['label'] + '\n      url: ' + row['url'] + '\n      kind: ' + row.get('kind', 'media'), block.group())
+            self.assertTrue(row['title'] and row['evidence'] and row['publisher'])
+        template = (ROOT / '_includes/selected-works.html').read_text()
+        self.assertNotIn('Media Coverage', template)
+        self.assertIn('for link in work.links', template)
 
     def test_shared_assets_resolve_from_nested_route(self):
         for name in ['head.html', 'head/custom.html', 'scripts.html']:

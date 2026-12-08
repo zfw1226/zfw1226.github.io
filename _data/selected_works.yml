@@ -71,6 +71,9 @@
       url: https://unrealzoo.site/doc/
     - label: Paper
       url: https://openaccess.thecvf.com/content/ICCV2025/papers/Zhong_UnrealZoo_Enriching_Photo-realistic_Virtual_Worlds_for_Embodied_AI_ICCV_2025_paper.pdf
+    - label: 机器之心
+      url: https://cj.sina.com.cn/articles/view/3996876140/ee3b7d6c0010160j0
+      kind: media
 
 - id: comet
   year: 2025
@@ -92,6 +95,9 @@
       url: https://aclanthology.org/2025.acl-long.389/
     - label: Code
       url: https://github.com/Yeswolo/CoMet
+    - label: ACL 2025
+      url: https://2025.aclweb.org/program/awards/
+      kind: award
 
 - id: d2a
   year: 2025
@@ -116,6 +122,12 @@
       url: https://github.com/zfw1226/D2A
     - label: Paper
       url: https://openreview.net/forum?id=3ms8EQY7f8
+    - label: MIT科技评论
+      url: https://www.mittrchina.com/news/detail/14720
+      kind: media
+    - label: BIGAI
+      url: https://www.bigai.ai/blog/news/%E5%A6%82%E4%BD%95%E6%A8%A1%E6%8B%9F%E4%BA%BA%E7%B1%BB%E6%97%A5%E5%B8%B8%E6%B4%BB%E5%8A%A8%EF%BC%9F%E9%80%9A%E7%A0%94%E9%99%A2%E6%9E%84%E5%BB%BA%E6%AC%B2%E6%B1%82%E9%A9%B1%E5%8A%A8%E7%9A%84%E8%87%AA/
+      kind: institutional
 
 - id: unrealcv
   year: 2017
@@ -143,3 +155,6 @@
       url: https://docs.unrealcv.org/en/5.2/
     - label: Paper
       url: https://dl.acm.org/doi/pdf/10.1145/3123266.3129396
+    - label: Unreal Engine
+      url: https://www.unrealengine.com/spotlights/ue5-is-becoming-the-platform-of-choice-for-robotics-simulation
+      kind: mention

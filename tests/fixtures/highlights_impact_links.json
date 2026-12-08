@@ -1,0 +1,54 @@
+[
+  {
+    "work": "d2a",
+    "label": "MIT科技评论",
+    "publisher": "麻省理工科技评论中文网 / DeepTech深科技",
+    "url": "https://www.mittrchina.com/news/detail/14720",
+    "title": "研究人员构建欲求驱动智能体，可用于模拟人类日常活动",
+    "display_date": "2025-04-30",
+    "evidence": "研究中，该团队构建了欲求驱动智能体 D2A（Desire-driven Autonomous Agent），它主要包含价值系统（Value System）以及欲求驱动规划器（Desire-driven Planner）两个部分。",
+    "attribution_note": "Chinese publisher page credits DeepTech深科技; do not describe it as a separate English-language MIT Technology Review article. Search index displays May 1; article body displays April 30."
+  },
+  {
+    "work": "unrealzoo",
+    "label": "机器之心",
+    "publisher": "机器之心Pro",
+    "url": "https://cj.sina.com.cn/articles/view/3996876140/ee3b7d6c0010160j0",
+    "title": "ICCV 2025 Highlight | 大规模具身仿真平台UnrealZoo",
+    "display_date": "2025-11-12",
+    "evidence": "来自北京师范大学、北京航空航天大学、北京大学等机构的联合研究团队，为具身智能（Embodied AI）研究带来了具身仿真环境平台 UnrealZoo！",
+    "attribution_note": "Publisher's 机器之心Pro account on Sina; article text links the exact UnrealZoo paper, project and repository. CSDN reprint independently attributes the same report to 机器之心."
+  },
+  {
+    "work": "comet",
+    "label": "ACL 2025",
+    "kind": "award",
+    "publisher": "ACL 2025",
+    "url": "https://2025.aclweb.org/program/awards/",
+    "title": "Awards — SAC Highlights",
+    "evidence": "- **CoMet: Metaphor-Driven Covert Communication for Multi-Agent Language Games**\n\n_Shuhang Xu, Fangwei Zhong_",
+    "attribution_note": "Official SAC Highlights list, not Best Paper or Outstanding Paper."
+  },
+  {
+    "work": "unrealcv",
+    "label": "Unreal Engine",
+    "kind": "mention",
+    "publisher": "Unreal Engine / Epic Games",
+    "url": "https://www.unrealengine.com/spotlights/ue5-is-becoming-the-platform-of-choice-for-robotics-simulation",
+    "title": "UE5 is becoming the platform of choice for robotics simulation",
+    "article_date": "2026-04-08",
+    "evidence": "Frameworks such as Gym-UnrealCV and AirSim successors integrate Unreal Engine with RL pipelines for drone navigation, object tracking, and robotic control.",
+    "attribution_note": "The article mentions and links the related Gym-UnrealCV framework. Not a dedicated feature about the UnrealCV 2017 paper or an endorsement."
+  },
+  {
+    "work": "d2a",
+    "label": "BIGAI",
+    "kind": "institutional",
+    "publisher": "北京通用人工智能研究院 BIGAI",
+    "url": "https://www.bigai.ai/blog/news/%E5%A6%82%E4%BD%95%E6%A8%A1%E6%8B%9F%E4%BA%BA%E7%B1%BB%E6%97%A5%E5%B8%B8%E6%B4%BB%E5%8A%A8%EF%BC%9F%E9%80%9A%E7%A0%94%E9%99%A2%E6%9E%84%E5%BB%BA%E6%AC%B2%E6%B1%82%E9%A9%B1%E5%8A%A8%E7%9A%84%E8%87%AA/",
+    "title": "如何模拟人类日常活动？通研院构建欲求驱动的自主智能体D2A",
+    "article_date": "2025-04-27",
+    "evidence": "通研院联合北京大学、香港大学\n\n北京师范大学等高校研究者\n\n在 **ICLR 2025** 发表论文 **《Simulating Human-like Daily Activities with Desire-driven Autonomy》**",
+    "attribution_note": "Institutional research announcement, not independent media coverage."
+  }
+]
