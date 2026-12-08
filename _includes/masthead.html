@@ -1,16 +1,17 @@
-<div class="masthead">
-  <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
-        <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="{{ '/' | relative_url }}#about-me" target="_self">Homepage</a></li>
-          {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item"><a href="{{ link.url | relative_url }}" target="_self">{{ link.title }}</a></li>
-          {% endfor %}
-        </ul>
-        <ul class="hidden-links hidden"></ul>
-      </nav>
-    </div>
+<header class="masthead site-masthead">
+  <div class="masthead__inner-wrap site-nav-shell">
+    <a class="site-brand" href="{{ '/' | relative_url }}#about-me" target="_self" aria-label="Fangwei Zhong homepage">
+      <span class="site-brand-mark" aria-hidden="true">FZ</span><span class="site-brand-name">Fangwei Zhong</span>
+    </a>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <button class="site-nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="Open navigation" hidden>
+        <span class="site-nav-toggle-icon" aria-hidden="true"></span><span class="site-nav-toggle-text">Menu</span>
+      </button>
+      <ul id="site-nav-links" class="site-nav-links">
+        {% for link in site.data.navigation.main %}
+        <li><a data-nav-link href="{{ link.url | relative_url }}" target="_self"{% if page.permalink == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
   </div>
-</div>
+</header>

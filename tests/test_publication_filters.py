@@ -139,7 +139,10 @@ class PublicationContracts(unittest.TestCase):
     def test_cached_runtime_assets_are_versioned_by_content(self):
         for file, include in [('assets/css/publication-filters.css', '_includes/head/custom.html'),
                               ('assets/js/publication-filters.js', '_includes/scripts.html'),
-                              ('assets/css/selected-works.css', '_includes/head/custom.html')]:
+                              ('assets/css/selected-works.css', '_includes/head/custom.html'),
+                              ('assets/css/site-navigation.css', '_includes/head/custom.html'),
+                              ('assets/js/site-navigation.js', '_includes/scripts.html'),
+                              ('assets/js/main.min.js', '_includes/scripts.html')]:
             digest = hashlib.sha256((ROOT / file).read_bytes()).hexdigest()[:12]
             expected = "'/" + file + "' | relative_url }}?v=" + digest
             self.assertIn(expected, (ROOT / include).read_text())

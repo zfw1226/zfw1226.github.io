@@ -3,7 +3,7 @@ from pathlib import Path
 import re
 import unittest
 ROOT = Path(__file__).resolve().parents[1]
-SELECTED = ['edumirror', 'unrealzoo', 'unrealcv', 'comet', 'rescuebench']
+SELECTED = ['edumirror', 'unrealzoo', 'unrealcv', 'comet', 'rescuebench', 'd2a']
 
 class PublicationPageContracts(unittest.TestCase):
     def test_home_contains_only_promotional_selection(self):
@@ -31,7 +31,8 @@ class PublicationPageContracts(unittest.TestCase):
         template = (ROOT / '_includes/selected-works.html').read_text()
         for required in ['site.data.selected_works', 'selected-work-card', 'work.description', 'work.links', 'work.venue', 'work.distinction', 'loading="lazy"', 'id="-publications"']:
             self.assertIn(required, template)
-        self.assertIn("'/publications/' | relative_url", template)
+        self.assertEqual(template.count("'/publications/' | relative_url"), 1)
+        self.assertIn('class="selected-works-all"', template)
         self.assertIn('target="_self"', template)
         self.assertIn('role="group"', template)
         self.assertIn('source media="(prefers-reduced-motion: reduce)"', template)
@@ -41,6 +42,8 @@ class PublicationPageContracts(unittest.TestCase):
         self.assertIn('prefers-reduced-motion', css)
         self.assertRegex(css, r'@media[^}]*grid-template-columns:\s*minmax\(0,\s*1fr\)')
         self.assertIn('focus-visible', css)
+        self.assertRegex(css, r'\.selected-works-all\s*\{[^}]*background:\s*#[0-9a-fA-F]+')
+        self.assertIn('min-height: 3rem', css)
 
     def test_full_page_route_reuses_complete_list(self):
         page = (ROOT / '_pages/publications.md').read_text()

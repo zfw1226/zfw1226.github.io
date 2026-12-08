@@ -66,3 +66,17 @@
       url: https://github.com/UnrealZoo/RescueBench
     - label: Paper
       url: https://arxiv.org/abs/2606.01848
+
+- id: d2a
+  name: "D2A"
+  image: images/publication/d2a.jpg
+  image_alt: "Desire-driven autonomy for human-like daily-activity simulation"
+  venue: "ICLR 2025"
+  description: "Desire-driven LLM agents that simulate human-like daily activities in text-based environments."
+  links:
+    - label: Project
+      url: https://sites.google.com/view/desire-driven-autonomy
+    - label: Code
+      url: https://github.com/zfw1226/D2A
+    - label: Paper
+      url: https://openreview.net/forum?id=3ms8EQY7f8

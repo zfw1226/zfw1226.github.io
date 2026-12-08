@@ -2,7 +2,6 @@
 <section id="selected-works" class="selected-works" aria-labelledby="selected-works-heading">
   <div class="selected-works-header">
     <h1 id="selected-works-heading">🌟 Selected Works</h1>
-    <a href="{{ '/publications/' | relative_url }}" target="_self" class="selected-works-all">All publications <span aria-hidden="true">→</span></a>
   </div>
   <div class="selected-works-grid">
     {% for work in site.data.selected_works %}
@@ -27,5 +26,5 @@
     </article>
     {% endfor %}
   </div>
-  <p class="selected-works-footer"><a href="{{ '/publications/' | relative_url }}" target="_self">View all publications <span aria-hidden="true">→</span></a></p>
+  <p class="selected-works-footer"><a href="{{ '/publications/' | relative_url }}" target="_self" class="selected-works-all">View all publications <span aria-hidden="true">→</span></a></p>
 </section>

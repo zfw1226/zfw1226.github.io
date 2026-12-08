@@ -13,6 +13,8 @@ var $hlinks = $('#site-nav .hidden-links');
 var breaks = [];
 
 function updateNav() {
+  // This optional legacy component is absent from the redesigned masthead.
+  if (!$nav.length || !$btn.length || !$vlinks.length || !$hlinks.length) return;
 
   var availableSpace = $btn.hasClass('hidden') ? $nav.width() : $nav.width() - $btn.width() - 30;
 
