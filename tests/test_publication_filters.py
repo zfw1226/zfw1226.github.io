@@ -89,10 +89,18 @@ class PublicationContracts(unittest.TestCase):
             supported = {topic for topic, check in row['category_checks'].items() if check['matches']}
             self.assertEqual(set(row['topics']), supported)
 
-    def test_preprint_is_not_silently_included_or_moved(self):
-        self.assertNotIn('data-publication-year', self.cards[0])
-        self.assertLess(self.source.index('# 📝 Preprints'), self.source.index('# 📝 Publications'))
-        self.assertLess(self.source.index('adv_grasp.jpg'), self.source.index('id="publication-browser"'))
+    def test_preprint_is_retained_only_in_liquid_comment(self):
+        archive = re.search(r'{%\s*comment\s*%}(.*?){%\s*endcomment\s*%}', self.source, re.S)
+        self.assertIsNotNone(archive)
+        assert archive is not None
+        self.assertIn('# 📝 Preprints', archive.group(1))
+        self.assertIn('Grasparl: Dynamic Grasping via Adversarial Reinforcement Learning', archive.group(1))
+        live = re.sub(r'{%\s*comment\s*%}.*?{%\s*endcomment\s*%}', '', self.source, flags=re.S)
+        self.assertNotIn('Preprints', live)
+        self.assertNotIn('adv_grasp.jpg', live)
+        self.assertNotIn('Grasparl', live)
+        self.assertEqual(len(cards(live)), 40)
+        self.assertTrue(all('data-publication-year=' in c.split('>', 1)[0] for c in cards(live)))
 
     def test_year_groups_are_descending_and_match_their_cards(self):
         groups = re.findall(r'<section class="publication-year-group" data-year="(\d+)"[^>]*>(.*?)</section>', self.source, re.S)

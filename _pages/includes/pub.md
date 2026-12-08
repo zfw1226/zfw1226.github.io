@@ -1,3 +1,4 @@
+{% comment %}
 # 📝 Preprints
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv</div><img src='images/publication/adv_grasp.jpg' alt="sym" width="100%"></div></div>
@@ -13,6 +14,8 @@ Tianhao Wu\*, **Fangwei Zhong**\*, Yiran Geng, Hongchen Wang, Yongjian Zhu, Yizh
 - Learning to grasp moving objects with vision observation via adversarial RL.
 </div>
 </div>
+
+{% endcomment %}
 
 # 📝 Publications 
 
