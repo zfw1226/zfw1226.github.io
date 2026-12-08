@@ -58,7 +58,7 @@ Kui Wu, Beiyu Guo, Hao Chen, Shuhang Xu, Yuling Li, Yongdan Zeng, Zhoujun Li, Yi
 </div>
 </div>
 
-<div class='paper-box' data-publication-year="2026" data-publication-topics="autonomy multi-agent"><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/publication/edumirror.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2026" data-publication-topics="autonomy multi-agent platforms"><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/publication/edumirror.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **EduMirror: Modeling Educational Social Dynamics with Value-driven Multi-agent Simulation**

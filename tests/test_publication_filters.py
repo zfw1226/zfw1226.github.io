@@ -60,6 +60,13 @@ class PublicationContracts(unittest.TestCase):
             self.assertTrue(set(topics) <= TOPICS)
             self.assertEqual(len(set(topics)), len(topics))
 
+    def test_edumirror_is_also_a_platform(self):
+        card = next(c for c in self.cards if "images/publication/edumirror.jpg" in c)
+        opening = card.split('>', 1)[0]
+        topic_match = re.search(r'data-publication-topics="([^"]+)"', opening)
+        assert topic_match is not None
+        self.assertTrue({'autonomy', 'multi-agent', 'platforms'} <= set(topic_match.group(1).split()))
+
     def test_preprint_is_not_silently_included_or_moved(self):
         self.assertNotIn('data-publication-year', self.cards[0])
         self.assertLess(self.source.index('# 📝 Preprints'), self.source.index('# 📝 Publications'))
