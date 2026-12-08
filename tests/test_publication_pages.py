@@ -3,7 +3,7 @@ from pathlib import Path
 import re
 import unittest
 ROOT = Path(__file__).resolve().parents[1]
-SELECTED = ['edumirror', 'unrealzoo', 'unrealcv', 'comet', 'rescuebench', 'd2a']
+SELECTED = ['rescuebench', 'edumirror', 'unrealzoo', 'comet', 'd2a', 'unrealcv']
 
 class PublicationPageContracts(unittest.TestCase):
     def test_home_contains_only_promotional_selection(self):
@@ -22,6 +22,14 @@ class PublicationPageContracts(unittest.TestCase):
         for image in images:
             self.assertTrue((ROOT / image).is_file())
             self.assertIn("src='" + image + "'", full)
+        years = [int(y) for y in re.findall(r'^  year: (\d+)', data, re.M)]
+        self.assertEqual(years, [2026, 2026, 2025, 2025, 2025, 2017])
+        self.assertEqual(years, sorted(years, reverse=True))
+        self.assertIn('label: Live Demo', data)
+        self.assertIn('https://gest.bnu.edu.cn/edumirror/', data)
+        self.assertIn('label: Gym', data)
+        self.assertIn('https://www.modelscope.cn/organization/UnrealZoo', data)
+        self.assertIn('https://huggingface.co/datasets/WuKui-buaa/RescueBench/tree/main', data)
         self.assertIn('image_static: images/publication/unrealcv-still.webp', data)
         self.assertTrue((ROOT / 'images/publication/unrealcv-still.webp').is_file())
         self.assertNotIn('GFPose', data)
@@ -31,13 +39,17 @@ class PublicationPageContracts(unittest.TestCase):
         template = (ROOT / '_includes/selected-works.html').read_text()
         for required in ['site.data.selected_works', 'selected-work-card', 'work.description', 'work.links', 'work.venue', 'work.distinction', 'loading="lazy"', 'id="-publications"']:
             self.assertIn(required, template)
+        self.assertIn('Research Highlights', template)
+        self.assertNotIn('Selected Works', template)
         self.assertEqual(template.count("'/publications/' | relative_url"), 1)
         self.assertIn('class="selected-works-all"', template)
         self.assertIn('target="_self"', template)
         self.assertIn('role="group"', template)
         self.assertIn('source type="image/webp" media="(prefers-reduced-motion: reduce)"', template)
         css = (ROOT / 'assets/css/selected-works.css').read_text()
-        self.assertRegex(css, r'grid-template-columns:\s*repeat\(2,\s*minmax\(0,\s*1fr\)\)')
+        self.assertRegex(css, r'grid-template-columns:\s*repeat\(3,\s*minmax\(0,\s*1fr\)\)')
+        self.assertIn('@media (max-width: 68rem)', css)
+        self.assertIn('repeat(2, minmax(0, 1fr))', css)
         self.assertIn('object-fit: contain', css)
         self.assertIn('prefers-reduced-motion', css)
         self.assertRegex(css, r'@media[^}]*grid-template-columns:\s*minmax\(0,\s*1fr\)')
@@ -53,6 +65,7 @@ class PublicationPageContracts(unittest.TestCase):
         navigation = (ROOT / '_data/navigation.yml').read_text()
         self.assertIn('url: "/publications/"', navigation)
         self.assertIn('url: "/#selected-works"', navigation)
+        self.assertIn('title: "Highlights"', navigation)
         self.assertNotIn('url: "/#-publications"', navigation)
 
     def test_shared_assets_resolve_from_nested_route(self):

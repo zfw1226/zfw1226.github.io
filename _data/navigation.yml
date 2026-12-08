@@ -7,7 +7,7 @@ main:
   - title: "News"
     url: "/#-news"
 
-  - title: "Selected Works"
+  - title: "Highlights"
     url: "/#selected-works"
 
   - title: "Publications"

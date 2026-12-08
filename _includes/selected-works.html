@@ -1,7 +1,7 @@
 <span class="anchor" id="-publications"></span>
 <section id="selected-works" class="selected-works" aria-labelledby="selected-works-heading">
   <div class="selected-works-header">
-    <h1 id="selected-works-heading">🌟 Selected Works</h1>
+    <h1 id="selected-works-heading">🌟 Research Highlights</h1>
   </div>
   <div class="selected-works-grid">
     {% for work in site.data.selected_works %}
@@ -10,7 +10,7 @@
         <picture>
           {% if work.image_static %}<source type="image/webp" media="(prefers-reduced-motion: reduce)" srcset="{{ work.image_static | relative_url }}">{% endif %}
           {% if work.image_sources %}
-          <source type="image/webp" srcset="{% for asset in work.image_sources %}{{ asset.path | relative_url }} {{ asset.width }}w{% unless forloop.last %}, {% endunless %}{% endfor %}" sizes="auto, (max-width: 40rem) calc(100vw - 32px), (max-width: 925px) calc((100vw - 52px) / 2), (max-width: 1280px) calc((100vw - 330px) / 2), 490px">
+          <source type="image/webp" srcset="{% for asset in work.image_sources %}{{ asset.path | relative_url }} {{ asset.width }}w{% unless forloop.last %}, {% endunless %}{% endfor %}" sizes="auto, (max-width: 40rem) calc(100vw - 32px), (max-width: 925px) calc((100vw - 52px) / 2), (max-width: 1088px) calc((100vw - 330px) / 2), (max-width: 1280px) calc((100vw - 350px) / 3), 320px">
           {% endif %}
           <img src="{{ work.image | relative_url }}" alt="{{ work.image_alt | escape }}" width="{{ work.image_width }}" height="{{ work.image_height }}" loading="lazy" decoding="async">
         </picture>
