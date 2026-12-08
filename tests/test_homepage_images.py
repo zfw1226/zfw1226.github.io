@@ -48,6 +48,11 @@ class HomepageImageContracts(unittest.TestCase):
         self.assertIn('homepage-avatar-512.webp', author)
         self.assertIn('author.avatar | relative_url', author)
 
+    def test_interaction_scripts_are_discovered_before_image_markup(self):
+        head = (ROOT / '_includes/head/custom.html').read_text()
+        for name in ['main.min.js', 'publication-filters.js', 'site-navigation.js']:
+            self.assertRegex(head, r'<link rel="preload" as="script" href="[^\n]*' + re.escape(name) + r'[^\n]*fetchpriority="high">')
+
     def test_real_decoding_and_animation_timeline(self):
         from PIL import Image, ImageOps
         original_timelines = {}

@@ -7,6 +7,11 @@
 <meta name="msapplication-TileImage" content="{{ '/images/mstile-144x144.png' | relative_url }}?v=M44lzPylqQ">
 <meta name="msapplication-config" content="{{ '/images/browserconfig.xml' | relative_url }}?v=M44lzPylqQ">
 <meta name="theme-color" content="#ffffff">
+
+<!-- Fetch interaction code before below-the-fold images can occupy the connection pool. -->
+<link rel="preload" as="script" href="{{ '/assets/js/main.min.js' | relative_url }}?v=008e29e4f5b6" fetchpriority="high">
+<link rel="preload" as="script" href="{{ '/assets/js/publication-filters.js' | relative_url }}?v=b92f1a914822" fetchpriority="high">
+<link rel="preload" as="script" href="{{ '/assets/js/site-navigation.js' | relative_url }}?v=786657413755" fetchpriority="high">
 <link rel="stylesheet" href="{{ '/assets/css/academicons.css' | relative_url }}"/>
 <link rel="stylesheet" href="{{ '/assets/css/publication-filters.css' | relative_url }}?v=84ebac0d3764"/>
 
