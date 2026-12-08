@@ -1,0 +1,68 @@
+- id: edumirror
+  name: "EduMirror"
+  image: images/publication/edumirror.jpg
+  image_alt: "EduMirror research overview"
+  venue: "ICML 2026"
+  description: "Explore educational societies with value-driven agents and social simulation."
+  links:
+    - label: Project
+      url: https://edumirror.net/
+    - label: Platform
+      url: https://gest.bnu.edu.cn/edumirror/
+    - label: Paper
+      url: https://edumirror.net/assets/EduMirror.pdf
+
+- id: unrealzoo
+  name: "UnrealZoo"
+  image: images/publication/unrealzoo.png
+  image_alt: "UnrealZoo research overview"
+  venue: "ICCV 2025"
+  distinction: "Highlight"
+  description: "Photo-realistic virtual worlds for developing and evaluating embodied agents."
+  links:
+    - label: Project
+      url: https://unrealzoo.site/
+    - label: Code
+      url: https://github.com/UnrealZoo/unrealzoo-gym
+    - label: Paper
+      url: https://openaccess.thecvf.com/content/ICCV2025/papers/Zhong_UnrealZoo_Enriching_Photo-realistic_Virtual_Worlds_for_Embodied_AI_ICCV_2025_paper.pdf
+
+- id: unrealcv
+  name: "UnrealCV"
+  image: images/publication/unrealcv.gif
+  image_static: images/publication/unrealcv-still.webp
+  image_alt: "UnrealCV research overview"
+  venue: "ACM MM 2017"
+  description: "Connect Unreal Engine with Python to build and study agents in virtual worlds."
+  links:
+    - label: Project
+      url: https://unrealcv.org/
+    - label: Code
+      url: https://github.com/unrealcv/unrealcv
+    - label: Paper
+      url: https://dl.acm.org/doi/pdf/10.1145/3123266.3129396
+
+- id: comet
+  name: "CoMet"
+  image: images/publication/ACL25_main.png
+  image_alt: "CoMet research overview"
+  venue: "ACL 2025"
+  distinction: "Oral · SAC Highlight Award"
+  description: "Self-improving agents that communicate through metaphor in multi-agent language games."
+  links:
+    - label: Paper
+      url: https://aclanthology.org/2025.acl-long.389/
+    - label: Code
+      url: https://github.com/Yeswolo/CoMet
+
+- id: rescuebench
+  name: "RescueBench"
+  image: images/publication/rescuebench.webp
+  image_alt: "RescueBench research overview"
+  venue: "NeurIPS 2026"
+  description: "A diagnostic benchmark for multi-stage search-and-rescue in complex virtual environments."
+  links:
+    - label: Code
+      url: https://github.com/UnrealZoo/RescueBench
+    - label: Paper
+      url: https://arxiv.org/abs/2606.01848

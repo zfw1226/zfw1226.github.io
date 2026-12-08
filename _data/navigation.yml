@@ -7,11 +7,14 @@ main:
   - title: "News"
     url: "/#-news"
 
+  - title: "Selected Works"
+    url: "/#selected-works"
+
   - title: "Publications"
-    url: "/#-publications"
+    url: "/publications/"
 
   - title: "Honors and Awards"
-    url: "/#~Selected-Honors-and-Awards"
+    url: "/#-selected-honors-and-awards"
 
   - title: "Educations"
     url: "/#-educations"

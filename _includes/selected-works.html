@@ -1,0 +1,31 @@
+<span class="anchor" id="-publications"></span>
+<section id="selected-works" class="selected-works" aria-labelledby="selected-works-heading">
+  <div class="selected-works-header">
+    <h1 id="selected-works-heading">🌟 Selected Works</h1>
+    <a href="{{ '/publications/' | relative_url }}" target="_self" class="selected-works-all">All publications <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="selected-works-grid">
+    {% for work in site.data.selected_works %}
+    <article class="selected-work-card" id="work-{{ work.id | escape }}" aria-labelledby="work-title-{{ work.id | escape }}">
+      <a class="selected-work-image" rel="noopener noreferrer" href="{{ work.links.first.url | escape }}" aria-label="Explore {{ work.name | escape }}">
+        <picture>
+          {% if work.image_static %}<source media="(prefers-reduced-motion: reduce)" srcset="{{ work.image_static | relative_url }}">{% endif %}
+          <img src="{{ work.image | relative_url }}" alt="{{ work.image_alt | escape }}" loading="lazy" decoding="async">
+        </picture>
+      </a>
+      <div class="selected-work-body">
+        <div class="selected-work-meta">
+          <span class="selected-work-venue">{{ work.venue | escape }}</span>
+          {% if work.distinction %}<span class="selected-work-distinction">{{ work.distinction | escape }}</span>{% endif %}
+        </div>
+        <h2 id="work-title-{{ work.id | escape }}"><a href="{{ work.links.first.url | escape }}" rel="noopener noreferrer">{{ work.name | escape }}</a></h2>
+        <p class="selected-work-description">{{ work.description | escape }}</p>
+        <div class="selected-work-links" role="group" aria-label="{{ work.name | escape }} resources">
+          {% for link in work.links %}<a href="{{ link.url | escape }}" rel="noopener noreferrer">{{ link.label | escape }} <span aria-hidden="true">↗</span></a>{% endfor %}
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  <p class="selected-works-footer"><a href="{{ '/publications/' | relative_url }}" target="_self">View all publications <span aria-hidden="true">→</span></a></p>
+</section>

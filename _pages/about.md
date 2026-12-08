@@ -27,7 +27,7 @@ My research interests are embodied AI and multi-agent system, particularly in bu
 
 {% include_relative includes/news.md %}
 
-{% include_relative includes/pub.md %}
+{% include selected-works.html %}
 
 {% include_relative includes/honers.md %}
 

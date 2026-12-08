@@ -1,0 +1,63 @@
+"""Contracts for promotional homepage cards and standalone publications."""
+from pathlib import Path
+import re
+import unittest
+ROOT = Path(__file__).resolve().parents[1]
+SELECTED = ['edumirror', 'unrealzoo', 'unrealcv', 'comet', 'rescuebench']
+
+class PublicationPageContracts(unittest.TestCase):
+    def test_home_contains_only_promotional_selection(self):
+        source = (ROOT / '_pages/about.md').read_text()
+        self.assertIn('{% include selected-works.html %}', source)
+        self.assertNotIn('includes/pub.md', source)
+        self.assertIn('includes/news.md', source)
+        self.assertIn('includes/honers.md', source)
+
+    def test_selected_ids_and_original_images(self):
+        data = (ROOT / '_data/selected_works.yml').read_text()
+        self.assertEqual(re.findall(r'^- id: (\S+)', data, re.M), SELECTED)
+        images = re.findall(r'^  image: (\S+)', data, re.M)
+        self.assertEqual(len(images), len(SELECTED))
+        full = (ROOT / '_pages/includes/pub.md').read_text()
+        for image in images:
+            self.assertTrue((ROOT / image).is_file())
+            self.assertIn("src='" + image + "'", full)
+        self.assertIn('image_static: images/publication/unrealcv-still.webp', data)
+        self.assertTrue((ROOT / 'images/publication/unrealcv-still.webp').is_file())
+        self.assertNotIn('GFPose', data)
+        self.assertNotIn('Richelieu', data)
+
+    def test_card_template_and_responsive_presentation(self):
+        template = (ROOT / '_includes/selected-works.html').read_text()
+        for required in ['site.data.selected_works', 'selected-work-card', 'work.description', 'work.links', 'work.venue', 'work.distinction', 'loading="lazy"', 'id="-publications"']:
+            self.assertIn(required, template)
+        self.assertIn("'/publications/' | relative_url", template)
+        self.assertIn('target="_self"', template)
+        self.assertIn('role="group"', template)
+        self.assertIn('source media="(prefers-reduced-motion: reduce)"', template)
+        css = (ROOT / 'assets/css/selected-works.css').read_text()
+        self.assertRegex(css, r'grid-template-columns:\s*repeat\(2,\s*minmax\(0,\s*1fr\)\)')
+        self.assertIn('object-fit: contain', css)
+        self.assertIn('prefers-reduced-motion', css)
+        self.assertRegex(css, r'@media[^}]*grid-template-columns:\s*minmax\(0,\s*1fr\)')
+        self.assertIn('focus-visible', css)
+
+    def test_full_page_route_reuses_complete_list(self):
+        page = (ROOT / '_pages/publications.md').read_text()
+        for required in ['permalink: /publications/', 'title: "Publications"', 'include_relative includes/pub.md', "'/images/' | relative_url", 'replace:', 'author_profile: true']:
+            self.assertIn(required, page)
+        self.assertIn("replace: 'src=\"images/'", page)
+        navigation = (ROOT / '_data/navigation.yml').read_text()
+        self.assertIn('url: "/publications/"', navigation)
+        self.assertIn('url: "/#selected-works"', navigation)
+        self.assertNotIn('url: "/#-publications"', navigation)
+
+    def test_shared_assets_resolve_from_nested_route(self):
+        for name in ['head.html', 'head/custom.html', 'scripts.html']:
+            source = (ROOT / '_includes' / name).read_text()
+            self.assertNotRegex(source, r"""(?:src|href|content)=["'](?:assets|images)/""", name)
+        author = (ROOT / '_includes/author-profile.html').read_text()
+        self.assertIn('author.avatar | relative_url', author)
+
+if __name__ == '__main__':
+    unittest.main()
