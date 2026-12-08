@@ -86,7 +86,7 @@ Kui Wu, Hao Chen, Jinzhu Han, Haijun Liu, Churan Wang, Yizhou Wang, Zhoujun Li, 
 </div>
 </div>
 
-<div class='paper-box' data-publication-year="2026" data-publication-topics="embodied"><div class='paper-box-image'><div><div class="badge">FCS</div><img src='images/publication/hievt.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2026" data-publication-topics="embodied multi-agent learning platforms"><div class='paper-box-image'><div><div class="badge">FCS</div><img src='images/publication/hievt.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Hierarchical Instruction-aware Embodied Visual Tracking**
@@ -100,7 +100,7 @@ Kui Wu, Hao Chen, Churan Wang, Fakhri Karray, Zhoujun Li, Yizhou Wang, **Fangwei
 </div>
 </div>
 
-<div class='paper-box' data-publication-year="2026" data-publication-topics="embodied multi-agent"><div class='paper-box-image'><div><div class="badge">ACL 2026</div><img src='images/publication/acl2026_desire_alignment.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2026" data-publication-topics="embodied multi-agent autonomy learning platforms"><div class='paper-box-image'><div><div class="badge">ACL 2026</div><img src='images/publication/acl2026_desire_alignment.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Communication-Efficient Desire Alignment for Proactive Embodied Human–Agent Interaction**
@@ -114,7 +114,7 @@ Yuanfei Wang, Xinju Huang, **Fangwei Zhong**&#x2709;, Yaodong Yang, Yizhou Wang,
 </div>
 </div>
 
-<div class='paper-box' data-publication-year="2026" data-publication-topics="autonomy multi-agent"><div class='paper-box-image'><div><div class="badge">ACL 2026</div><img src='images/publication/acl2026_moral_evolution.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2026" data-publication-topics="autonomy multi-agent learning platforms"><div class='paper-box-image'><div><div class="badge">ACL 2026</div><img src='images/publication/acl2026_moral_evolution.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **An LLM-based Agent Simulation Approach to the Study of Moral Evolution**
@@ -128,7 +128,7 @@ Ziheng Zhou, Huacong Tang, Mingjie Bi, Yipeng Kang, Wanying He, Fang Sun, Yizhou
 </div>
 </div>
 
-<div class='paper-box' data-publication-year="2026" data-publication-topics="autonomy multi-agent"><div class='paper-box-image'><div><div class="badge">ACL 2026</div><img src='images/publication/acl2026_role_models.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2026" data-publication-topics="autonomy multi-agent learning platforms"><div class='paper-box-image'><div><div class="badge">ACL 2026</div><img src='images/publication/acl2026_role_models.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **How do Role Models Shape Collective Morality? Exemplar-Driven Moral Learning in Multi-Agent Simulation**
@@ -142,7 +142,7 @@ Junjie Liao, Huacong Tang, Ziheng Zhou, Yizhou Wang, **Fangwei Zhong&#x2709;**
 </div>
 </div>
 
-<div class='paper-box' data-publication-year="2026" data-publication-topics="autonomy"><div class='paper-box-image'><div><div class="badge">ACL 2026</div><img src='images/publication/acl2026_role_assignment.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2026" data-publication-topics="autonomy multi-agent learning"><div class='paper-box-image'><div><div class="badge">ACL 2026</div><img src='images/publication/acl2026_role_assignment.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Simple Role Assignment is Extraordinarily Effective for Safety Alignment**
@@ -156,7 +156,7 @@ Ziheng Zhou, Jiakun Ding, Zhaowei Zhang, Ruosen Gao, Yingnian Wu, Demetri Terzop
 </div>
 </div>
 
-<div class='paper-box' data-publication-year="2026" data-publication-topics="autonomy multi-agent"><div class='paper-box-image'><div><div class="badge">AAMAS 2026</div><img src='images/publication/asvo.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2026" data-publication-topics="autonomy multi-agent learning"><div class='paper-box-image'><div><div class="badge">AAMAS 2026</div><img src='images/publication/asvo.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Beyond Self-Interest: Modeling Social-Oriented Motivation for Human-like Multi-Agent Interactions**
@@ -189,7 +189,7 @@ Long Ma, **Fangwei Zhong&#x2709;**, Yizhou Wang
 </div>
 </div>
 
-<div class='paper-box' data-publication-year="2025" data-publication-topics="embodied platforms"><div class='paper-box-image'><div><div class="badge">ICCV 2025</div><img src='images/publication/unrealzoo.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2025" data-publication-topics="embodied platforms multi-agent learning"><div class='paper-box-image'><div><div class="badge">ICCV 2025</div><img src='images/publication/unrealzoo.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **UnrealZoo: Enriching Photo-realistic Virtual Worlds for Embodied AI**
@@ -230,7 +230,7 @@ Shuhang Xu, **Fangwei Zhong&#x2709;**
 </div>
 </div>
 
-<div class='paper-box' data-publication-year="2025" data-publication-topics="autonomy"><div class='paper-box-image'><div><div class="badge">ACL 2025</div><img src='images/publication/ACL25_findings.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2025" data-publication-topics="autonomy learning"><div class='paper-box-image'><div><div class="badge">ACL 2025</div><img src='images/publication/ACL25_findings.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 **Are the Values of LLMs Structurally Aligned with Humans? A Causal Perspective**
 
@@ -256,7 +256,7 @@ Long Ma, **Fangwei Zhong&#x2709;**, Yizhou Wang
 </div>
 </div>
 
-<div class='paper-box' data-publication-year="2025" data-publication-topics="autonomy"><div class='paper-box-image'><div><div class="badge">ICLR 2025</div><img src='images/publication/d2a.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2025" data-publication-topics="autonomy multi-agent learning platforms"><div class='paper-box-image'><div><div class="badge">ICLR 2025</div><img src='images/publication/d2a.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 **Simulating Human-like Daily Activities with Desire-driven Autonomy**
 
@@ -340,7 +340,7 @@ Long Ma\*, Yuanfei Wang\*, **Fangwei Zhong&#x2709;**, Song-Chun Zhu, Yizhou Wang
 <section class="publication-year-group" data-year="2023" aria-labelledby="publication-year-2023" markdown="1">
 <h2 class="publication-year-heading" id="publication-year-2023">2023</h2>
 
-<div class='paper-box' data-publication-year="2023" data-publication-topics="embodied platforms"><div class='paper-box-image'><div><div class="badge">IEEE T-PAMI</div><img src='images/publication/bi-dexhands.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2023" data-publication-topics="embodied multi-agent learning platforms"><div class='paper-box-image'><div><div class="badge">IEEE T-PAMI</div><img src='images/publication/bi-dexhands.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Bi-dexhands: Towards Human-level Bimanual Dexterous Manipulation**
@@ -385,7 +385,7 @@ Hai Ci, Mingdong Wu, Wentao Zhu, Xiaoxuan Ma, Hao Dong, **Fangwei Zhong&#x2709;*
 </div>
 </div>
 
-<div class='paper-box' data-publication-year="2023" data-publication-topics="embodied multi-agent"><div class='paper-box-image'><div><div class="badge">ICLR 2023</div><img src='images/publication/iclr23.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2023" data-publication-topics="embodied multi-agent learning platforms"><div class='paper-box-image'><div><div class="badge">ICLR 2023</div><img src='images/publication/iclr23.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Proactive Multi-Camera Collaboration for 3D Human Pose Estimation**
@@ -400,7 +400,7 @@ Hai Ci\*, Mickel Liu\*, Xuehai Pan\*, **Fangwei Zhong&#x2709;**, Yizhou Wang
 </div>
 </div>
 
-<div class='paper-box' data-publication-year="2023" data-publication-topics="embodied learning"><div class='paper-box-image'><div><div class="badge">AAAI 2023</div><img src='images/publication/aaai23.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2023" data-publication-topics="embodied learning multi-agent"><div class='paper-box-image'><div><div class="badge">AAAI 2023</div><img src='images/publication/aaai23.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **RSPT: Reconstruct Surroundings and Predict Trajectories for Generalizable Active Object Tracking**
@@ -435,7 +435,7 @@ Mingdong Wu\*, **Fangwei Zhong**\*, Yulong Xia, Hao Dong
 </div>
 </div>
 
-<div class='paper-box' data-publication-year="2022" data-publication-topics="multi-agent platforms"><div class='paper-box-image'><div><div class="badge">NeurIPS D&B 2022</div><img src='images/publication/mate.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2022" data-publication-topics="multi-agent platforms embodied learning"><div class='paper-box-image'><div><div class="badge">NeurIPS D&B 2022</div><img src='images/publication/mate.gif' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **MATE: Benchmarking Multi-Agent Reinforcement Learning in Distributed Target Coverage Control**
@@ -466,7 +466,7 @@ Chu-Ran Wang, Fei Gao, Fandong Zhang, **Fangwei Zhong&#x2709;**, Yizhou Yu, Yizh
 </div>
 </div>
 
-<div class='paper-box' data-publication-year="2022" data-publication-topics="multi-agent"><div class='paper-box-image'><div><div class="badge">ICLR 2022</div><img src='images/publication/iclr22.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2022" data-publication-topics="multi-agent embodied learning"><div class='paper-box-image'><div><div class="badge">ICLR 2022</div><img src='images/publication/iclr22.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **ToM2C: Target-oriented Multi-agent Communication and Cooperation with Theory of Mind**
@@ -485,7 +485,7 @@ Yuanfei Wang\*, **Fangwei Zhong**\*, Jing Xu, Yizhou Wang
 <section class="publication-year-group" data-year="2021" aria-labelledby="publication-year-2021" markdown="1">
 <h2 class="publication-year-heading" id="publication-year-2021">2021</h2>
 
-<div class='paper-box' data-publication-year="2021" data-publication-topics="embodied multi-agent"><div class='paper-box-image'><div><div class="badge">ICML 2021</div><img src='images/publication/icml21-1.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2021" data-publication-topics="embodied multi-agent learning platforms"><div class='paper-box-image'><div><div class="badge">ICML 2021</div><img src='images/publication/icml21-1.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Towards Distraction-Robust Active Visual Tracking**
@@ -503,7 +503,7 @@ Yuanfei Wang\*, **Fangwei Zhong**\*, Jing Xu, Yizhou Wang
 </div>
 </div>
 
-<div class='paper-box' data-publication-year="2021" data-publication-topics="embodied multi-agent"><div class='paper-box-image'><div><div class="badge">IEEE TPAMI</div><img src='images/publication/advatplus.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2021" data-publication-topics="embodied multi-agent learning platforms"><div class='paper-box-image'><div><div class="badge">IEEE TPAMI</div><img src='images/publication/advatplus.gif' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **AD-VAT+: An Asymmetric Dueling Mechanism for Learning and Understanding Visual Active Tracking**
@@ -525,7 +525,7 @@ Yuanfei Wang\*, **Fangwei Zhong**\*, Jing Xu, Yizhou Wang
 <section class="publication-year-group" data-year="2020" aria-labelledby="publication-year-2020" markdown="1">
 <h2 class="publication-year-heading" id="publication-year-2020">2020</h2>
 
-<div class='paper-box' data-publication-year="2020" data-publication-topics="multi-agent"><div class='paper-box-image'><div><div class="badge">NeurIPS 2020</div><img src='images/publication/hitmac.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2020" data-publication-topics="multi-agent embodied learning platforms"><div class='paper-box-image'><div><div class="badge">NeurIPS 2020</div><img src='images/publication/hitmac.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Learning Multi-Agent Coordination for Enhancing Target Coverage in Directional Sensor Networks**
@@ -541,7 +541,7 @@ Jing Xu*, **Fangwei Zhong**\*, Yizhou Wang
 </div>
 </div>
 
-<div class='paper-box' data-publication-year="2020" data-publication-topics="embodied multi-agent"><div class='paper-box-image'><div><div class="badge">AAAI 2020</div><img src='images/publication/aaai20.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2020" data-publication-topics="embodied multi-agent learning platforms"><div class='paper-box-image'><div><div class="badge">AAAI 2020</div><img src='images/publication/aaai20.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 ***Pose-Assisted Multi-Camera Collaboration for Active Object Tracking***
@@ -559,7 +559,7 @@ Jing Li\*, Jing Xu\*, **Fangwei Zhong***, Xiangyu Kong, Yu Qiao, Yizhou Wang
 </div>
 </div>
 
-<div class='paper-box' data-publication-year="2020" data-publication-topics="embodied"><div class='paper-box-image'><div><div class="badge">IEEE TPAMI</div><img src='images/publication/e2e-real.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2020" data-publication-topics="embodied learning platforms"><div class='paper-box-image'><div><div class="badge">IEEE TPAMI</div><img src='images/publication/e2e-real.gif' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **End-to-end Active Object Tracking and Its Real-world Deployment via Reinforcement Learning**
@@ -580,7 +580,7 @@ Wenhan Luo\*, Peng Sun\*, **Fangwei Zhong**\*, Wei Liu, Tong Zhang, Yizhou Wang
 <section class="publication-year-group" data-year="2019" aria-labelledby="publication-year-2019" markdown="1">
 <h2 class="publication-year-heading" id="publication-year-2019">2019</h2>
 
-<div class='paper-box' data-publication-year="2019" data-publication-topics="embodied multi-agent"><div class='paper-box-image'><div><div class="badge">ICLR 2019</div><img src='images/publication/advat.png' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2019" data-publication-topics="embodied multi-agent learning platforms"><div class='paper-box-image'><div><div class="badge">ICLR 2019</div><img src='images/publication/advat.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **AD-VAT: An Asymmetric Dueling mechanism for learning Visual Active Tracking**
@@ -596,7 +596,7 @@ Wenhan Luo\*, Peng Sun\*, **Fangwei Zhong**\*, Wei Liu, Tong Zhang, Yizhou Wang
 </div>
 </div>
 
-<div class='paper-box' data-publication-year="2019" data-publication-topics="embodied learning"><div class='paper-box-image'><div><div class="badge">CVPR 2019</div><img src='images/publication/craves.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2019" data-publication-topics="embodied learning platforms"><div class='paper-box-image'><div><div class="badge">CVPR 2019</div><img src='images/publication/craves.gif' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **CRAVES: Controlling Robotic Arm with a Vision-based, Economic System**
@@ -621,7 +621,7 @@ Yiming Zuo\*, Weichao Qiu\*, Lingxi Xie, **Fangwei Zhong**, Yizhou Wang, Alan L 
 <section class="publication-year-group" data-year="2018" aria-labelledby="publication-year-2018" markdown="1">
 <h2 class="publication-year-heading" id="publication-year-2018">2018</h2>
 
-<div class='paper-box' data-publication-year="2018" data-publication-topics="embodied"><div class='paper-box-image'><div><div class="badge">ICML 2018</div><img src='images/publication/icml18.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box' data-publication-year="2018" data-publication-topics="embodied learning platforms"><div class='paper-box-image'><div><div class="badge">ICML 2018</div><img src='images/publication/icml18.gif' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **End-to-end Active Object Tracking via Reinforcement Learning**

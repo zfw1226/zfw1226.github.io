@@ -67,6 +67,30 @@ class PublicationContracts(unittest.TestCase):
         assert topic_match is not None
         self.assertTrue({'autonomy', 'multi-agent', 'platforms'} <= set(topic_match.group(1).split()))
 
+    def test_bidexhands_retains_all_four_matching_topics(self):
+        card = next(c for c in self.cards if "images/publication/bi-dexhands.jpg" in c)
+        opening = card.split('>', 1)[0]
+        topic_match = re.search(r'data-publication-topics="([^"]+)"', opening)
+        assert topic_match is not None
+        self.assertTrue({'embodied', 'multi-agent', 'learning', 'platforms'} <= set(topic_match.group(1).split()))
+
+    def test_every_reviewed_membership_is_retained(self):
+        reviewed = json.loads((ROOT / 'tests/fixtures/publication_topics.json').read_text())
+        expected = {row['image']: set(row['topics']) for row in reviewed}
+        actual = {}
+        for card in self.cards[1:]:
+            image_match = re.search(r"<img src='([^']+)'", card)
+            topic_match = re.search(r'data-publication-topics="([^"]+)"', card.split('>', 1)[0])
+            assert image_match is not None and topic_match is not None
+            actual[image_match.group(1)] = set(topic_match.group(1).split())
+        self.assertEqual(actual, expected)
+        self.assertEqual(len(reviewed), len(expected))
+        for row in reviewed:
+            self.assertEqual(set(row['category_checks']), TOPICS)
+            supported = {topic for topic, check in row['category_checks'].items() if check['matches']}
+            self.assertEqual(set(row['topics']), supported)
+        self.assertTrue(any(len(row['topics']) == len(TOPICS) for row in reviewed))
+
     def test_preprint_is_not_silently_included_or_moved(self):
         self.assertNotIn('data-publication-year', self.cards[0])
         self.assertLess(self.source.index('# 📝 Preprints'), self.source.index('# 📝 Publications'))
