@@ -35,7 +35,7 @@ class PublicationPageContracts(unittest.TestCase):
         self.assertIn('class="selected-works-all"', template)
         self.assertIn('target="_self"', template)
         self.assertIn('role="group"', template)
-        self.assertIn('source media="(prefers-reduced-motion: reduce)"', template)
+        self.assertIn('source type="image/webp" media="(prefers-reduced-motion: reduce)"', template)
         css = (ROOT / 'assets/css/selected-works.css').read_text()
         self.assertRegex(css, r'grid-template-columns:\s*repeat\(2,\s*minmax\(0,\s*1fr\)\)')
         self.assertIn('object-fit: contain', css)

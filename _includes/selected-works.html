@@ -8,8 +8,11 @@
     <article class="selected-work-card" id="work-{{ work.id | escape }}" aria-labelledby="work-title-{{ work.id | escape }}">
       <a class="selected-work-image" rel="noopener noreferrer" href="{{ work.links.first.url | escape }}" aria-label="Explore {{ work.name | escape }}">
         <picture>
-          {% if work.image_static %}<source media="(prefers-reduced-motion: reduce)" srcset="{{ work.image_static | relative_url }}">{% endif %}
-          <img src="{{ work.image | relative_url }}" alt="{{ work.image_alt | escape }}" loading="lazy" decoding="async">
+          {% if work.image_static %}<source type="image/webp" media="(prefers-reduced-motion: reduce)" srcset="{{ work.image_static | relative_url }}">{% endif %}
+          {% if work.image_sources %}
+          <source type="image/webp" srcset="{% for asset in work.image_sources %}{{ asset.path | relative_url }} {{ asset.width }}w{% unless forloop.last %}, {% endunless %}{% endfor %}" sizes="auto, (max-width: 40rem) calc(100vw - 32px), (max-width: 925px) calc((100vw - 52px) / 2), (max-width: 1280px) calc((100vw - 330px) / 2), 490px">
+          {% endif %}
+          <img src="{{ work.image | relative_url }}" alt="{{ work.image_alt | escape }}" width="{{ work.image_width }}" height="{{ work.image_height }}" loading="lazy" decoding="async">
         </picture>
       </a>
       <div class="selected-work-body">

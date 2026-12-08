@@ -5,7 +5,14 @@
 <div itemscope itemtype="http://schema.org/Person" class="profile_box">
 
   <div class="author__avatar">
+    {% if author.avatar == 'images/android-chrome-512x512.png' %}
+    <picture>
+      <source type="image/webp" srcset="{{ '/images/optimized/homepage/homepage-avatar-128.webp' | relative_url }} 128w, {{ '/images/optimized/homepage/homepage-avatar-256.webp' | relative_url }} 256w, {{ '/images/optimized/homepage/homepage-avatar-512.webp' | relative_url }} 512w" sizes="(max-width: 925px) 75px, 175px">
+      <img src="{{ author.avatar | relative_url }}" class="author__avatar" alt="{{ author.name }}" width="512" height="512" fetchpriority="high" decoding="async">
+    </picture>
+    {% else %}
     <img src="{{ author.avatar | relative_url }}" class="author__avatar" alt="{{ author.name }}">
+    {% endif %}
   </div>
 
   <div class="author__content">
