@@ -154,12 +154,15 @@
     - label: Code
       url: https://github.com/unrealcv/unrealcv
       show_stars: true
+    - label: Gym
+      url: https://github.com/zfw1226/gym-unrealcv
+      show_stars: true
     - label: Docs
       url: https://docs.unrealcv.org/en/5.2/
       secondary: true
     - label: Paper
       url: https://dl.acm.org/doi/pdf/10.1145/3123266.3129396
-    - label: Unreal Engine
+    - label: UE Spotlight
       url: https://www.unrealengine.com/spotlights/ue5-is-becoming-the-platform-of-choice-for-robotics-simulation
       kind: mention
       secondary: true

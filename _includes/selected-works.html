@@ -27,7 +27,7 @@
           {% for link in work.links %}
           {% capture resource %}
           <a href="{{ link.url | escape }}" rel="noopener noreferrer">{{ link.label | escape }}{% if link.show_stars %}
-            <img class="selected-work-stars" src="https://img.shields.io/github/stars/{{ link.url | remove_first: 'https://github.com/' | escape }}?style=social&amp;label=Code+Stars" alt="GitHub stars" height="20" loading="lazy">
+            <img class="selected-work-stars" src="https://img.shields.io/github/stars/{{ link.url | remove_first: 'https://github.com/' | escape }}?style=social&amp;label=%E2%98%85" alt="GitHub stars" height="20" loading="lazy">
           {% endif %}</a>
           {% endcapture %}
           {% if link.secondary %}{% assign more_links = more_links | append: resource %}{% else %}{{ resource }}{% endif %}

@@ -201,7 +201,7 @@ Long Ma, **Fangwei Zhong&#x2709;**, Yizhou Wang
 
 ***International Conference on Computer Vision (ICCV), 2025 <span style="color:red">(Highlight)</span>***
 
-[Project](http://unrealzoo.site/), [Paper](https://openaccess.thecvf.com/content/ICCV2025/papers/Zhong_UnrealZoo_Enriching_Photo-realistic_Virtual_Worlds_for_Embodied_AI_ICCV_2025_paper.pdf), [Arxiv](https://arxiv.org/abs/2412.20977), [Code ![code](https://img.shields.io/github/stars/UnrealZoo/unrealzoo-gym?style=social&label=Code+Stars)](https://github.com/UnrealZoo/unrealzoo-gym)
+[Project](http://unrealzoo.site/), [Paper](https://openaccess.thecvf.com/content/ICCV2025/papers/Zhong_UnrealZoo_Enriching_Photo-realistic_Virtual_Worlds_for_Embodied_AI_ICCV_2025_paper.pdf), [Arxiv](https://arxiv.org/abs/2412.20977), [Code ![code](https://img.shields.io/github/stars/UnrealZoo/unrealzoo-gym?style=social&label=%E2%98%85)](https://github.com/UnrealZoo/unrealzoo-gym)
 - A rich collection of photo-realistic 3D virtual worlds built on Unreal Engine, designed to reflect the complexity and variability of the open worlds.
 </div>
 </div>
@@ -352,7 +352,7 @@ Yuanpei Chen, Yiran Geng, **Fangwei Zhong**, Jiaming Ji, Jiechuang Jiang, Zongqi
 
 ***IEEE Transactions on Pattern Analysis and Machine Intelligence (IEEE T-PAMI), 2023***
 
-[Paper](https://ieeexplore.ieee.org/abstract/document/10343126), [Code ![code](https://img.shields.io/github/stars/PKU-MARL/DexterousHands?style=social&label=Code+Stars)](https://github.com/PKU-MARL/DexterousHands)
+[Paper](https://ieeexplore.ieee.org/abstract/document/10343126), [Code ![code](https://img.shields.io/github/stars/PKU-MARL/DexterousHands?style=social&label=%E2%98%85)](https://github.com/PKU-MARL/DexterousHands)
 - A collection of bimanual dexterous manipulations tasks and reinforcement learning algorithms.
 </div>
 </div>
@@ -382,7 +382,7 @@ Hai Ci, Mingdong Wu, Wentao Zhu, Xiaoxuan Ma, Hao Dong, **Fangwei Zhong&#x2709;*
 
 [Project](https://sites.google.com/view/gfpose/) <strong><span class='show_paper_citations' data='ejDz1bYAAAAJ:8k81kl-MbHgC'></span></strong>, 
 [Paper](https://openaccess.thecvf.com/content/CVPR2023/html/Ci_GFPose_Learning_3D_Human_Pose_Prior_With_Gradient_Fields_CVPR_2023_paper.html), [Arxiv](https://arxiv.org/abs/2212.08641),
-[Code ![code](https://img.shields.io/github/stars/Embracing/GFPose?style=social&label=Code+Stars)](https://github.com/Embracing/GFPose) 
+[Code ![code](https://img.shields.io/github/stars/Embracing/GFPose?style=social&label=%E2%98%85)](https://github.com/Embracing/GFPose)
 [![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/gfpose-learning-3d-human-pose-prior-with/multi-hypotheses-3d-human-pose-estimation-on)](https://paperswithcode.com/sota/multi-hypotheses-3d-human-pose-estimation-on?p=gfpose-learning-3d-human-pose-prior-with)
 - A versatile framework to model plausible 3D human poses in gradient fields for various applications.
 </div>
@@ -450,7 +450,7 @@ Xuehai Pan\*, Mickel Liu\*, **Fangwei Zhong&#x2709;**, Yaodong Yang&#x2709;, Son
 
 [Project](https://github.com/UnrealTracking/mate) <strong><span class='show_paper_citations' data='ejDz1bYAAAAJ:5nxA0vEk-isC'></span></strong>, 
 [Paper](https://openreview.net/pdf?id=SyoUVEyzJbE),
-[Code ![code](https://img.shields.io/github/stars/UnrealTracking/mate?style=social&label=Code+Stars)](https://github.com/UnrealTracking/mate) 
+[Code ![code](https://img.shields.io/github/stars/UnrealTracking/mate?style=social&label=%E2%98%85)](https://github.com/UnrealTracking/mate)
 - A gamification of the multi-camera multi-target target coverage problem, and an all-in-one multi-agent reinforcement learning benchmark
 </div>
 </div>
@@ -478,7 +478,7 @@ Yuanfei Wang\*, **Fangwei Zhong**\*, Jing Xu, Yizhou Wang
 
 ***International Conference on Learning Representations (ICLR), 2022***
 
-[Paper](https://openreview.net/forum?id=M3tw78MH1Bk), [Arxiv](https://arxiv.org/pdf/2111.09189.pdf), [Code ![code](https://img.shields.io/github/stars/UnrealTracking/ToM2C?style=social&label=Code+Stars)](https://github.com/UnrealTracking/ToM2C) 
+[Paper](https://openreview.net/forum?id=M3tw78MH1Bk), [Arxiv](https://arxiv.org/pdf/2111.09189.pdf), [Code ![code](https://img.shields.io/github/stars/UnrealTracking/ToM2C?style=social&label=%E2%98%85)](https://github.com/UnrealTracking/ToM2C)
 - A Target-oriented Multi-agent Communication and Cooperation mechanism using Theory of Mind. 
 </div>
 </div>
@@ -499,8 +499,8 @@ Yuanfei Wang\*, **Fangwei Zhong**\*, Jing Xu, Yizhou Wang
 
 [Project](https://sites.google.com/view/distraction-robust-avt),
 [Paper](http://proceedings.mlr.press/v139/zhong21b/zhong21b.pdf), 
-[Code ![code](https://img.shields.io/github/stars/zfw1226/active_tracking_rl?style=social&label=Code+Stars)](https://github.com/zfw1226/active_tracking_rl/tree/distractor),
-[Environment ![code](https://img.shields.io/github/stars/zfw1226/gym-unrealcv?style=social&label=Code+Stars)](https://github.com/zfw1226/gym-unrealcv)
+[Code ![code](https://img.shields.io/github/stars/zfw1226/active_tracking_rl?style=social&label=%E2%98%85)](https://github.com/zfw1226/active_tracking_rl/tree/distractor),
+[Environment ![code](https://img.shields.io/github/stars/zfw1226/gym-unrealcv?style=social&label=%E2%98%85)](https://github.com/zfw1226/gym-unrealcv)
 - A mixed cooperative-competitive multi-agent game: a target and multiple distractors form a collaborative team to play against a tracker. 
 - A bunch of practical methods: a reward function for distractors, a cross-modal teacher-student learning strategy, and a recurrent attention module for the tracker.
 </div>
@@ -516,8 +516,8 @@ Yuanfei Wang\*, **Fangwei Zhong**\*, Jing Xu, Yizhou Wang
 ***IEEE Transactions on Pattern Analysis and Machine Intelligence (IEEE TPAMI), 2021***
 
 [Paper](https://ieeexplore.ieee.org/abstract/document/8896000/),
-[Code ![code](https://img.shields.io/github/stars/zfw1226/active_tracking_rl?style=social&label=Code+Stars)](https://github.com/zfw1226/active_tracking_rl/),
-[Environment ![code](https://img.shields.io/github/stars/zfw1226/gym-unrealcv?style=social&label=Code+Stars)](https://github.com/zfw1226/gym-unrealcv)
+[Code ![code](https://img.shields.io/github/stars/zfw1226/active_tracking_rl?style=social&label=%E2%98%85)](https://github.com/zfw1226/active_tracking_rl/),
+[Environment ![code](https://img.shields.io/github/stars/zfw1226/gym-unrealcv?style=social&label=%E2%98%85)](https://github.com/zfw1226/gym-unrealcv)
 - Employ more advanced environment augmentation technique and two-stage training strategies to improve the performance of the tracker in the case of challenging scenarios such as obstacles.
 - Analyze the target’s behaviors as the training proceeds and visualize the latent space of the tracker for a better understanding.
 </div>
@@ -539,7 +539,7 @@ Jing Xu*, **Fangwei Zhong**\*, Yizhou Wang
 
 [Project](https://sites.google.com/view/hit-mac),
 [Paper](https://proceedings.neurips.cc/paper/2020/file/7250eb93b3c18cc9daa29cf58af7a004-Paper.pdf), 
-[Code ![code](https://img.shields.io/github/stars/XuJing1022/HiT-MAC?style=social&label=Code+Stars)](https://github.com/XuJing1022/HiT-MAC)
+[Code ![code](https://img.shields.io/github/stars/XuJing1022/HiT-MAC?style=social&label=%E2%98%85)](https://github.com/XuJing1022/HiT-MAC)
 - a Hierarchical Target-oriented Multi-Agent Coordination (HiT-MAC), which decomposes the target coverage problem into two-level tasks: targets assignment by a coordinator and tracking assigned targets by executors. 
 </div>
 </div>
@@ -555,8 +555,8 @@ Jing Li\*, Jing Xu\*, **Fangwei Zhong***, Xiangyu Kong, Yu Qiao, Yizhou Wang
 
 [Project](https://sites.google.com/view/pose-assisted-collaboration),
 [Paper](https://ojs.aaai.org/index.php/AAAI/article/view/5419), 
-[Code ![code](https://img.shields.io/github/stars/LilJing/pose-assisted-collaboration?style=social&label=Code+Stars)](https://github.com/LilJing/pose-assisted-collaboration),
-[Environment ![code](https://img.shields.io/github/stars/zfw1226/gym-unrealcv?style=social&label=Code+Stars)](https://github.com/zfw1226/gym-unrealcv),
+[Code ![code](https://img.shields.io/github/stars/LilJing/pose-assisted-collaboration?style=social&label=%E2%98%85)](https://github.com/LilJing/pose-assisted-collaboration),
+[Environment ![code](https://img.shields.io/github/stars/zfw1226/gym-unrealcv?style=social&label=%E2%98%85)](https://github.com/zfw1226/gym-unrealcv),
 [Demo](https://www.youtube.com/watch?v=8Ha7HGkRv6k)
 - An efficient yet effective multi-camera collaboration system for collaborative multiCamera active object tracking.
 </div>
@@ -572,8 +572,8 @@ Wenhan Luo\*, Peng Sun\*, **Fangwei Zhong**\*, Wei Liu, Tong Zhang, Yizhou Wang
 ***IEEE Transactions on Pattern Analysis and Machine Intelligence (IEEE TPAMI), 2020***
 
 [Paper](https://ieeexplore.ieee.org/document/8642452/), [Arxiv](https://arxiv.org/pdf/1808.03405.pdf),
-[Code ![code](https://img.shields.io/github/stars/zfw1226/active_tracking_rl?style=social&label=Code+Stars)](https://github.com/zfw1226/active_tracking_rl/),
-[Environment ![code](https://img.shields.io/github/stars/zfw1226/gym-unrealcv?style=social&label=Code+Stars)](https://github.com/zfw1226/gym-unrealcv)
+[Code ![code](https://img.shields.io/github/stars/zfw1226/active_tracking_rl?style=social&label=%E2%98%85)](https://github.com/zfw1226/active_tracking_rl/),
+[Environment ![code](https://img.shields.io/github/stars/zfw1226/gym-unrealcv?style=social&label=%E2%98%85)](https://github.com/zfw1226/gym-unrealcv)
 - Deploy End-to-end active object tracker trained in virtual environment in real-world robot.
 </div>
 </div>
@@ -593,8 +593,8 @@ Wenhan Luo\*, Peng Sun\*, **Fangwei Zhong**\*, Wei Liu, Tong Zhang, Yizhou Wang
 ***International Conference on Learning Representations (ICLR), 2019***
 
 [Paper](https://openreview.net/pdf?id=HkgYmhR9KX), 
-[Code ![code](https://img.shields.io/github/stars/zfw1226/active_tracking_rl?style=social&label=Code+Stars)](https://github.com/zfw1226/active_tracking_rl/),
-[Environment ![code](https://img.shields.io/github/stars/zfw1226/gym-unrealcv?style=social&label=Code+Stars)](https://github.com/zfw1226/gym-unrealcv)
+[Code ![code](https://img.shields.io/github/stars/zfw1226/active_tracking_rl?style=social&label=%E2%98%85)](https://github.com/zfw1226/active_tracking_rl/),
+[Environment ![code](https://img.shields.io/github/stars/zfw1226/gym-unrealcv?style=social&label=%E2%98%85)](https://github.com/zfw1226/gym-unrealcv)
 - A novel adversarial RL method which adopts an Asymmetric Dueling mechanism (tracker vs. target) for robust active visual tracking
 </div>
 </div>
@@ -610,9 +610,9 @@ Yiming Zuo\*, Weichao Qiu\*, Lingxi Xie, **Fangwei Zhong**, Yizhou Wang, Alan L 
 
 [Project](https://craves.ai/),
 [Paper](https://openaccess.thecvf.com/content_CVPR_2019/papers/Zuo_CRAVES_Controlling_Robotic_Arm_With_a_Vision-Based_Economic_System_CVPR_2019_paper.pdf),
-[Code ![code](https://img.shields.io/github/stars/zuoym15/craves.ai?style=social&label=Code+Stars)](https://github.com/zuoym15/craves.ai),
-[Controller ![code](https://img.shields.io/github/stars/zfw1226/craves_control?style=social&label=Code+Stars)](https://github.com/zfw1226/craves_control),
-[Environment ![code](https://img.shields.io/github/stars/zfw1226/gym-unrealcv?style=social&label=Code+Stars)](https://github.com/zfw1226/gym-unrealcv)
+[Code ![code](https://img.shields.io/github/stars/zuoym15/craves.ai?style=social&label=%E2%98%85)](https://github.com/zuoym15/craves.ai),
+[Controller ![code](https://img.shields.io/github/stars/zfw1226/craves_control?style=social&label=%E2%98%85)](https://github.com/zfw1226/craves_control),
+[Environment ![code](https://img.shields.io/github/stars/zfw1226/gym-unrealcv?style=social&label=%E2%98%85)](https://github.com/zfw1226/gym-unrealcv)
 - A vision system for low-cost arm control: trains a vision model in virtual environment, and applies it to real-world images after domain adaptation (a semi-supervised approach).
 - One virtual environment for collection data and reinforcement learning.
 - Two real-world datasets for evaluation.
@@ -673,7 +673,7 @@ Weichao Qiu, **Fangwei Zhong**, Yi Zhang, Siyuan Qiao, Zihao Xiao, Tae Soo Kim, 
 
 [Project](https://unrealcv.org/),
 [Paper](https://dl.acm.org/doi/pdf/10.1145/3123266.3129396),
-[Code ![code](https://img.shields.io/github/stars/unrealcv/unrealcv?style=social&label=Code+Stars)](https://github.com/unrealcv/unrealcv)
+[Code ![code](https://img.shields.io/github/stars/unrealcv/unrealcv?style=social&label=%E2%98%85)](https://github.com/unrealcv/unrealcv)
 - An open-sourced project to help computer vision researchers build virtual worlds using Unreal Engine 4 (UE4).
 </div>
 </div>
