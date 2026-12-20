@@ -17,17 +17,27 @@
       </a>
       <div class="selected-work-body">
         <div class="selected-work-meta">
+          <h2 id="work-title-{{ work.id | escape }}"><a href="{{ work.links.first.url | escape }}" rel="noopener noreferrer">{{ work.name | escape }}</a></h2>
           <span class="selected-work-venue">{{ work.venue | escape }}</span>
           {% if work.distinction %}<span class="selected-work-distinction">{{ work.distinction | escape }}</span>{% endif %}
         </div>
-        <h2 id="work-title-{{ work.id | escape }}"><a href="{{ work.links.first.url | escape }}" rel="noopener noreferrer">{{ work.name | escape }}</a></h2>
         <p class="selected-work-description">{{ work.description | escape }}</p>
         <div class="selected-work-links" role="group" aria-label="{{ work.name | escape }} resources">
+          {% assign more_links = '' %}
           {% for link in work.links %}
+          {% capture resource %}
           <a href="{{ link.url | escape }}" rel="noopener noreferrer">{{ link.label | escape }}{% if link.show_stars %}
             <img class="selected-work-stars" src="https://img.shields.io/github/stars/{{ link.url | remove_first: 'https://github.com/' | escape }}?style=social&amp;label=Code+Stars" alt="GitHub stars" height="20" loading="lazy">
           {% endif %}</a>
+          {% endcapture %}
+          {% if link.secondary %}{% assign more_links = more_links | append: resource %}{% else %}{{ resource }}{% endif %}
           {% endfor %}
+          {% if more_links != empty %}
+          <details class="work-more">
+            <summary aria-label="More {{ work.name | escape }} resources">More</summary>
+            <div>{{ more_links }}</div>
+          </details>
+          {% endif %}
         </div>
       </div>
     </article>

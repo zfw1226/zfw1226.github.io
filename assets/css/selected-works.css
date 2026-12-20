@@ -29,33 +29,58 @@
 #selected-works .selected-works-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 2rem 1.5rem;
+  gap: 1.5rem 1.25rem;
 }
 #selected-works .selected-work-card {
   display: flex;
   flex-direction: column;
   min-width: 0;
 }
+/* Frame the artwork itself, not the empty area of a uniform 16:9 slot. */
 #selected-works .selected-work-image {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  flex: 1 0 auto;
+}
+#selected-works .selected-work-image picture {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 9;
   overflow: hidden;
-  background: #f5f7fb;
-  border: 1px solid #e3e9ef;
-  border-radius: 8px;
-  box-sizing: border-box;
+  border-radius: 4px;
+  box-shadow: 0 0 0 1px #e3e9ef;
 }
-#selected-works .selected-work-image picture { display: block; width: 100%; height: 100%; }
 #selected-works .selected-work-image img {
   display: block;
   width: 100%;
-  height: 100%;
-  padding: .35rem;
+  max-width: none;
+  height: auto;
+  padding: 0;
   margin: 0;
   border: 0;
-  box-sizing: border-box;
   object-fit: contain;
+}
+/* Only remove measured white margins. Leave a few source pixels for rounding. */
+#selected-works #work-edumirror picture { aspect-ratio: 2573 / 1177; }
+#selected-works #work-edumirror picture img {
+  width: 101.2825%;
+  margin: -1.1660% 0 0 -0.6218%;
+}
+#selected-works #work-unrealzoo picture { aspect-ratio: 2516 / 1557; }
+#selected-works #work-unrealzoo picture img {
+  width: 102.4642%;
+  margin: 0.0000% 0 0 0.0000%;
+}
+#selected-works #work-comet picture { aspect-ratio: 1188 / 584; }
+#selected-works #work-comet picture img {
+  width: 100.8418%;
+  margin: -0.1684% 0 0 -0.3367%;
+}
+#selected-works #work-d2a picture { aspect-ratio: 1652 / 1100; }
+#selected-works #work-d2a picture img {
+  width: 101.3317%;
+  margin: -1.5133% 0 0 -0.4843%;
 }
 #selected-works .selected-work-body {
   display: flex;
@@ -70,16 +95,16 @@
   #selected-works .selected-work-body {
     display: grid;
     grid-template-rows: subgrid;
-    grid-row: span 5;
+    grid-row: span 4;
     row-gap: 0;
   }
-  #selected-works .selected-work-body { grid-row: span 4; }
+  #selected-works .selected-work-body { grid-row: span 3; }
 }
 #selected-works .selected-work-meta {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: .35rem .5rem;
+  gap: .3rem .4rem;
   margin-bottom: .35rem;
   font-size: .84rem;
   line-height: 1.5;
@@ -87,16 +112,17 @@
 }
 #selected-works .selected-work-venue { color: #56677a; }
 #selected-works .selected-work-distinction {
-  padding: .1rem .45rem;
+  padding: .1rem .25rem;
+  font-size: .77rem;
   color: #8a4910;
   background: #fff3dd;
   border-radius: 4px;
 }
 #selected-works .selected-work-body h2 {
-  margin: 0 0 .55rem;
+  margin: 0 auto 0 0;
   padding: 0;
   border: 0;
-  font-size: 1.4rem;
+  font-size: 1.28rem;
   line-height: 1.2;
 }
 #selected-works .selected-work-body h2 a { color: #243b53; text-decoration: none; }
@@ -110,18 +136,26 @@
   display: flex;
   flex-wrap: wrap;
   align-content: start;
-  gap: 0 1rem;
+  gap: 0 .55rem;
+  align-items: baseline;
   padding-top: .45rem;
 }
-#selected-works .selected-work-links a {
+#selected-works .selected-work-links a,
+#selected-works .work-more summary {
   display: inline-flex;
   align-items: center;
   min-height: 2rem;
   color: #245a8e;
-  font-size: .95rem;
+  font-size: .9rem;
   font-weight: 600;
   text-decoration: none;
 }
+#selected-works .work-more summary { cursor: pointer; list-style: none; }
+#selected-works .work-more summary::-webkit-details-marker { display: none; }
+#selected-works .work-more summary::after { content: '▾'; margin-left: .2em; }
+#selected-works .work-more[open] summary::after { transform: rotate(180deg); }
+#selected-works .work-more[open] { flex-basis: 100%; }
+#selected-works .work-more div { display: flex; flex-wrap: wrap; gap: 0 1rem; }
 #selected-works .selected-work-stars { width: auto; height: 20px; margin: 0 0 0 .35rem; padding: 0; border: 0; }
 #selected-works .selected-work-links a:hover,
 #selected-works .selected-work-body h2 a:hover { text-decoration: underline; text-underline-offset: .2em; }
@@ -132,10 +166,10 @@
 }
 @media (max-width: 40rem) {
   #selected-works .selected-works-grid { grid-template-columns: minmax(0, 1fr); }
-  #selected-works .selected-work-links a { min-height: 44px; }
+  #selected-works .selected-work-links a, #selected-works .work-more summary { min-height: 44px; }
 }
 /* The artwork also has a reduced-motion source in the template. */
 @media (prefers-reduced-motion: no-preference) {
-  #selected-works .selected-work-image { transition: border-color .15s ease; }
-  #selected-works .selected-work-image:hover { border-color: #91aac3; }
+  #selected-works .selected-work-image picture { transition: box-shadow .15s ease; }
+  #selected-works .selected-work-image:hover picture { box-shadow: 0 0 0 1px #91aac3; }
 }
