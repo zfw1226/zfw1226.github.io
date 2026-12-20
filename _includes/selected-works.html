@@ -23,7 +23,11 @@
         <h2 id="work-title-{{ work.id | escape }}"><a href="{{ work.links.first.url | escape }}" rel="noopener noreferrer">{{ work.name | escape }}</a></h2>
         <p class="selected-work-description">{{ work.description | escape }}</p>
         <div class="selected-work-links" role="group" aria-label="{{ work.name | escape }} resources">
-          {% for link in work.links %}<a href="{{ link.url | escape }}" rel="noopener noreferrer">{{ link.label | escape }} <span aria-hidden="true">↗</span></a>{% endfor %}
+          {% for link in work.links %}
+          <a href="{{ link.url | escape }}" rel="noopener noreferrer">{{ link.label | escape }}{% if link.show_stars %}
+            <img class="selected-work-stars" src="https://img.shields.io/github/stars/{{ link.url | remove_first: 'https://github.com/' | escape }}?style=social&amp;label=Code+Stars" alt="GitHub stars" height="20" loading="lazy">
+          {% endif %}</a>
+          {% endfor %}
         </div>
       </div>
     </article>

@@ -65,6 +65,7 @@
       url: https://unrealzoo.site/
     - label: Gym
       url: https://github.com/UnrealZoo/unrealzoo-gym
+      show_stars: true
     - label: ModelScope
       url: https://www.modelscope.cn/organization/UnrealZoo
     - label: Docs
@@ -151,6 +152,7 @@
       url: https://unrealcv.org/
     - label: Code
       url: https://github.com/unrealcv/unrealcv
+      show_stars: true
     - label: Docs
       url: https://docs.unrealcv.org/en/5.2/
     - label: Paper
