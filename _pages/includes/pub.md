@@ -28,6 +28,20 @@ Tianhao Wu\*, **Fangwei Zhong**\*, Yiran Geng, Hongchen Wang, Yongjian Zhu, Yizh
 <section class="publication-year-group" data-year="2027" aria-labelledby="publication-year-2027" markdown="1">
 <h2 class="publication-year-heading" id="publication-year-2027">2027</h2>
 
+<div class='paper-box' data-publication-year="2027" data-publication-topics="social tools"><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/publication/fair_alloc.png' alt="FAIR-ALLOC: fairness and feedback in two resource allocation games" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems**
+
+Mingjie Bi\*, Haiyan Feng\*, Yuqiao Du\*, Huacong Tang, Junjie Liao, Yipeng Kang, **Fangwei Zhong&#x2709;**, Zhou Ziheng&#x2709;
+
+***AAAI Conference on Artificial Intelligence (AAAI), 2027 (AI for Social Impact Track)***
+
+[Paper](https://arxiv.org/abs/2612.28372), [Code](https://github.com/MoralAgentSim/FAIR_ALLOC)
+- Audits how LLM agents revise resource allocations in response to feedback and whether greater acceptance means fairer outcomes.
+</div>
+</div>
+
 <div class='paper-box' data-publication-year="2027" data-publication-topics="social tools"><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/publication/ck_arena.png' alt="CK-Arena conceptual knowledge benchmark" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 

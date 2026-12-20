@@ -129,7 +129,6 @@
     - label: MIT科技评论
       url: https://www.mittrchina.com/news/detail/14720
       kind: media
-      secondary: true
 
 - id: unrealcv
   year: 2017
@@ -159,10 +158,8 @@
       show_stars: true
     - label: Docs
       url: https://docs.unrealcv.org/en/5.2/
-      secondary: true
     - label: Paper
       url: https://dl.acm.org/doi/pdf/10.1145/3123266.3129396
     - label: UE Spotlight
       url: https://www.unrealengine.com/spotlights/ue5-is-becoming-the-platform-of-choice-for-robotics-simulation
       kind: mention
-      secondary: true

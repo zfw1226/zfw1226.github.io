@@ -15,7 +15,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 SOURCE = ROOT / '_pages/includes/pub.md'
 text = re.sub(r'{%\s*comment\s*%}.*?{%\s*endcomment\s*%}', '', SOURCE.read_text(), flags=re.S)
 tags = list(re.finditer(r"<img\b[^>]*src='(images/publication/[^']+)'[^>]*>", text))
-assert len(tags) == 40 and len({m[1] for m in tags}) == 40
+assert len(tags) == 41 and len({m[1] for m in tags}) == 41
 home = json.loads((ROOT / 'tests/fixtures/homepage_image_assets.json').read_text())
 reusable = {}
 for row in home['variants']:
@@ -154,7 +154,7 @@ for position, match in enumerate(tags, 1):
         entry['optimization_note'] = 'Original is already efficient at its available resolution; retained with lazy loading and reserved geometry.'
     data.append(entry)
     persist()
-    print(str(position)+'/40 '+relative+' => '+str(len(selected))+' responsive candidates',flush=True)
-assert len(data)==40 and len({r['source'] for r in data})==40
+    print(str(position)+'/41 '+relative+' => '+str(len(selected))+' responsive candidates',flush=True)
+assert len(data)==41 and len({r['source'] for r in data})==41
 assert len({r['path'] for r in manifest['variants']})==len(manifest['variants'])
-print('Verified 40 unique publication identities and all generated asset metadata.',flush=True)
+print('Verified 41 unique publication identities and all generated asset metadata.',flush=True)

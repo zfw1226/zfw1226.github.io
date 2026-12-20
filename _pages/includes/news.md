@@ -1,7 +1,7 @@
 # 🔥 News
 
 <ul class="recent-news">
-  <li><time datetime="2026-12">2026.12</time><span><strong>FAIR-ALLOC</strong> accepted at <strong>AAAI 2027</strong> (AI for Social Impact Track). Congratulations to the team!</span></li>
+  <li><time datetime="2026-12">2026.12</time><span><a href="https://arxiv.org/abs/2612.28372">FAIR-ALLOC</a> accepted at <strong>AAAI 2027</strong> (AI for Social Impact Track). Congratulations to the team!</span></li>
   <li><time datetime="2026-12">2026.12</time><span><a href="https://ck-arena.site/">CK-Arena</a> accepted at <strong>AAAI 2027</strong>. Congratulations to Shuhang!</span></li>
   <li><time datetime="2026-09">2026.09</time><span><strong>RescueBench</strong> accepted at <strong>NeurIPS 2026</strong> (Evaluations and Datasets Track). Congratulations to Kui!</span></li>
   <li><time datetime="2026-06">2026.06</time><span>Selected for the <a href="https://kw.beijing.gov.cn/zwgk/tzgg/202606/t20260612_4698402.html">2026 Beijing Science and Technology Rising Star Program</a>.</span></li>

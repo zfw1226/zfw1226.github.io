@@ -99,7 +99,7 @@ class PublicationContracts(unittest.TestCase):
         self.assertNotIn('Preprints', live)
         self.assertNotIn('adv_grasp.jpg', live)
         self.assertNotIn('Grasparl', live)
-        self.assertEqual(len(cards(live)), 40)
+        self.assertEqual(len(cards(live)), 41)
         self.assertTrue(all('data-publication-year=' in c.split('>', 1)[0] for c in cards(live)))
 
     def test_year_groups_are_descending_and_match_their_cards(self):

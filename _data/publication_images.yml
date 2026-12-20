@@ -1,3 +1,15 @@
+- source: images/publication/fair_alloc.png
+  original_tag: "<img src='images/publication/fair_alloc.png' alt=\"FAIR-ALLOC: fairness and feedback in two resource allocation games\" width=\"100%\">"
+  alt: "FAIR-ALLOC: fairness and feedback in two resource allocation games"
+  width: 1672
+  height: 941
+  sources:
+  - path: images/optimized/publications/fair_alloc-320.webp
+    width: 320
+  - path: images/optimized/publications/fair_alloc-640.webp
+    width: 640
+  - path: images/optimized/publications/fair_alloc-960.webp
+    width: 960
 - source: images/publication/ck_arena.png
   original_tag: <img src='images/publication/ck_arena.png' alt="CK-Arena conceptual
     knowledge benchmark" width="100%">

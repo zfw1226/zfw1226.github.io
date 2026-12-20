@@ -1,5 +1,40 @@
 [
   {
+    "image": "images/publication/fair_alloc.png",
+    "title": "FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems",
+    "topics": [
+      "social",
+      "tools"
+    ],
+    "category_checks": {
+      "embodied": {
+        "matches": false,
+        "reason": "No embodied control task."
+      },
+      "vision": {
+        "matches": false,
+        "reason": "No visual perception method."
+      },
+      "self-improving": {
+        "matches": false,
+        "reason": "Studies feedback-conditioned behavior, not a new mechanism for agent self-improvement."
+      },
+      "social": {
+        "matches": true,
+        "reason": "Stakeholder feedback and distributive norms shape multi-agent resource allocation."
+      },
+      "tools": {
+        "matches": true,
+        "reason": "Provides a reusable trajectory audit protocol and simulator for two allocation games."
+      }
+    },
+    "sources": [
+      "https://arxiv.org/abs/2612.28372",
+      "https://github.com/MoralAgentSim/FAIR_ALLOC"
+    ],
+    "notes": "Figure 1 from arXiv:2612.28372v1. Names and author roles follow the PDF."
+  },
+  {
     "image": "images/publication/ck_arena.png",
     "title": "Is Your LLM Really Mastering the Concept? A Multi-Agent Benchmark",
     "topics": [

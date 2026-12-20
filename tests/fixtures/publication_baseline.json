@@ -4,6 +4,10 @@
     "sha256": "8dc1e6f622a8de0d7c0bb6c01dfc71d8c1e170b1ed1ee39bbf35c500e5ec598f"
   },
   {
+    "image": "images/publication/fair_alloc.png",
+    "sha256": "54e570e9e682944da66b93bd3b2d03298abb6d4a0d3b1318bfec0aaeefb13f7b"
+  },
+  {
     "image": "images/publication/ck_arena.png",
     "sha256": "b8f447d8c3ee64a3e7390bfc638be21356ea144308d17770069504d3f1c0f3e6"
   },
