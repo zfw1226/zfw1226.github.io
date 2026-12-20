@@ -1,0 +1,14 @@
+.page__content ul.recent-news { margin: 0 0 .5rem; padding: 0; }
+.recent-news > li {
+  display: grid;
+  grid-template-columns: 5em minmax(0, 1fr);
+  margin: 0 0 .5rem;
+  line-height: 1.5;
+}
+.recent-news time { color: #556b7f; font-variant-numeric: tabular-nums; }
+.news-archive > summary { cursor: pointer; color: #245987; font-size: .95em; }
+.news-archive > summary:hover { text-decoration: underline; }
+@media (max-width: 40rem) {
+  .recent-news > li { grid-template-columns: 4.4em minmax(0, 1fr); }
+  .news-archive > summary { padding-block: .5rem; }
+}
