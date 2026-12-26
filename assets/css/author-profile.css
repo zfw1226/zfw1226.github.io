@@ -1,0 +1,48 @@
+/* One contact list on both sides of the theme's 925px breakpoint. */
+.sidebar .profile_box { display: grid; grid-template-columns: 75px minmax(0, 1fr); column-gap: 16px; }
+.profile_box .author__content { display: block; width: auto; padding: 0; }
+.profile_box img.author__avatar { padding: 0; border: none; height: auto; display: block; }
+.sidebar .profile_box .author__name { margin: 0; font: 700 22px/1.22 Arial, sans-serif; letter-spacing: -.55px; color: #192f46; }
+.sidebar .profile_box .author__bio { margin: 5px 0 0; color: #52667b; font-size: 16px; letter-spacing: .12em; }
+.profile_box .author__urls-wrapper { display: block; grid-column: 1 / -1; width: 100%; margin: 0; cursor: auto; }
+/* Override inline display from the legacy menu script on resize. */
+.profile_box .author__urls {
+  display: flex !important;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  position: static;
+  margin: 8px 0 0;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid #dfe6ee;
+  border-radius: 0;
+  box-shadow: none;
+}
+.profile_box .author__urls::before, .profile_box .author__urls::after { display: none; }
+.profile_box .author__urls a { color: #245987; font-size: 14px; font-weight: 600; margin: 0; padding: 0; line-height: 44px; }
+.profile_box a:focus-visible { outline: 2px solid #245987; outline-offset: 2px; }
+@media (max-width: 924.98px) {
+  .profile_box .author__urls i, .profile_box .profile-google, .profile_box .profile-affiliation,
+  .profile_box .profile-location, .profile_box .author__urls .scholar-citation-count { display: none; }
+  .profile_box .author__urls { max-width: 430px; }
+  .profile_box .author__urls a { min-width: 44px; }
+}
+@media (min-width: 925px) {
+  .sidebar .profile_box { display: block; width: 166px; }
+  .profile_box div.author__avatar { width: 148px; }
+  .sidebar .profile_box .author__name { font-size: 20px; margin-top: 17px; }
+  .profile_box .author__urls { display: block !important; border: 0; margin: 16px 0 0; }
+  .profile_box .author__urls .profile-affiliation { white-space: normal; font-size: 14px; line-height: 1.5; color: #405468; }
+  .profile-affiliation span { display: block; }
+  .profile-affiliation span:first-child { font-weight: 600; color: #223b54; }
+  .profile_box .author__urls .profile-location { margin: 5px 0 10px; padding-bottom: 14px; border-bottom: 1px solid #dfe6ee; color: #596e80; font-size: 14px; }
+  .profile_box .author__urls a { line-height: 1.5; padding: 6px 0; font-size: 15px; font-weight: 500; }
+  .profile_box .author__urls li i { width: 19px; margin-right: 5px; color: #516a81; }
+  .profile_box .author__urls .scholar-citation-count:not([hidden]) { margin-left: 28px; font-size: 13px; color: #52667b; }
+}
+@media (min-width: 1280px) {
+  .sidebar .profile_box { width: 196px; }
+  .profile_box div.author__avatar { width: 160px; }
+  .sidebar .profile_box .author__name { font-size: 24px; }
+  .profile_box .author__urls .profile-affiliation { font-size: 15px; }
+}
