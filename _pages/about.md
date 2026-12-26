@@ -19,11 +19,13 @@ redirect_from:
 
 I am an Associate Professor at the School of Artificial Intelligence, Beijing Normal University.
 
-Prior to this, I served as a Boya Postdoc at Peking University, working with [Prof. Song-Chun Zhu](https://zhusongchun.net/).
-I received my PhD in Computer Science from the School of EECS at Peking University, where I was advised by [Prof. Yizhou Wang](https://cfcs.pku.edu.cn/wangyizhou/#../../../english/index.htm), 
-and I obtained my bachelor's degree in Communication Engineering from Beijing Jiaotong University.
+<p class="research-motto">From human cognition to AI, and back.</p>
 
-My research interests are embodied AI and multi-agent system, particularly in building cognition-inspired agents with physical and social common sense.
+My research focuses on **embodied AI** and **cognition-inspired agents** with physical and social common sense. I also develop simulation environments and tools for training and evaluating AI agents, including [UnrealZoo](https://unrealzoo.site/) and [UnrealCV](https://unrealcv.org/).
+
+At the intersection of **AI, psychology, and education**, I explore how insights into human cognition can inspire more capable AI, and how AI can, in turn, better support human learning, creativity, and well-being.
+
+Previously, I was a Boya Postdoctoral Fellow at Peking University, working with [Prof. Song-Chun Zhu](https://zhusongchun.net/). I received my Ph.D. in Computer Science from Peking University under the supervision of [Prof. Yizhou Wang](https://cfcs.pku.edu.cn/wangyizhou/#../../../english/index.htm).
 
 {% include_relative includes/news.md %}
 
